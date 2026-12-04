@@ -1,0 +1,164 @@
+RIS Dokument Entwurf
+Bundesgesetz, mit dem das Luftfahrtsicherheitsgesetz 2011 geändert wird
+Der Nationalrat hat beschlossen:
+Das Luftfahrtsicherheitsgesetz 2011 (LSG 2011), BGBl. I Nr. 111/2010, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 161/2013, wird wie folgt geändert:
+1. § 1 Abs. 1 und 2 lautet:
+„(1) Der Bundesminister für Inneres legt im Einvernehmen mit dem Bundesminister für Innovation, Mobilität und Infrastruktur durch Verordnung ein nationales Sicherheitsprogramm gemäß Art. 10 der Verordnung (EG) Nr. 300/2008 über gemeinsame Vorschriften für die Sicherheit in der Zivilluftfahrt und zur Aufhebung der Verordnung (EG) Nr. 2320/2002, ABl. Nr. L 97 vom 09.04.2008 S. 72, fest. Darin sind die erforderlichen Zuständigkeiten für die Anwendung der in Art. 4 der Verordnung (EG) Nr. 300/2008 sowie der Durchführungsverordnung (EU) Nr. 2015/1998 zur Festlegung von detaillierten Maßnahmen für die Durchführung der gemeinsamen Grundstandards in der Luftsicherheit, ABl. Nr. L 299 vom 14.11.2015 S. 1, normierten gemeinsamen Grundstandards für den Schutz der Zivilluftfahrt vor unrechtmäßigen Eingriffen, die die Sicherheit der Zivilluftfahrt gefährden, festzulegen sowie die Voraussetzungen für alternative Sicherheitsmaßnahmen aufzunehmen. Die Bestimmungen des Luftfahrtgesetzes (LFG), BGBl. Nr. 253/1957, bleiben unberührt.
+(2) Die Zivilflugplatzhalter, Luftfahrtunternehmen und Stellen im Sinne des Art. 3 Abs. 6 der Verordnung (EG) Nr. 300/2008 (Stellen) haben die Anwendung der Grundstandards, die sich aus unmittelbar anwendbaren unionsrechtlichen Vorschriften über Maßnahmen für die Sicherheit in der Zivilluftfahrt ergeben, zu gewährleisten.“
+2. § 2 lautet:
+„(1) Das vom Zivilflugplatzhalter gemäß der Verordnung (EG) Nr. 300/2008 aufzustellende, für den Betrieb eines Zivilflugplatzes erforderliche Programm für die Flughafensicherheit (Sicherheitsprogramm) ist dem Bundesminister für Inneres und dem Bundesminister für Innovation, Mobilität und Infrastruktur vorzulegen. Das Sicherheitsprogramm hat den in § 1 genannten unionsrechtlichen Vorschriften sowie den im nationalen Sicherheitsprogramm diesbezüglich vorgesehenen Voraussetzungen zu entsprechen.
+(2) Das von jedem Luftfahrtunternehmer gemäß der Verordnung (EG) Nr. 300/2008 aufzustellende Sicherheitsprogramm ist dem Bundesminister für Innovation, Mobilität und Infrastruktur und dem Bundesminister für Inneres vorzulegen. Das Sicherheitsprogramm hat den in § 1 genannten unionsrechtlichen Vorschriften sowie den im nationalen Sicherheitsprogramm diesbezüglich vorgesehenen Voraussetzungen zu entsprechen.
+(3) Das von Stellen gemäß der Verordnung (EG) Nr. 300/2008 aufzustellende Sicherheitsprogramm ist dem Bundesminister für Innovation, Mobilität und Infrastruktur vorzulegen. Das Sicherheitsprogramm hat den in § 1 genannten unionsrechtlichen Vorschriften sowie den im nationalen Sicherheitsprogramm diesbezüglich vorgesehenen Voraussetzungen zu entsprechen.
+(4) Die in Abs. 1 bis 3 genannten Sicherheitsprogramme sind ohne unnötigen Aufschub nach erstmaliger Aufstellung, nach jeder Änderung oder auf Verlangen der Behörde den nach Abs. 1 bis 3 zuständigen Behörden vorzulegen. Die Sicherheitsprogramme sind erst nach Vorlage anzuwenden.
+(5) Die gemäß Abs. 1 bis 3 Verpflichteten dürfen als Sicherheitsbeauftragte nur Personen, die sich einer Sicherheitsüberprüfung für den Zugang zu geheimer Information gemäß § 55 Abs. 3 Z 2 Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991, sowie für Kontrollen gemäß Art. 3 Abs. 8 der Verordnung (EG) Nr. 300/2008 und als Aufsichtspersonen nur Personen, die sich einer Sicherheitsüberprüfung zumindest für den Zugang zu vertraulicher Information gemäß § 55 Abs. 3 Z 1 SPG unterzogen haben, heranziehen. Diese hat auf Ersuchen eines gemäß Abs. 1 bis 3 Verpflichteten zu erfolgen und ist alle fünf Jahre zu wiederholen. Für die Durchführung der Sicherheitsüberprüfung ist vom Ersuchenden ein Pauschalsatz in der Höhe von 50 % des in § 5 der Sicherheitsgebühren-Verordnung, BGBl. Nr. 389/1996, vorgesehenen Betrages zu entrichten.“
+3. § 3 samt Überschrift lautet:
+„Sonstige behördliche Entscheidungen
+§ 3.
+(1) Soweit die unmittelbar anwendbaren unionsrechtlichen Vorschriften behördliche Entscheidungen vorsehen, die nicht bereits durch § 1 Abs. 1 erfasst sind oder gemäß Abs. 2 dem Bundesminister für Innovation, Mobilität und Infrastruktur obliegen, hat der Bundesminister für Inneres darüber zu entscheiden.
+(2) Behördliche Entscheidungen im Sinne des Abs. 1 betreffend
+1.
+die Sicherheit von Luftfahrzeugen,
+2.
+Fracht und Post,
+3.
+Post und Material von Luftfahrtunternehmen,
+4.
+Bordvorräte,
+5.
+Flughafenlieferungen,
+6.
+Sicherheitsmaßnahmen während des Fluges, ausgenommen jene für begleitende Sicherheitsbeamte,
+7.
+Flughafenplanung,
+8.
+Zugangskontrollen oder
+9.
+Flugbesatzungs- und Flughafenausweise einschließlich Zuverlässigkeitsüberprüfungen
+oder bei denen ein unmittelbarer Zusammenhang zu den in Z 1 bis 9 genannten Bereichen besteht, insbesondere betreffend die Einstellung und Schulung von Personal, Sicherheitsausrüstungen, Risikobeurteilungen oder den Schutz der für Zivilluftfahrtzwecke genutzten kritischen informations- oder kommunikationstechnischen Systeme vor Cyberbedrohungen, obliegen dem Bundesminister für Innovation, Mobilität und Infrastruktur.
+(3) Der Bundesminister für Inneres und der Bundesminister für Innovation, Mobilität und Infrastruktur tauschen zum Zweck der Risikobeurteilung relevante Informationen, jedenfalls zu Bedrohungslage und Risikoeinschätzung, aus. Zu diesem Zwecke beruft der Bundesminister für Inneres zweimal jährlich oder im Anlassfall ein Gremium ein, zu dem auch sonstige Behörden, die über für die Risikobeurteilung relevante Informationen verfügen, insbesondere die Bundesministerin für Landesverteidigung, für einen Austausch beigezogen werden können. Die Entscheidung über die zu ergreifenden Maßnahmen ist von jedem Bundesminister in seinem jeweiligen Zuständigkeitsbereich zu treffen.
+(4) Das nach der Verordnung (EG) Nr. 300/2008 vorgeschriebene nationale Qualitätskontrollprogramm wird vom Bundesminister für Innovation, Mobilität und Infrastruktur und vom Bundesminister für Inneres gemeinsam erstellt.“
+4. Nach § 3 wird folgender § 3a samt Überschrift eingefügt:
+„Sicherheitsstufen
+§ 3a.
+(1) Abhängig von der Gefährdungslage gelten im Bereich eines Zivilflugplatzes, der nicht die Voraussetzung alternativer Sicherheitsmaßnahmen (§ 1 Abs. 1) erfüllt, zum Zweck der Aufrechterhaltung der öffentlichen Sicherheit folgende Sicherheitsstufen:
+1.
+Sicherheitsstufe 0: Normalbetrieb;
+2.
+Sicherheitsstufe 1: Erhöhte Aufmerksamkeit (geringe Gefährdungslage);
+3.
+Sicherheitsstufe 2: Bedrohung der Luftfahrt ohne konkretisierbare Hinweise auf nationale Anschlagsziele (mittlere Gefährdungslage);
+4.
+Sicherheitsstufe 3: Bedrohung der Luftfahrt mit möglichem nationalen Bezug (erhöhte Gefährdungslage);
+5.
+Sicherheitsstufe 4: Bedrohung der Luftfahrt mit konkretem nationalen Bezug (hohe Gefährdungslage);
+6.
+Sicherheitsstufe 5: Schwere Bedrohung der Luftfahrt mit konkreten Hinweisen auf eine bevorstehende schwere Gefahr für die öffentliche Sicherheit auf einem nationalen Zivilflugplatz oder nach erfolgter terroristischer Straftat auf einem solchen (höchste Gefährdungslage).
+(2) Die Landespolizeidirektion legt mit Bescheid den Sicherheitsstufenplan fest. Darin sind die in Abhängigkeit der Sicherheitsstufe zu treffenden Vorkehrungen des Zivilflugplatzhalters, der Luftfahrtunternehmen oder der Stellen festzulegen. Soweit die Vorkehrungen Luftfahrtunternehmen oder Stellen oder die in § 3 Abs. 2 genannten Bereiche betreffen, ist dem Bundesminister für Innovation, Mobilität und Infrastruktur vor der Festlegung Gelegenheit zur Stellungnahme zu geben.
+(3) Die Landespolizeidirektion hat nach Durchführung einer ortsbezogenen Gefährdungseinschätzung die Sicherheitsstufe mit Bescheid festzulegen. Die Festlegung der Sicherheitsstufe 3 und höher erfolgt für die Dauer von längstens vier Wochen; wiederholte Festlegungen sind zulässig.“
+5. § 4 samt Überschrift lautet:
+„Durchsuchung und Zutrittsbeschränkung
+§ 4.
+(1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, den Zutritt von Personen zu sowie ihren Aufenthalt in einem in einem Sicherheitsprogramm (§ 2) festgelegten Sicherheitsbereich eines Zivilflugplatzes, der nicht die Voraussetzungen alternativer Sicherheitsmaßnahmen (§ 1 Abs. 1) erfüllt, von ihrer Bereitschaft abhängig zu machen, ihre Kleidung, das von ihnen mitgeführte Gepäck und die von ihnen mitgeführten sonstigen Gegenstände durchsuchen zu lassen, im Falle der Weigerung den Zutritt oder den Aufenthalt zu untersagen und sie gegebenenfalls wegzuweisen. Die händische Durchsuchung der Kleidung ist nach Möglichkeit von einer Person desselben Geschlechts vorzunehmen.
+(1a) Die Organe des öffentlichen Sicherheitsdienstes sind überdies ermächtigt, die Einfahrt von Fahrzeugen in einen oder ihren Aufenthalt in einem Sicherheitsbereich eines Zivilflugplatzes von der Bereitschaft des Lenkers abhängig zu machen, das Fahrzeug durchsuchen zu lassen, im Falle der Weigerung die Einfahrt oder den Aufenthalt zu untersagen und den Lenker samt Fahrzeug gegebenenfalls wegzuweisen.
+(2) Abs. 1 und 1a gelten nicht in Bezug auf
+1.
+Personen, die von der zuständigen Behörde des Staates, in dem das Luftfahrzeug registriert ist, mit der Wahrnehmung von Sicherheitsaufgaben an Bord des Luftfahrzeugs betraut wurden,
+2.
+Organe des öffentlichen Sicherheitsdienstes in Wahrnehmung dienstlicher Angelegenheiten,
+3.
+Staatsoberhäupter, Regierungsmitglieder, diesen vergleichbare Persönlichkeiten und deren Begleitpersonen,
+4.
+Personen in Begleitung eines Organs des öffentlichen Sicherheitsdienstes, insoweit die Begleitung in Wahrnehmung dienstlicher Angelegenheiten erfolgt, oder
+5.
+Personen, denen von der Landespolizeidirektion nach Durchführung einer ortsbezogenen Risikobewertung eine schriftliche Ausnahmegenehmigung erteilt wurde; eine solche kann nur öffentlich Bediensteten in Erfüllung ihrer dienstlichen Aufgaben, sofern diesen Personen nachweislich eine Aufgabe im Sicherheitsbereich zukommt, erteilt werden,
+sowie von diesen genutzte Fahrzeuge.
+Andere mittels Verordnung gemäß § 74 Abs. 1 LFG festgelegte Bestimmungen über das Betreten oder Befahren der nicht allgemein zugänglichen Teile eines Zivilflugplatzes sowie die Rechte des Zivilflugplatzhalters, jedem das Betreten oder Befahren der nicht allgemein zugänglichen Teile des Zivilflugplatzes zu verweigern, bleiben unberührt. Ebenso unberührt bleibt das Recht des Inhabers eines Luftfahrzeuges, jedem das Betreten des Luftfahrzeuges zu verweigern oder den Zutritt einer Person entsprechend seinen Beförderungsbestimmungen zu dem von ihm innegehabten Luftfahrzeug von seiner Bereitschaft abhängig zu machen, sich und die von ihm mitgeführten Gegenstände durchsuchen zu lassen und ihm im Falle seiner Weigerung den Zutritt zu untersagen.
+(3) Werden bei einer Durchsuchung gemäß Abs. 1 oder 1a in der Durchführungsverordnung (EU) 2015/1998 oder in einer Verordnung des Bundesministers für Inneres als verboten aufgelistete Gegenstände (verbotene Gegenstände) aufgefunden, ist der Betroffene vom Zutritt zum Sicherheitsbereich mit dem verbotenen Gegenstand auszuschließen. In der genannten Verordnung kann der Bundesminister für Inneres Waffen, Sprengstoffe oder andere gefährliche Geräte, Gegenstände oder Stoffe, die für unrechtmäßige Eingriffe, die die Sicherheit der Zivilluftfahrt gefährden, verwendet werden können, zu verbotenen Gegenständen erklären.
+(4) Die Landespolizeidirektion ist ermächtigt, nach Durchführung einer Risikobewertung auf Antrag verbotene Gegenstände, für deren Transport der Inhaber überwiegende berechtigte Interessen glaubhaft macht und die erteilte Zustimmung des Luftfahrtunternehmens zur Beförderung nachweist, mit Bescheid vom Anwendungsbereich des Abs. 3 auszunehmen.
+(5) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, die Zutritts-, Einfahrts- oder Aufenthaltsbeschränkung nach Maßgabe des § 50 Abs. 2 bis 4 SPG mit unmittelbarer Zwangsgewalt durchzusetzen.
+(6) Aus der Untersagung des Zutrittes, der Einfahrt oder des Aufenthalts entsteht gegenüber dem Bund kein Anspruch auf Erstattung des Beförderungsentgelts oder auf Entschädigung sonstiger vermögensrechtlicher Nachteile.“
+6. § 5 samt Überschrift lautet:
+„Sicherheitsmaßnahmen des Zivilflugplatzhalters
+§ 5.
+(1) Sofern nicht die Voraussetzungen für alternative Sicherheitsmaßnahmen (§ 1 Abs. 1) vorliegen, ist der Zivilflugplatzhalter verpflichtet, für die Sicherheitsbehörden zu gewährleisten, dass
+1.
+Personen, bevor sie Zutritt zu einem Sicherheitsbereich eines Zivilflugplatzes (§ 4 Abs. 1) erhalten, ihre Kleidung, das von ihnen mitgeführte Gepäck sowie die von ihnen mitgeführten sonstigen Gegenstände mit der nach den jeweiligen Umständen gebotenen Sorgfalt nach Maßgabe des § 4 Abs. 1 bis 3 durchsucht werden,
+2.
+Fahrzeuge, bevor sie in einen Sicherheitsbereich eines Zivilflugplatzes (§ 4 Abs. 1) einfahren, durchsucht werden,
+3.
+Durchsuchungen unter möglichster Schonung der Betroffenen durchgeführt werden und die händische Durchsuchung der Kleidung eines Betroffenen nach Möglichkeit von einer Person desselben Geschlechts durchgeführt wird,
+4.
+eine umfassende Aufsicht über die Durchführung der Durchsuchung ausgeübt wird,
+5.
+zur Vornahme von Durchsuchungen nur Dienstnehmer herangezogen werden, zu deren Verwendung eine nicht widerrufene schriftliche Einverständniserklärung der Landespolizeidirektion vorliegt (§ 7 Abs. 2),
+6.
+jene Dienstnehmer, die Durchsuchungen besorgen, verpflichtet sind, eine von einer Sicherheitsbehörde oder einem Organ des öffentlichen Sicherheitsdienstes im Zusammenhang mit der Qualität der Durchführung von Durchsuchungen erteilte Anordnung zu befolgen, sowie
+7.
+darüber eine Qualitätskontrolle nach den gleichen Grundsätzen durchzuführen, wie sie für Behörden gemäß der Verordnung (EG) Nr. 300/2008 in Bezug auf Spezifikationen für nationale Qualitätskontrollprogramme im Bereich der Luftsicherheit in der Zivilluftfahrt gelten und am Ende eines jeden Quartals einen Bericht über die Qualitätskontrollmaßnahmen und deren Ergebnisse an das Bundesministerium für Inneres vorzulegen.
+(2) Der Zivilflugplatzhalter ist überdies verpflichtet, durch den Abschluss einer Haftpflichtversicherung für die Erfüllung von Schadenersatzverpflichtungen nach § 8 Abs. 2 vorzusorgen.“
+7. In § 6 Abs. 1 wird im Einleitungsteil die Wendung „Durchsuchungen (§ 5)“ durch die Wendung „Sicherheitsmaßnahmen (§ 5 Abs. 1 Z 1 bis 6)“ , das Zitat „§ 5 Z 1 bis 6“ durch das Zitat „§ 5 Abs. 1 Z 1 bis 6“ sowie die Wortfolge „Gewähr dafür bieten“ durch das Wort „gewährleiten“ ersetzt.
+8. § 6 Abs. 2 lautet:
+„(2) Eine gänzliche Durchführung der in § 5 Abs. 1 Z 1 bis 6 genannten Sicherheitsmaßnahmen durch Unternehmen im Sinne des Abs. 1 ist insoweit zulässig, als der Zivilflugplatzhalter jedenfalls zu gewährleisten hat, dass ihm notwendige Steuerungsmaßnahmen in Hinblick auf die Gewährleistung dieser Sicherheitsmaßnahmen vorbehalten bleiben.“
+9. § 7 samt Überschrift lautet:
+„Auswahl von Kontrollpersonen und Ausbildern
+§ 7.
+(1) Soweit die in § 1 genannten unionsrechtlichen Vorschriften Schulungserfordernisse oder Anforderungen an eine bestimmte Qualifikation festlegen, sind nur Personen heranzuziehen, die diese Voraussetzungen erfüllen. Soweit die unionsrechtlichen Vorschriften Zertifizierungen oder Zulassungen vorsehen, sind die Bestimmungen der folgenden Absätze anzuwenden.
+(2) Die Landespolizeidirektion hat ihr Einverständnis zur Heranziehung einer Person als Kontrollperson zur Durchsuchung (§ 5 Abs. 1 Z 1 und 2) oder zur Durchführung von Überwachungen, Bestreifungen und anderen physischen Kontrollen für einen Zeitraum von fünf Jahren, bei Personen, die bildgebende Anlagen und Geräte bedienen, für einen Zeitraum von drei Jahren, schriftlich zu erklären, wenn
+1.
+glaubhaft gemacht worden ist, dass diese auf Grund ihrer Schulung hiefür geeignet ist und
+2.
+eine Sicherheitsüberprüfung (§§ 55 ff SPG) ihre Vertrauenswürdigkeit erwiesen hat.
+Nach Ablauf des jeweiligen Zeitraumes ist das Einverständnis schriftlich um den gleichen Zeitraum zu verlängern, wenn die Voraussetzungen nach Z 1 und 2 weiterhin vorliegen; wiederholte Verlängerungen sind zulässig.
+(3) Der Bundesminister für Innovation, Mobilität und Infrastruktur hat sein Einverständnis zur Heranziehung einer Person als Kontrollperson, die Sicherheitskontrollen in den in § 3 Abs. 2 Z 2, 3, 4, 5 und 8 genannten Bereichen durchführen soll, für einen Zeitraum von fünf Jahren, bei Personen, die bildgebende Anlagen und Geräte bedienen, für einen Zeitraum von drei Jahren, schriftlich zu erklären, wenn
+1.
+glaubhaft gemacht worden ist, dass diese auf Grund ihrer Schulung hiefür geeignet ist und
+2.
+eine Sicherheitsüberprüfung (§§ 55 ff SPG) ihre Vertrauenswürdigkeit erwiesen hat.
+Nach Ablauf des jeweiligen Zeitraumes ist das Einverständnis schriftlich um den gleichen Zeitraum zu verlängern, wenn die Voraussetzungen nach Z 1 und 2 weiterhin vorliegen; wiederholte Verlängerungen sind zulässig.
+(4) Soweit die in § 1 genannten unionsrechtlichen Vorschriften Schulungserfordernisse für Ausbilder festlegen, können der Bundesminister für Inneres und der Bundesminister für Innovation, Mobilität und Infrastruktur nach Maßgabe ihres Zuständigkeitsbereichs (§ 3 Abs. 1 und 2) gegen Kostenersatz Schulungen für Ausbilder durchführen. Hiezu können sie geeignete Schulungseinrichtungen ermächtigen, wobei das erforderliche Lehr- und Prüfungspersonal sowie -material von dem jeweils zuständigen Bundesminister bereitzustellen oder nach Vorlage durch die Schulungseinrichtung zu überprüfen ist.
+(5) Der Bundesminister für Inneres sowie der Bundesminister für Innovation, Mobilität und Infrastruktur haben in ihrem jeweiligen Zuständigkeitsbereich gemäß § 3 Abs. 1 und 2 ihr Einverständnis zur Heranziehung einer Person als Ausbilder für Kontrollperson gemäß Abs. 2 und 3, Aufsichtspersonal oder Sicherheitsbeauftragter für längstens fünf Jahre schriftlich zu erklären, wenn
+1.
+glaubhaft gemacht worden ist, dass diese auf Grund ihrer beruflichen Erfahrung und Schulung hiefür geeignet ist und
+2.
+eine Sicherheitsüberprüfung (§§ 55 ff SPG) ihre Vertrauenswürdigkeit erwiesen hat.
+Das Einverständnis kann für alle Ausbildungsinhalte erklärt oder auf bestimmte Ausbildungsinhalte beschränkt werden. Nach Ablauf des festgelegten Zeitraumes ist das Einverständnis schriftlich um längstens fünf Jahre zu verlängern, wenn die Voraussetzungen nach Z 1 und 2 weiterhin vorliegen; wiederholte Verlängerungen sind zulässig.
+(6) Die Einverständniserklärung nach Abs. 2, 3 und 5 ist von der jeweils zuständigen Behörde zu widerrufen, wenn sich ergibt, dass die Person, für die das Einverständnis erklärt wurde, nicht mehr geeignet oder vertrauenswürdig ist.“
+10. In § 8 wird in Abs. 1 die Wendung „Aufgabenerfüllung nach § 5“ durch die Wendung „Sicherheitsmaßnahmen nach § 5 Abs. 1“ und die Wortfolge „Passagieren und Dritten“ durch das Wort „Personen“ sowie in Abs. 2 die Wortfolge „einem Passagier oder einem Dritten“ durch die Wortfolge „einer Person“ ersetzt.
+11. In § 9 Abs. 2 wird die Wortfolge „weiters nach, so hat die örtlich zuständige Sicherheitsbehörde erster Instanz“ durch die Wortfolge „weiteres nach, so hat die Sicherheitsbehörde“ ersetzt.
+12. Dem § 9 wird folgender Abs. 3 angefügt:
+„(3) Der Zivilflugplatzhalter, der zulässigerweise einen öffentlichen Ort (§ 27 Abs. 2 SPG) mit Bildaufnahmegeräten überwacht, ist verpflichtet, die auf diese Weise erlangten Bild- und Tondaten auf Verlangen unverzüglich der Sicherheitsbehörde zur Unterstützung des Streifen- und Überwachungsdienstes in einem üblichen technischen Format zu übermitteln oder Zugang zu diesen zu gewähren. Die Sicherheitsbehörde ist berechtigt, die übermittelten Daten darüber hinaus ausschließlich für Zwecke der Sicherheitspolizei und Strafrechtspflege zu verarbeiten. Soweit die übermittelten Daten nicht zur weiteren Verfolgung auf Grund eines Verdachts strafbarer Handlungen (§ 22 Abs. 3 SPG) erforderlich sind, sind sie nach längstens 48 Stunden zu löschen. § 53 Abs. 5 SPG bleibt unberührt.“
+13. In § 10 Abs. 1 wird die Wortfolge „das Personal“ durch die Wortfolge „die Dienstnehmer“ ersetzt und nach der Wortfolge „Strom und Heizung zu versorgen“ ein Beistrich und die Wortfolge „den Zutritt der Organe zu diesen Räumen sicherzustellen“ eingefügt.
+14. In § 10 Abs. 2 wird die Wortfolge „örtlich zuständigen Sicherheitsbehörde erster Instanz“ durch das Wort „Sicherheitsbehörde“ sowie jeweils das Wort „Flugplatzhalter“ durch das Wort „Zivilflugplatzhalter“ ersetzt.
+15. In § 11 Abs. 1 wird nach der Wortfolge „Durchführung von Aufgaben“ die Wortfolge „und Verpflichtungen“ eingefügt.
+16. In § 13 Abs. 1 wird die Wendung „Aufgaben nach § 5“ durch die Wendung „Sicherheitsmaßnahmen nach § 5 Abs. 1“ ersetzt und entfällt die Wortfolge „erster Instanz, in deren örtlichen Wirkungsbereich sich der Zivilflugplatz befindet,“ .
+17. § 13 Abs. 2 lautet:
+„(2) Das Sicherheitsprogramm gemäß § 2 sowie die Qualität der im unmittelbar anwendbaren Unionsrecht, in Entscheidungen gemäß § 3 oder in den Sicherheitsprogrammen gemäß § 2 sowie aufgrund sonstiger Bestimmungen dieses Bundesgesetzes vorgesehenen Maßnahmen werden vom Bundesminister für Inneres und vom Bundesminister für Innovation, Mobilität und Infrastruktur in ihren jeweiligen Zuständigkeitsbereichen kontrolliert.“
+18. In § 13 Abs. 3 wird die Wortfolge „erteilter Genehmigungen oder sonstiger Bewilligungen“ durch die Wortfolge „ergangenen Entscheidungen“ und die Wortfolge „im jeweiligen Sicherheitsprogramm festgelegten Sicherheitsbereich“ durch die Wendung „Sicherheitsbereich (§ 4 Abs. 1)“ ersetzt.
+19. In § 13 Abs. 4 wird in Z 1 die Wortfolge „Räume, Grundstücke und Fahrzeuge“ durch die Wortfolge „Räume, Grundstücke, Luftfahrzeuge und sonstige Fahrzeuge“ sowie im Schlussteil das Zitat „§ 50 Abs. 2 und 3“ durch das Zitat „§ 50 Abs. 2 bis 4“ ersetzt.
+20. Nach § 13 wird folgender § 13a samt Überschrift eingefügt:
+„Schutzzone
+§ 13a.
+(1) Ist aufgrund bestimmter Tatsachen, insbesondere bei Vorliegen der Voraussetzungen der Sicherheitsstufe 4 oder höher (§ 3a Abs. 1) oder mit erhöhtem Risiko verbundenen Flügen, eine außergewöhnliche Sicherheitslage für den Zivilflugplatz, der nicht die Voraussetzungen alternativer Sicherheitsmaßnahmen (§ 1 Abs. 1) erfüllt, oder die Luftfahrt zu erwarten oder sind aufgrund protokollarisch festgelegter Programme für Staatsbesuche oder völkerrechtlicher Verpflichtungen außergewöhnliche Sicherheitsmaßnahmen erforderlich, so ist die Sicherheitsbehörde ermächtigt, mittels Verordnung den Zivilflugplatz samt eines Bereichs im Umkreis von höchstens 500 Metern zur Schutzzone zu erklären. Diese ist unter Bedachtnahme auf die örtlichen Verhältnisse so festzulegen, dass der Zweck der Maßnahme wirksam erreicht werden kann. Die Verordnung hat die genaue Bezeichnung der Schutzzone in ihrem örtlichen und zeitlichen Umfang, den Tag und die Uhrzeit ihres Inkrafttretens zu enthalten. Sie ist auf eine Weise kundzumachen, die geeignet ist, einen möglichst weiten Kreis potentiell Betroffener zu erreichen. Sie ist aufzuheben, sobald die Voraussetzungen gemäß Satz 1 nicht mehr vorliegen, und tritt jedenfalls mit Ablauf der Festlegung der Sicherheitsstufe 4 oder höher außer Kraft.
+(2) Soweit es zur Hintanhaltung von Gefährdungen in einer Schutzzone (Abs. 1) erforderlich und verhältnismäßig (§ 29 SPG) ist, sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt,
+1.
+Fahrzeuge vor der Einfahrt in eine Schutzzone sowie Fahrzeuge, die sich innerhalb dieser befinden, zu durchsuchen. Dies gilt auch für Behältnisse, die sich in den zu durchsuchenden Fahrzeugen befinden;
+2.
+im Bereich einer Schutzzone die Identität einer Person festzustellen sowie Behältnisse zu öffnen und zu durchsuchen, die sich in der Gewahrsame einer Person befinden; § 35 Abs. 2 und 3 SPG gilt;
+3.
+eine Person aus der Schutzzone wegzuweisen;
+§ 30 SPG sowie § 4 Abs. 6 gelten sinngemäß.
+(3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, die eingeräumten Befugnisse nach Maßgabe des § 50 Abs. 2 bis 4 SPG mit unmittelbarer Zwangsgewalt durchzusetzen.“
+21. Der bisherige Text des § 14 erhält die Absatzbezeichnung „(1)“ ; der Abs. 1 (neu) lautet:
+„(1) Wer als Zivilflugplatzhalter, Luftfahrtunternehmen oder Stelle den ihm nach unmittelbar anwendbarem Unionsrecht, diesem Bundesgesetz, auf Grundlage dieser Vorschriften ergangenen behördlichen Entscheidungen oder dem nationalen Sicherheitsprogramm (§ 1) obliegenden Verpflichtungen trotz vorangehender behördlicher Aufforderung gemäß § 13 Abs. 3 nicht ordnungsgemäß nachkommt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 80 000 Euro, zu bestrafen.“
+22. Dem § 14 werden folgende Abs. 2 bis 5 angefügt:
+„(2) Wer als Zivilflugplatzhalter, Luftfahrtunternehmen oder Stelle ein Sicherheitsprogramm anwendet, das entgegen § 2 Abs. 1 bis 4 nicht der zuständigen Behörde vorgelegt worden ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
+(3) Wer vorsätzlich sich oder einem Dritten unter Umgehung von nach unmittelbar anwendbarem Unionsrecht, diesem Bundesgesetz, auf Grundlage dieser Vorschriften ergangenen behördlichen Entscheidungen oder dem nationalen Sicherheitsprogramm (§ 1) vorgesehenen Sicherheitsmaßnahmen Zutritt zu einem Sicherheitsbereich eines Zivilflugplatzes verschafft oder zu verschaffen versucht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 22 000 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu sechs Wochen verhängt werden.
+(4) Wer ein Gewehr, eine Feuerwaffe, ein sonstiges zum Abschießen von Projektilen bestimmtes Gerät im Sinne der Anlage 4-C lit. a der Durchführungsverordnung (EU) 2015/1998, ein Betäubungsgerät im Sinne der Anlage 4-C lit. b der Durchführungsverordnung (EU) 2015/1998 oder Spreng- und Brandstoffe oder Spreng- und Brandsätze im Sinne der Anlage 4-C lit. f oder Anlage 5-B der Durchführungsverordnung (EU) 2015/1998 oder eine sonstige Waffe im Sinne des § 1 Waffengesetz 1996 (WaffG), BGBl. I Nr. 12/1997, in einen Sicherheitsbereich eines Zivilflugplatzes oder ein Luftfahrzeug einbringt oder einzubringen versucht oder an einem solchen Ort mitführt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 22 000 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu sechs Wochen verhängt werden. Nach dieser Bestimmung ist nicht zu bestrafen, wer einen Gegenstand im Sinne des ersten Satzes aufgrund unmittelbar anwendbaren Unionsrechts, dieses Bundesgesetzes oder eines Verwaltungsakts zur Erfüllung einer Aufgabe im Sicherheitsbereich oder Luftfahrzeug oder gemäß § 4 Abs. 4 mit sich führt.
+(5) Wer vorsätzlich einen verbotenen Gegenstand im Sinne der Anlage 4-C lit. c, d oder e der Durchführungsverordnung (EU) 2015/1998 vor der Detektion im Rahmen der Sicherheitskontrolle verbirgt oder zu verbergen versucht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 22 000 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu sechs Wochen verhängt werden.“
+23. In § 18 wird die Wortfolge „Verkehr, Innovation und Technologie“ durch die Wortfolge „Innovation, Mobilität und Infrastruktur“ sowie das Zitat „BGBl. Nr. 76“ durch das Zitat „BGBl. Nr. 76/1986“ ersetzt.
+24. Dem § 19 wird folgender Abs. 5 angefügt:
+„(5) § 1 Abs. 1 und 2, § 2, § 3 samt Überschrift, § 3a samt Überschrift, § 4, § 5 samt Überschrift, § 6, § 7 samt Überschrift, § 8 Abs. 1 und 2, § 9 Abs. 2 und 3, § 10, § 11 Abs. 1, § 13, § 13a samt Überschrift, § 14 und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. xx/202x treten mit xx. xx 202x in Kraft.“
+25. § 21 lautet:
+„ § 21.
+(1) Im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. xxx/202x bereits genehmigte Sicherheitsprogramme gemäß § 2 in der Fassung BGBl. I Nr. 161/2013 gelten als vorgelegt im Sinne des § 2 Abs. 1, 2 oder 3 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/202x. Für im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. xxx/202x anhängige Verfahren zur Genehmigung von Sicherheitsprogrammen gemäß § 2 in der Fassung BGBl. I Nr. 161/2013 sind die Bestimmungen des Bundesgesetzes BGBl. I Nr. xxx/202x anzuwenden.
+(2) § 2 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/202x ist auf Personen, die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. xxx/202x bereits als Sicherheitsbeauftragte eingesetzt werden, jedenfalls ab der ersten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. xxx/202x durchzuführenden Sicherheitsüberprüfung anzuwenden.“

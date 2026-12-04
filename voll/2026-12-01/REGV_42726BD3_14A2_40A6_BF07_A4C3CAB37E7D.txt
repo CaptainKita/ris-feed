@@ -1,0 +1,61 @@
+RIS Dokument Regierungsvorlage
+Vereinbarung zwischen
+der Regierung der Republik Österreich,
+der Regierung der Schweizerischen Eidgenossenschaft
+und
+der Regierung des Fürstentums Liechtenstein
+zur Abänderung der Vereinbarung zwischen der Regierung der Republik Österreich, der Regierung der Schweizerischen Eidgenossenschaft sowie der Regierung des Fürstentums Liechtenstein
+über die Durchführung von Artikel 13 Abs. 1 lit. c und Kapitel VI des Vertrages zwischen der Republik Österreich, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit
+Die Regierung der Republik Österreich, die Regierung der Schweizerischen Eidgenossenschaft und die Regierung des Fürstentums Liechtenstein sind
+in Erwägung der nachstehenden Gründe:
+unter Berücksichtigung der Weiterentwicklung der technischen Infrastruktur im Fürstentum Liechtenstein seit Unterzeichnung der Durchführungsvereinbarung und der damit einhergehenden Möglichkeit eines direkten Fahrzeughalterdatenaustausches zwischen dem Fürstentum Liechtenstein und der Republik Österreich;
+unter Berücksichtigung der Erfahrungen aus der Praxis in Bezug auf die Notwendigkeit von Online-Abfragen in Echtzeit sowie der Notwendigkeit von Abfragen mit vollständiger Fahrzeugidentifikationsnummer;
+übereingekommen, die Vereinbarung vom 10. September 2015 zwischen der Regierung der Republik Österreich, der Regierung der Schweizerischen Eidgenossenschaft sowie der Regierung des Fürstentums Liechtenstein über die Durchführung von Artikel 13 Abs. 1 lit. c und Kapitel VI des Vertrages zwischen der Republik Österreich, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit ("Durchführungsvereinbarung") wie folgt abzuändern:
+Artikel 1
+Artikel 3 Abs. 1 der Durchführungsvereinbarung erhält folgende Fassung:
+„1) Der Halterdatenaustausch gemäß Art. 13 Abs. 1 lit. c iVm Art. 40 Abs. 1 des Vertrages erfolgt automatisiert im elektronischen Austausch unter Verwendung von Eucaris (Europäisches Fahrzeug- und Führerschein-Informationssystem) über die jeweiligen zuständigen nationalen Stellen. Die Befugnisse der zuständigen nationalen Stellen richten sich nach dem geltenden Recht des betreffenden Vertragsstaates. Diese Stellen werden gemäß Art. 46 des Vertrages bei Hinterlegung der Ratifikationsurkunden oder im diplomatischen Wege wechselseitig kundgetan.“
+Artikel 2
+Artikel 4 Abs. 1 der Durchführungsvereinbarung erhält folgende Fassung:
+„1) Der Abruf erfolgt unter Angabe der Art der Zuwiderhandlung sowie des vollständigen Kennzeichens oder der vollständigen Fahrzeugidentifizierungsnummer.“
+Artikel 3
+Artikel 9 der Durchführungsvereinbarung entfällt, gleichzeitig wird die Nummerierung des Artikel 10 der Durchführungsvereinbarung auf die Nummerierung 9 angepasst.
+Artikel 4
+In der Anlage lautet die Auflistung nach der Überschrift „Für die Anfrage/Suche gemäß Artikel 4 erforderliche Einzeldaten:“
+Posten
+O/F 1
+Bemerkungen
+Angaben zum Fahrzeug
+Zulassungsstaat / Anfrageland
+O
+FL, A oder CH
+Amtliches Kennzeichen oder Fahrzeugidentifizierungsnummer
+O
+Amtliches Kennzeichen (Kontrollschild) des jeweiligen Landes, welches für die Halterermittlung angefragt wird.
+Die Spezifikationen der Kennzeichen/Kontrollschilder werden in der technischen Vereinbarung definiert.
+Angaben zum Delikt
+Deliktsstaat
+O
+Bezugsdatum des Delikts
+O
+Zweck der Suche
+O
+EUCARIS-Fall-Codes (z. B. EUCARIS-Fall-Code 13: Zuwiderhandlung im Straßenverkehr)
+Artikel 5
+(1) Diese Vereinbarung tritt am ersten Tag des zweiten Monats nach dem Tag in Kraft, an dem alle Vertragsstaaten dem Depositär gemäß Art. 61 des Vertrages zwischen der Republik Österreich, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit den Abschluss der für das Inkrafttreten der Vereinbarung erforderlichen innerstaatlichen Verfahren schriftlich mitgeteilt haben.
+(2) Diese Vereinbarung bleibt in Kraft, solange die Durchführungsvereinbarung in Kraft steht.
+Geschehen zu Bern am 6. März 2026 in drei Ausfertigungen, jeweils in deutscher Sprache.
+Für die Regierung der
+Republik Österreich:
+Josef Markus Wuketich
+Botschafter, Geschäftsträger a.i.
+Österreichische Botschaft Bern
+Für die Regierung der
+Schweizerischen
+Eidgenossenschaft:
+Jürg Röthlisberger
+Direktor des Bundesamts
+für Strassen
+Für die Regierung des
+Fürstentums Liechtenstein:
+Doris Frick
+Botschafterin des Fürstentums Liechtenstein in der Schweiz

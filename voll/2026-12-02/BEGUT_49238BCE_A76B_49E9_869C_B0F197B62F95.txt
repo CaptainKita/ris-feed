@@ -1,0 +1,83 @@
+RIS Dokument Entwurf
+Verordnung des Bundesministers für Innovation, Mobilität und Infrastruktur, mit der die Automatisiertes Fahren Verordnung geändert wird (4. Novelle zur AutomatFahrV)
+Auf Grund der §§ 34 Abs. 6 sowie 102 Abs. 3a des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. xx/202x wird verordnet:
+Die Automatisiertes Fahren Verordnung – AutomatFahrV, BGBl. II Nr. 402/2016, zuletzt geändert durch die Verordnung BGBl. II Nr. 287/2024, wird wie folgt geändert:
+1. Im gesamten Verordnungstext wird jeweils die Wortfolge „Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie“ durch die Wortfolge „Innovation, Mobilität und Infrastruktur“ ersetzt.
+2. In § 1 Abs. 3 Z 2 entfällt der Punkt am Ende der lit. k und folgende lit. l wird angefügt:
+„l) im Fall von Testfahrten nach dem Phasenmodell gemäß § 3a Angaben und Nachweise zur Erfüllung der Voraussetzungen sowie Angaben zum Bediener für den Ferneingriff.“
+3. § 1 Abs. 4 letzter Satz lautet:
+„Diese Bescheinigung ist den Organen des öffentlichen Sicherheitsdienstes oder der Straßenaufsicht zur Überwachung und Überprüfung auf Verlangen zur Verfügung zu stellen.“
+4. § 1 Abs. 5 und 6 lauten:
+„(5) Testfahrten dürfen in dem vom Antragsteller beantragten Zeitraum durchgeführt werden. Der jeweilige Testzeitraum darf 2 Jahre nicht übersteigen und ist in der Bescheinigung gemäß Abs. 4 anzuführen. Eine Verlängerung der Bescheinigung kann gestattet werden.
+(6) Nach Ende des Testzeitraumes ist dem Bundesminister für Innovation, Mobilität und Infrastruktur ein Bericht über die gewonnenen Erkenntnisse zu übermitteln. Insbesondere ist der Bundesminister für Innovation, Mobilität und Infrastruktur unverzüglich über kritische Situationen (das sind insbesondere Ereignisse, die eine Gefährdung von Menschen oder eine erhebliche Verkehrsbehinderung bewirken oder die funktionale Sicherheit beeinträchtigen) bzw. Unfälle und deren Ursachen zu informieren, die während der Testfahrten vorgefallen sind. Infolgedessen sind die Testfahrten bis auf Weiteres einzustellen und dürfen erst nach Freigabe des Bundesministers für Innovation, Mobilität und Infrastruktur wieder aufgenommen werden.“
+5. Nach § 3 werden folgende §§ 3a und 3b samt Überschriften eingefügt:
+„Phasenmodell für fahrerlose Fahrzeuge
+§ 3a.
+(1) Für die Anwendungsfälle des 2. Abschnittes dürfen Fahrzeuge, die mit automatisierten Fahrsystemen ausgestattet sind, entsprechend des festgelegten Phasenmodells erprobt werden. Das Fernlenken des Fahrzeuges ist nicht gestattet, ausgenommen davon sind Anwendungsfälle bis zu einer Geschwindigkeit von 6 km/h bei Gefahr in Verzug, zu Wartungszwecken oder zur Übernahme des Fahrzeuges nach einem risikominimierenden Manöver.
+(2) Das Modell zur Erprobung fahrerloser Fahrzeuge umfasst folgende Phasen in der angegebenen Reihenfolge:
+1.
+in Phase 1 erfolgt die permanente Überwachung durch einen Lenker im Fahrzeug, dieser ist letztverantwortlich um auf unvorhergesehene Verkehrssituationen zu reagieren und hat im Anlassfall die Fahraufgaben unverzüglich wieder zu übernehmen. Der Lenker wird von einem Bediener für den Ferneingriff im Hintergrund unterstützt,
+2.
+in Phase 2 erfolgt die primäre Überwachung der Fahraufgaben durch den Bediener für den Ferneingriff, dieser ist letztverantwortlich für die Durchführung der Fahraufgaben und Überwachung des Fahrzeuges, wobei zusätzlich eine physische Person (die dem Antragsteller als Aufsichtsperson zuzuordnen ist) für Notsituationen im Fahrzeug zur Verfügung stehen muss und im Anlassfall unverzüglich eingriffs- bzw. übernahmefähig sein muss, insbesondere wenn der Bediener für den Ferneingriff dazu auffordert oder wenn dies zur sicheren Fahrzeugführung erforderlich ist,
+3.
+in Phase 3 erfolgt die Überwachung ausschließlich und permanent durch den Bediener für den Ferneingriff.
+Für jede Phase ist die Ausstellung einer Testbescheinigung des Bundesministers für Innovation, Mobilität und Infrastruktur erforderlich.
+(3) Der Übergang in die nächsthöhere Phase kann nach einem regelmäßigen Betrieb und einem geeigneten Nachweis über den sicheren und einwandfreien Betrieb von fahrerlosen Fahrzeugen beantragt werden. Die Dauer des regelmäßigen Betriebes hat in Phase 1 mindestens 2 Monate, in Phase 2 mindestens 2 Monate und in Phase 3 mindestens 3 Monate zu betragen. Während dieser Zeit darf es zu keinen kritischen Situationen bzw. Unfällen gekommen sein, die auf ein Fehlverhalten des fahrerlosen Fahrsystems zurückzuführen sind. Im Fall von Störungen während des Testbetriebes ist dem Antrag zusätzlich eine Beschreibung sowie allfällig durchgeführter Maßnahmen zur Behebung des Störfalles vorzulegen.
+(4) Der geeignete Nachweis ist durch eine unabhängige technische Prüfeinrichtung zu erbringen. Dieser hat insbesondere eine Auflistung über die erfolgreiche Absolvierung verschiedener Verkehrssituation zu enthalten, welche vom Antragsteller als risikobehaftete Szenarien für den Anwendungsbereich identifiziert wurden; es sind auch Informationen über das jeweilige Verhalten des Fahrzeuges während der Szenarien sowie die verwendeten Schlüsselkennzahlen (Key Performance Indicators) anzugeben.
+(5) Die im Fahrzeug verbauten Fahrsysteme sind derart auszugestalten, dass ein Eingriff des Lenkers oder des Bedieners für den Ferneingriff in Notsituationen technisch möglich ist.
+(6) Es sind geeignete Räumlichkeiten zur Erfüllung der Aufgaben des Bedieners für den Ferneingriff vom Antragsteller sicherzustellen. Die Räumlichkeiten müssen innerhalb des Bundesgebietes liegen.
+(7) Die Infrastruktur muss so ausgestaltet sein, dass der Bediener für den Ferneingriff seinen Pflichten und Aufgaben entsprechend nachkommen kann. Zudem ist eine ausreichend stabile und vor unautorisierten Eingriffen geschützte Verbindung zum Fahrzeug sicherzustellen.
+(8) Für operative Zwecke kann, unabhängig vom Bediener für den Ferneingriff, für nicht eingriffsrelevante Aufgaben eine organisatorische Einheit zur Verfügung gestellt werden, die für die Koordinierung von fahrerlosen Fahrzeugen im Einsatzbereich verantwortlich ist. Sie dient zur Unterstützung des Bedieners für den Ferneingriff, um Situationen handhaben zu können, welche keinen unmittelbaren Sicherheitsaspekt sowie Auswirkungen auf die funktionale Sicherheit aufweisen oder eine unverzügliche Eingriffs- oder Übernahmetätigkeit erfordern. Der Einsatzbereich des fahrerlosen Fahrzeuges muss gegebenenfalls innerhalb einer angemessenen Zeit erreichbar sein.
+Bediener für den Ferneingriff
+§ 3b.
+(1) Für Testfahrten dürfen nur solche Bediener für den Ferneingriff eingesetzt werden, die im Besitz einer entsprechenden Lenkberechtigung für die jeweilige Fahrzeugklasse sind, sich nicht mehr in der Probezeit befinden und die vom Hersteller des Fahrzeuges oder des automatisierten Fahrsystems entsprechend geschult und mit dem jeweiligen System vertraut sind. Es ist ein Nachweis über ein adäquates Training im Sinne einer Grundqualifikation zu erbringen, welcher im Falle von Weiterentwicklungen oder Updates aktuell zu halten ist; dies gilt nicht für Anwendungsfälle des Bundesministeriums für Landesverteidigung.
+(2) Der Bediener für den Ferneingriff hat die Überwachung des fahrerlosen Fahrzeuges sowie eine zeitgerechte Überprüfung und Bestätigung der vom automatisierten Fahrsystem vorgeschlagenen Fahrmanöver entsprechend der Verantwortlichkeiten nach dem Phasenmodell gemäß § 3a vorzunehmen. Erfolgt keine Rückmeldung oder fällt die Verbindung zum Fahrzeug aus, hat das Fahrzeug unverzüglich eigenständige risikominimierende Maßnahmen zu setzen, das betrifft insbesondere die Reduzierung der Geschwindigkeit und die Spurhaltung. Dauert der Zustand an, hat das Fahrzeug ein risikominimierendes Manöver einzuleiten, um einen sicheren Zustand herzustellen, erforderlichenfalls bis zum Stillstand.
+(3) Ein Bediener für den Ferneingriff darf in Phase 1 die Überwachung von mehreren Fahrzeugen, in Phase 2 und 3 nur von einem Fahrzeug übernehmen. Der Bediener für den Ferneingriff gilt in Phase 2 und 3 als Lenker des Fahrzeuges.
+(4) Der Bediener für den Ferneingriff hat bei der Ausübung seiner Aufgaben insbesondere folgende Pflichten zu beachten:
+1.
+vor der Inbetriebnahme des Fahrzeuges ist zu überprüfen, ob dieses verkehrs- und betriebssicher und die Infrastruktur, die für die Wahrnehmung der Fahraufgaben erforderlich ist, funktionstüchtig ist,
+2.
+wenn das System aktiv ist, ist das Fahrzeug permanent zu überwachen,
+3.
+die vorgeschlagenen Fahrmanöver sind zu überprüfen und im Sinne der Verkehrssicherheit auszuführen; ist kein sicheres Fahrmanöver möglich sind unverzüglich risikominimierende Maßnahmen einzuleiten,
+4.
+im Falle von erkennbaren kritischen Situationen ist stets, auch ohne Aufforderung des Fahrzeuges, einzugreifen und sind unverzüglich risikominimierende Maßnahmen einzuleiten,
+5.
+es muss zu jeder Zeit der Kontakt von und zu Fahrzeuginsassen oder in unmittelbarer Nähe zum Fahrzeug befindlichen Dritten möglich sein, um auf Meldungen oder Ereignisse reagieren zu können.
+Für die in Ziffer 1 und 5 vorgesehenen Pflichten darf sich der Bediener für den Ferneingriff auch einer geeigneten Vertretung bedienen.“
+6. In § 7 Abs. 1 wird die Zahl „50“ durch die Zahl „100“ ersetzt.
+7. In § 7 Abs. 4 und 5, § 7b Abs. 4 und 5, § 9a Abs. 4 und 6, § 9b Abs. 5, § 9c Abs. 4 wird jeweils nach dem Wort „Lenker“ die Wortfolge „oder Bediener für den Ferneingriff“ eingefügt.
+8. § 7 Abs. 6 lautet:
+„(6) Das System darf bis zu einer maximalen Geschwindigkeit von 30 km/h, im Falle von genehmigten Fahrzeugen bis 100 km/h, getestet werden. Die tatsächlich zulässige Geschwindigkeit beim Testen basiert jedenfalls auf den Ergebnissen der Streckenanalyse und Risikobewertung sowie den bauartbedingten Grenzen des Fahrzeuges sowie des automatisierten Fahrsystems.“
+9. In § 7 Abs. 7 entfällt die Wortfolge „, jedoch nicht gewerblich,“ .
+10. Dem § 7 wird folgender Abs. 8 angefügt:
+„(8) Die gewerbliche Beförderung von Personen ist mit genehmigten Fahrzeugen gestattet.“
+11. In § 7b Abs. 1 wird die Zahl „50“ durch die Zahl „70“ ersetzt.
+12. § 7b Abs. 6 lautet:
+„(6) Das System darf bis zu einer maximalen Geschwindigkeit von 30 km/h, im Falle von genehmigten Fahrzeugen bis 70 km/h, getestet werden. Die tatsächlich zulässige Geschwindigkeit beim Testen basiert jedenfalls auf den Ergebnissen der Streckenanalyse und Risikobewertung sowie den bauartbedingten Grenzen des Fahrzeuges sowie des automatisierten Fahrsystems.“
+13. Dem § 7b wird folgender Abs. 8 angefügt:
+„(8) Die gewerbliche Beförderung von Gütern ist mit genehmigten Fahrzeugen gestattet.“
+14. § 9a Abs. 5 lautet:
+„(5) Solange das System aktiviert ist, ist der Lenker von den Verpflichtungen, den Lenkerplatz einzunehmen und die Lenkvorrichtung während des Fahrens mit mindestens einer Hand festzuhalten, enthoben. Solange das System aktiviert ist, muss sich der Lenker in unmittelbarer Nähe zum Fahrzeug befinden, ausgenommen in Phase 3 gemäß § 3a Abs. 2, und sämtliche Fahrbewegungen überwachen. Für Bediener für den Ferneingriff gelten die Pflichten gemäß § 3b.“
+15. § 9b Abs. 7 lautet:
+„(7) Solange das System aktiviert ist und bei einer maximalen Geschwindigkeit von 10 km/h darf der Lenker sich auch außerhalb des Fahrzeuges befinden, sofern der Überblick über die Verkehrssituation gegeben ist und er jederzeit in die Fahrzeugsteuerung eingreifen kann. Der Lenker muss sich in unmittelbarer Nähe zum Fahrzeug befinden, ausgenommen in Phase 3 gemäß § 3a Abs. 2, und sämtliche Fahrbewegungen überwachen. Für Bediener für den Ferneingriff gelten die Pflichten gemäß § 3b.“
+16. § 9c Abs. 1 lautet:
+„(1) Im Sinne dieser Verordnung gilt als automatisiertes Absicherungsfahrzeug ein genehmigtes Fahrzeug der Klassen M oder N, das mit einem System ausgerüstet ist, das in der Lage ist, bei einer Geschwindigkeit bis zu 20 km/h alle Fahraufgaben zu übernehmen, und ausschließlich zu Absicherungszwecken verwendet wird.“
+17. § 9c Abs. 7 lautet:
+„(7) Solange das System aktiviert ist und bei einer maximalen Geschwindigkeit von 10 km/h darf der Lenker sich auch außerhalb des Fahrzeuges befinden, sofern der Überblick über die Verkehrssituation gegeben ist und er jederzeit in die Fahrzeugsteuerung eingreifen kann. Der Lenker muss sich in unmittelbarer Nähe zum Fahrzeug befinden, ausgenommen in Phase 3 gemäß § 3a Abs. 2, und sämtliche Fahrbewegungen überwachen. Für Bediener für den Ferneingriff gelten die Pflichten gemäß § 3b.“
+18. In § 10 Abs. 1 wird die Bezeichnung „ECE“ durch „UN“ ersetzt.
+19. In § 11 Abs. 1 wird die Bezeichnung „ECE“ durch „UN“ ersetzt.
+20. Nach § 11 wird folgender § 11a samt Überschrift angefügt:
+„Driver Control Assistance Systems (DCAS) mit automatischem Spurwechsel
+§ 11a.
+(1) Im Sinne dieser Verordnung gilt als Driver Control Assistance Systems (DCAS) mit automatischem Spurwechsel ein Fahrerassistenzsystem, das den Lenker bei der Längs- und Querführung des Fahrzeugs unterstützt und einen automatischen Spurwechselvorgang auf Autobahnen und Schnellstraßen im Sinne der UN-Regelung Nr. 171 durchführen kann.
+(2) Sobald der Lenker auf die Autobahn oder Schnellstraße aufgefahren ist und sich in den fließenden Verkehr eingereiht hat, darf er das System aktivieren.
+(3) Solange das System aktiviert ist, ist der Lenker von der Verpflichtung die Lenkvorrichtung während des Fahrens mit mindestens einer Hand festzuhalten enthoben.
+(4) Der Lenker hat die Fahraufgaben unverzüglich zu übernehmen, sobald das System dazu auffordert oder wenn die Voraussetzungen für die bestimmungsgemäße Verwendung nicht mehr gegeben sind, das liegt insbesondere vor Baustellenbereichen oder vor dem Erreichen der Ausfahrt vor.
+(5) Es muss eine Notfallvorrichtung vorhanden sein, mit der das System unverzüglich deaktiviert oder übersteuert werden kann. Wenn es zu einer kritischen Situation kommt, hat der Lenker unverzüglich einzugreifen, erforderlichenfalls durch die Betätigung der Notfallvorrichtung, und die übertragenen Fahraufgaben wieder zu übernehmen.
+(6) Das System darf nur nach Herstellerangaben und ausschließlich auf Autobahnen und Schnellstraßen, jedoch nicht in Baustellenbereichen, verwendet werden. Der Lenker hat sich vor der erstmaligen Verwendung des Systems über dessen Funktionalitäten zu informieren.
+(7) Das System darf in Fahrzeugen der Klassen M und N verwendet werden.“
+21. Dem § 12 wird folgender Abs. 4 angefügt:
+„(4) § 1 Abs. 3 Z 2 und Z 2 lit. l, Abs. 4, 5 und 6, § 3a sowie § 3b jeweils samt Überschrift, § 5 Abs. 3, § 7 Abs. 1, 4, 5, 6, 7 und 8, § 7b Abs. 1, 4, 5, 6 und 8, § 9a Abs. 4, 5 und 6, § 9b Abs. 5 und 7, § 9c Abs. 1, 4 und 7, § 10 Abs. 1, § 11 Abs. 1 sowie § 11a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. xx/202x treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft.“
+22. Dem § 13 wird folgender Abs. 4 angefügt:
+„(4) § 3a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. xx/202x ist nur auf Testfälle anwendbar, für die nach Inkrafttreten dieser Bestimmung eine Testbescheinigung ausgestellt wird. Testfälle, für die vor dem Inkrafttreten der Verordnung BGBl. II Nr. xx/202x eine Testbescheinigung ausgestellt wurde, behalten entsprechend ihres Berechtigungsumfanges ihre Gültigkeit bis zum Ablauf des in der Testbescheinigung genannten Zeitraumes, die §§ 3a und 3b sind nicht anwendbar. Ein Umstieg in das Phasenmodell zur Erprobung von fahrerlosen Fahrzeugen gemäß § 3a in der Fassung der genannten Verordnung ist unter dem Nachweis ergänzender Unterlagen möglich. Die Ausstellung einer neuen Testbescheinigung ist jedoch in jedem Fall erforderlich.“

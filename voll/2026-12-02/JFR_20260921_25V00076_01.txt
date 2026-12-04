@@ -1,0 +1,16 @@
+RIS Dokument Gericht
+Verfassungsgerichtshof
+Entscheidungsdatum
+21.09.2026
+Geschäftszahl
+V76/2025
+Leitsatz
+Keine Gesetzwidrigkeit einer GeschwindigkeitsbeschränkungsV der Bezirkshauptmannschaft Gmunden; (ausnahmsweise) Zulässigkeit der Aufstellung eines Straßenverkehrszeichens außerhalb des maximal erlaubten Abstands zum Fahrbahnrand der Freilandstraße auf Grund der geringen Breite des Grünstreifens und der Einhaltung des Lichtraumprofiles
+Rechtssatz
+Abweisung eines Antrags der LVwG Oberösterreich auf Aufhebung der GeschwindigkeitsbeschränkungsV der BH Gmunden vom 19.11.2013, VerkR10-663-2013, betreffend die B166 Pass-Gschütt-Straße im Bereich dem Gemeinde Gosau.
+Gemäß §48 Abs5 zweiter Satz StVO 1960 idF vor BGBl I 122/2022 durfte bei seitlicher Anbringung der seitliche Abstand zwischen dem der Fahrbahn zunächst liegenden Rand eines Straßenverkehrszeichens und dem Fahrbahnrand auf Freilandstraßen nur in Ausnahmefällen weniger als 1 m und mehr als 2,50 m betragen.
+§1 der GeschwindigkeitsbeschränkungsV normiert eine Geschwindigkeitsbeschränkung von 70 km/h auf der B166 Pass-Gschütt-Straße zwischen Strkm 36,679 und Strkm 38,202 in beide Fahrtrichtungen. Ausweislich der vorgelegten Akten ist das bei Strkm 38,202 aufgestellte Straßenverkehrszeichen betreffend das Ende der Geschwindigkeitsbeschränkung von 70 km/h in einem Abstand von 4,50 m zum rechten Fahrbahnrand positioniert. Rechts neben der Fahrbahn verläuft zunächst ein etwa 90 cm breiter Grünstreifen und rechts davon ein Geh- und Radweg, an dessen rechter Seite das in Rede stehende Straßenverkehrszeichen aufgestellt ist.
+Die verordnungserlassende Behörde legt in ihrer Äußerung dar, dass eine Aufstellung des Straßenverkehrszeichens auf dem Grünstreifen auf Grund seiner Breite von 90 cm unter Hinweis auf die Einhaltung des Lichtraumprofiles nicht möglich sei und das Straßenverkehrszeichen jedenfalls leicht und rechtzeitig erkennbar erscheine.
+Damit liegt ein Ausnahmefall iSd §48 Abs5 zweiter Satz StVO 1960 vor, bei dem der seitliche Abstand zwischen dem der Fahrbahn zunächst liegenden Rand eines Straßenverkehrszeichens und dem Fahrbahnrand mehr als 2,50 m betragen darf. Das Bedenken des LVwG Oberösterreich, die Verordnung sei nicht ordnungsgemäß kundgemacht, trifft nicht zu.
+European Case Law Identifier
+ECLI:AT:VFGH:2026:V76.2025

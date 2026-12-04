@@ -1,0 +1,16 @@
+RIS Dokument Gericht
+Verfassungsgerichtshof
+Entscheidungsdatum
+21.09.2026
+Geschäftszahl
+V77/2025 (V77/2025-9)
+Leitsatz
+Aufhebung einer ÜberholverbotsV der Bezirkshauptmannschaft Gmunden mangels gesetzmäßiger Kundmachung; Überschreitung des gesetzlich zugelassenen Abstands des Straßenverkehrszeichen vom rechten Fahrbahnrand einer Freilandstraße mangels Vorliegens eines Ausnahmefalls
+Rechtssatz
+Gesetzwidrigkeit der ÜberholverbotsV der BH Gmunden vom 23.07.2009, ZVerkR10-8-14-2008, betreffend die B166 Pass-Gschütt-Straße.
+Gemäß §48 Abs5 zweiter Satz StVO 1960 idF vor BGBl I 122/2022, durfte bei seitlicher Anbringung der seitliche Abstand zwischen dem der Fahrbahn zunächst liegenden Rand eines Straßenverkehrszeichens und dem Fahrbahnrand auf Freilandstraßen nur in Ausnahmefällen weniger als 1 m und mehr als 2,50 m betragen. Grundsätzlich sind nach §48 Abs2 StVO 1960 Straßenverkehrszeichen auf der rechten Straßenseite oder oberhalb der Fahrbahn anzubringen, sofern sich aus der StVO 1960 nichts anderes ergibt; die zusätzliche Anbringung an anderen Stellen ist zulässig. Abweichend davon sieht §52 lita Z4a StVO 1960 vor, dass das Vorschriftszeichen "ÜBERHOLEN VERBOTEN" an beiden Seiten der Fahrbahn anzubringen ist.
+§1 der ÜberholverbotsV normiert ein Überholverbot – mit näher bezeichneten Einschränkungen – auf der B166 Pass-Gschütt-Straße zwischen Strkm 37,186 und Strkm 37,772 in beide Fahrtrichtungen. Ausweislich der vorgelegten Akten befindet sich bei Strkm 37,186 auf beiden Seiten der Fahrbahn jeweils ein Vorschriftszeichen betreffend den Beginn des Überholverbotes. Das linke der beiden Straßenverkehrszeichen ist in einem Abstand von 1,10 m zum linken Fahrbahnrand positioniert. Rechts neben der Fahrbahn verläuft zunächst ein Grünstreifen und rechts davon ein Geh- und Radweg, an dessen rechter Seite das zweite Straßenverkehrszeichen in einem Abstand von 4,65 m zum rechten Fahrbahnrand aufgestellt ist.
+Die verordnungserlassende Behörde räumt in ihrer Äußerung ein, dass eine Anbringung des Straßenverkehrszeichens im Hinblick auf die "vorhandene Breite" auch auf dem rechts neben der Fahrbahn verlaufenden Grünstreifen möglich wäre. Der Standort des Straßenverkehrszeichens neben dem Geh- und Radweg sei aber zur Vereinfachung des Winterdienstes gewählt worden. Damit vermag die verordnungserlassende Behörde keinen Ausnahmefall iSd §48 Abs5 zweiter Satz StVO 1960 darzulegen. Auch das Argument der verordnungserlassenden Behörde, dass das entsprechende Vorschriftszeichen ohnehin auch am linken Fahrbahnrand im Abstand von 1,10 m angebracht sei und somit eine leichte und rechtzeitige Erkennbarkeit trotzdem gegeben scheine, verfängt nicht, weil §52 lita Z4a StVO 1960 gerade verlangt, dass das Vorschriftszeichen "ÜBERHOLEN VERBOTEN" auf beiden Seiten der Fahrbahn anzubringen ist.
+Da das in Rede stehende Straßenverkehrszeichen in einem seitlichen Abstand von 4,65 m zum Fahrbahnrand aufgestellt ist und der seitliche Abstand somit mehr als 2,50 m beträgt, liegt im vorliegenden Fall eine nicht gesetzmäßige Kundmachung im Hinblick auf §48 Abs5 StVO 1960 vor.
+European Case Law Identifier
+ECLI:AT:VFGH:2026:V77.2025

@@ -1,0 +1,463 @@
+{
+ "erzeugt": "2026-12-03T05:30:01+01:00",
+ "fenster": "EinerWoche",
+ "quellen": {
+  "Bundesrecht/BgblAuth": {
+   "neu": 7,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/Begut": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/RegV": {
+   "neu": 7,
+   "abgeschnitten": false
+  },
+  "Judikatur/Justiz": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vfgh": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vwgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Lvwg": {
+   "neu": 9,
+   "abgeschnitten": false
+  }
+ },
+ "fehler": [],
+ "dokumente": [
+  {
+   "id": "BGBLA_2026_I_108",
+   "app": "BgblAuth",
+   "Kurztitel": "Bundesgesetz über die Förderung der Zeitungszustellung (Zeitungszustellungs-Förderungsgesetz – ZZFG) sowie Änderung des KommAustria-Gesetzes und des Medienkooperations- und -förderungs-Transparenzgesetzes",
+   "Titel": "Bundesgesetz, mit dem ein Bundesgesetz über die Förderung der Zeitungszustellung (Zeitungszustellungs-Förderungsgesetz – ZZFG) erlassen sowie das KommAustria-Gesetz und das Medienkooperations- und -förderungs-Transparenzgesetz geändert werden ",
+   "Ausgabedatum": "2026-12-02",
+   "Typ": "Bundesgesetz",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_108/BGBLA_2026_I_108.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_I_108",
+   "text_datei": "voll/2026-12-03/BGBLA_2026_I_108.txt",
+   "zeichen": 14734,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 2. Dezember 2026\nTeil I\n108. Bundesgesetz:\nBundesgesetz über die Förderung der Zeitungszustellung (Zeitungszustellungs-Förderungsgesetz – ZZFG) sowie Änderung des KommAustria-Gesetzes und des Medienkooperations- und -förderungs-Transparenzgesetzes\n(NR: GP XXVIII AB 684 S. 105. BR: AB 11894 S. 998.)\n108. Bundesgesetz, mit dem ein Bundesgesetz über die Förderung der Zeitungszustellung (Zeitungszustellungs-Förderungsgesetz – ZZFG) erlassen sowie das KommAustria-Gesetz und das Medienkooperations- und -förderungs-Transparenzgesetz geändert werden\nDer Nationalrat hat beschlossen:\nArtikel 1\nBundesgesetz über die Förderung der Zeitungszustellung (Zeitungszustellungs-Förderungsgesetz – ZZFG)\nInhaltsverzeichnis\n1. Abschnitt\nAllgemeines\n§ 1.\nFörderziel\n§ 2.\nBegriffsbestimmungen\n2. Abschnitt\nFördervoraussetzungen, Berechnung und Aufteilung\n§ 3.\nFördervoraussetzungen\n§ 4.\nBerechnung und Aufteilung\n3. Abschnitt\nZuständigkeit, Einbringung und Abwicklung\n§ 5.\nKommunikationsbehörde Austria\n§ 6.\nRichtlinien\n§ 7.\nFachbeirat\n§ 8.\nFristen, Nachweise und Belege\n§ 9.\nBeobachtungszeitraum, Auszahlung\n4. Abschnitt\nSchlussbestimmungen\n§ 10.\nVerweisungen\n§ 11.\nVollziehung\n§ 12.\nInkrafttreten und Übergangsbestimmungen\n1. Abschnitt\nAllgemeines\nFörderziel\n§ 1.\nDer Bund unterstützt Medieninhaber im Sinne von § 1 Abs. 1 Z 8 des Mediengesetzes – MedienG, BGBl. Nr. 314/1981, bei der Verbreitung periodisch erscheinender Druc [...]"
+  },
+  {
+   "id": "BGBLA_2026_I_107",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung des KommAustria-Gesetzes",
+   "Titel": "Bundesgesetz, mit dem das KommAustria-Gesetz geändert wird",
+   "Ausgabedatum": "2026-12-02",
+   "Typ": "Bundesgesetz",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_107/BGBLA_2026_I_107.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_I_107",
+   "text_datei": "voll/2026-12-03/BGBLA_2026_I_107.txt",
+   "zeichen": 1061,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 2. Dezember 2026\nTeil I\n107. Bundesgesetz:\nÄnderung des KommAustria-Gesetzes\n(NR: GP XXVIII AB 683 S. 105. BR: AB 11893 S. 998.)\n107. Bundesgesetz, mit dem das KommAustria-Gesetz geändert wird\nDer Nationalrat hat beschlossen:\nDas KommAustria-Gesetz – KOG, BGBl. I Nr. 32/2001, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 21/2026, wird wie folgt geändert:\n1. In § 33a Abs. 2 wird die Zahl „20“ durch die Zahl „24“ ersetzt.\n2. Dem § 44 wird folgender Abs. 41 angefügt:\n„(41) § 33a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2026 tritt mit 1. Jänner 2027 in Kraft. Der 3a. Abschnitt tritt mit Ablauf des 31. Oktober 2027 außer Kraft. Für die Abwicklung der bis 31. Oktober 2027 zugesagten Förderungen sind die Bestimmungen des 3a. Abschnitts in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2026 weiterhin anzuwenden und die dafür vom Bund zur Verfügung zu stellenden Mittel sind per 31. Jänner 2028 an die RTR GmbH zu überweisen.“\nVan der Bellen\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_I_106",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung des Qualitäts-Journalismus-Förderungs-Gesetzes",
+   "Titel": "Bundesgesetz, mit dem das Qualitäts-Journalismus-Förderungs-Gesetz geändert wird ",
+   "Ausgabedatum": "2026-12-02",
+   "Typ": "Bundesgesetz",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_106/BGBLA_2026_I_106.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_I_106",
+   "text_datei": "voll/2026-12-03/BGBLA_2026_I_106.txt",
+   "zeichen": 5869,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 2. Dezember 2026\nTeil I\n106. Bundesgesetz:\nÄnderung des Qualitäts-Journalismus-Förderungs-Gesetzes\n(NR: GP XXVIII IA 1162/A AB 682 S. 105. BR: AB 11892 S. 998.)\n106. Bundesgesetz, mit dem das Qualitäts-Journalismus-Förderungs-Gesetz geändert wird\nDer Nationalrat hat beschlossen:\nDas Qualitäts-Journalismus-Förderungs-Gesetz – QJF-G, BGBl. I Nr. 163/2023, in der Fassung der Bundesministeriengesetz-Novelle 2025, BGBL. I Nr. 10/2025, wird wie folgt geändert:\n1. Im Inhaltsverzeichnis wird der Eintrag\n„6. Abschnitt\nFörderung der Selbstkontrolle, von Presseclubs und von Medienforschungs-Projekten“\ndurch folgenden Eintrag ersetzt:\n„6. Abschnitt\nFörderung von Einrichtungen und Medienforschungsprojekten“\n2. Im Inhaltsverzeichnis wird nach dem Eintrag zu § 15 folgender Eintrag eingefügt:\n„§ 15a.\nUnabhängige Kontaktstelle“\n3. § 3 Abs. 1 Z 5 lautet:\n„5.\nFörderung repräsentativer Selbstkontrolleinrichtungen im Print- und Online-Bereich, von Presseclubs sowie der Tätigkeit unabhängiger Kontaktstellen zur Sicherheit von Journalistinnen und Journalisten: 392 500 Euro, wovon\na)\n230 000 Euro für die Förderung der Selbstkontrolle,\nb)\n62 500 Euro für die Förderung von Presseclubs und\nc)\n100 000 Euro für die Förderung der Tätigkeit einer unabhängigen Kontaktstelle\nvorzusehen sind, sowie“\n4. Die Überschrift des 6. Abschnitts lautet:\n„Förderung von Einrichtungen und Medienforschungsprojekten“\n5. Nach § 15 wird fol [...]"
+  },
+  {
+   "id": "BGBLA_2026_I_105",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung des Schulunterrichtsgesetzes, des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge sowie des Hochschulgesetzes 2005",
+   "Titel": "Bundesgesetz, mit dem das Schulunterrichtsgesetz, das Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge und das Hochschulgesetz 2005 geändert werden",
+   "Ausgabedatum": "2026-12-02",
+   "Typ": "Bundesgesetz",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_105/BGBLA_2026_I_105.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_I_105",
+   "text_datei": "voll/2026-12-03/BGBLA_2026_I_105.txt",
+   "zeichen": 16754,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 2. Dezember 2026\nTeil I\n105. Bundesgesetz:\nÄnderung des Schulunterrichtsgesetzes, des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge sowie des Hochschulgesetzes 2005\n(NR: GP XXVIII RV 650 AB 690 S. 105. BR: AB 11890 S. 998.)\n105. Bundesgesetz, mit dem das Schulunterrichtsgesetz, das Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge und das Hochschulgesetz 2005 geändert werden\nDer Nationalrat hat beschlossen:\nInhaltsverzeichnis\nArtikel 1\nÄnderung des Schulunterrichtsgesetzes\nArtikel 2\nÄnderung des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge\nArtikel 3\nÄnderung des Hochschulgesetzes 2005\nArtikel 1\nÄnderung des Schulunterrichtsgesetzes\nDas Schulunterrichtsgesetz, BGBl. Nr. 472/1986, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 76/2026, wird wie folgt geändert:\n1. Dem § 18 Abs. 1 wird folgender Satz angefügt:\n„Bei der Durchführung von Leistungsfeststellungen zulässige Hilfsmittel sind dem Schüler rechtzeitig bekanntzugeben.“\n2. Dem § 18 Abs. 4 wird folgender Satz angefügt:\n„Wenn eine Schülerin oder ein Schüler bei einer Leistungsfeststellung Gegenstände einsatzbereit mitführt, die als Hilfsmittel geeignet aber nicht zugelassen sind, so ist die Leistungsfeststellung der jeweiligen Schülerin bzw. des jeweiligen Schülers unverzüglich zu beenden und eine allfällige Leistung nicht zu beurteilen.“\n3. In § [...]"
+  },
+  {
+   "id": "BGBLA_2026_I_104",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung des Normverbrauchsabgabegesetzes",
+   "Titel": "Bundesgesetz, mit dem das Normverbrauchsabgabegesetz geändert wird",
+   "Ausgabedatum": "2026-12-02",
+   "Typ": "Bundesgesetz",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_104/BGBLA_2026_I_104.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_I_104",
+   "text_datei": "voll/2026-12-03/BGBLA_2026_I_104.txt",
+   "zeichen": 3518,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 2. Dezember 2026\nTeil I\n104. Bundesgesetz:\nÄnderung des Normverbrauchsabgabegesetzes\n(NR: GP XXVIII IA 1163/A AB 707 S. 105. BR: AB 11898 S. 998.)\n104. Bundesgesetz, mit dem das Normverbrauchsabgabegesetz geändert wird\nDer Nationalrat hat beschlossen:\nÄnderung des Normverbrauchsabgabegesetzes\nDas Normverbrauchsabgabegesetz, BGBl. Nr. 695/1991, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 62/2026, wird wie folgt geändert:\n1. § 3 Abs. 2 wird wie folgt geändert:\na) In Z 2 entfallen die lit. a und b sowie der Schlussteil.\nb) Z 3 lautet:\n„3.\nVorgänge in Bezug auf Kraftfahrzeuge, die als Einsatzfahrzeuge zur vorwiegenden Verwendung (mehr als 80%)\n–\ndurch eine Gebietskörperschaft im Bereich des öffentlichen Sicherheitsdienstes, des Amtes für Betrugsbekämpfung, des Zollamtes Österreich, der Justizwache und des Bundesheeres oder\n–\ndurch eine Feuerwehr,\njeweils zur Erfüllung ihrer Aufgaben bestimmt sind, sofern die Zulassung für die jeweilige Organisation bescheinigt wird.“\nc) Es wird folgende Z 4 angefügt:\n„4.\nFür die Inanspruchnahme einer Befreiung gemäß Z 2 oder 3 gilt Folgendes:\na)\nIn jenen Fällen, in denen der Abgabenschuldner ein Unternehmer gemäß § 4 Z 1 ist, muss die Bescheinigung dem Unternehmer\n–\nin Fällen der Z 2 innerhalb von zwei Wochen,\n–\nin Fällen der Z 3 innerhalb von drei Monaten,\nab Lieferung vorgelegt werden. Wird die Bescheinigung nicht innerhalb dieser Frist vorgelegt, geh [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_339",
+   "app": "BgblAuth",
+   "Kurztitel": "Bundeshaftungsobergrenzenverordnung 2026",
+   "Titel": "Verordnung des Bundesministers für Finanzen zur Festlegung der außerbudgetären Einheiten des Bundes gemäß Bundeshaftungsobergrenzengesetz (Bundeshaftungsobergrenzenverordnung 2026)",
+   "Ausgabedatum": "2026-12-02",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_339/BGBLA_2026_II_339.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_339",
+   "text_datei": "voll/2026-12-03/BGBLA_2026_II_339.txt",
+   "zeichen": 21777,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 2. Dezember 2026\nTeil II\n339. Verordnung:\nBundeshaftungsobergrenzenverordnung 2026\n339. Verordnung des Bundesministers für Finanzen zur Festlegung der außerbudgetären Einheiten des Bundes gemäß Bundeshaftungsobergrenzengesetz (Bundeshaftungsobergrenzenverordnung 2026)\nAufgrund des § 3 Abs. 1 des Bundeshaftungsobergrenzengesetzes, BGBl. I Nr. 149/2011, zuletzt geändert durch BGBl. I Nr. 11/2020, wird verordnet:\nAußerbudgetäre Einheiten\n§ 1.\nFolgende außerbudgetäre Einheiten des Bundes sind dem Sektor Staat, Teilsektor Bund, zuzurechnen:\n1.\nABBAG – Abbaumanagementgesellschaft des Bundes\n2.\nAbschlussprüferaufsichtsbehörde (APAB)\n3.\nAgentur für Qualitätssicherung und Akkreditierung Austria\n4.\nAgentur für Rechnungswesen GKP GmbH\n5.\nAgrarmarkt Austria\n6.\nAgrarmarkt Austria Marketing GmbH\n7.\nAIT Austrian Institute of Technology GmbH\n8.\nAkademie der bildenden Künste Wien\n9.\nAkademie- Gebäude-Errichtungs- und Instandhaltungs-GmbH\n10.\nAlbertina\n11.\nAnlegerentschädigung von Wertpapierfirmen GmbH\n12.\nAnzengrubergasse Errichtungs- und Verwertungs GmbH\n13.\nArbeitsmarktservice Österreich\n14.\nARE Austrian Real Estate Development GmbH\n15.\nARE Austrian Real Estate GmbH\n16.\nARE BET VG FÜNF Beteiligungsverwaltungs GmbH\n17.\nARE BET VG VIER Beteiligungsverwaltungs GmbH\n18.\nARE Beteiligungen GmbH\n19.\nARE DE PARS GmbH\n20.\nARE DEV VG ACHTUNDZWANZIG Beteiligungsverwaltungs GmbH\n21.\nARE DEV VG SIEBENUNDZWANZIG Beteil [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_338",
+   "app": "BgblAuth",
+   "Kurztitel": "IESG-Zuschlagsverordnung",
+   "Titel": "Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Zuschlag zum Arbeitslosenversicherungsbeitrag gemäß dem Insolvenz-Entgeltsicherungsgesetz ab dem 1. Jänner 2027 festgesetzt wird (IESG-Zuschlagsverordnung)",
+   "Ausgabedatum": "2026-12-02",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_338/BGBLA_2026_II_338.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_338",
+   "text_datei": "voll/2026-12-03/BGBLA_2026_II_338.txt",
+   "zeichen": 855,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 2. Dezember 2026\nTeil II\n338. Verordnung:\nIESG-Zuschlagsverordnung\n338. Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Zuschlag zum Arbeitslosenversicherungsbeitrag gemäß dem Insolvenz-Entgeltsicherungsgesetz ab dem 1. Jänner 2027 festgesetzt wird (IESG-Zuschlagsverordnung)\nAuf Grund des § 12 Abs. 3 Z 1 des Insolvenz-Entgeltsicherungsgesetzes (IESG), BGBl. Nr. 324/1977, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 62/2026, wird verordnet:\n§ 1.\nDer Zuschlag gemäß § 12 Abs. 1 Z 4 IESG wird ab dem 1. Jänner 2027 mit 0,185 vH festgesetzt.\n§ 2.\nDiese Verordnung tritt mit 1. Jänner 2027 in Kraft.\n§ 3.\nDie Verordnung BGBl. II Nr. 580/2021 tritt mit Ablauf des 31. Dezember 2026 außer Kraft.\nSchumann"
+  },
+  {
+   "id": "BEGUT_49474545_47C8_4DA6_97E0_D6895731D80A",
+   "app": "Begut",
+   "Kurztitel": "Änderung des Luftfahrtsicherheitsgesetzes 2011",
+   "Titel": "Bundesgesetz, mit dem das Luftfahrtsicherheitsgesetz 2011 geändert wird",
+   "Geaendert": "2026-12-02",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_49474545_47C8_4DA6_97E0_D6895731D80A/BEGUT_49474545_47C8_4DA6_97E0_D6895731D80A.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_49474545_47C8_4DA6_97E0_D6895731D80A",
+   "text_datei": "voll/2026-12-03/BEGUT_49474545_47C8_4DA6_97E0_D6895731D80A.txt",
+   "zeichen": 28979,
+   "text": "RIS Dokument Entwurf\nBundesgesetz, mit dem das Luftfahrtsicherheitsgesetz 2011 geändert wird\nDer Nationalrat hat beschlossen:\nDas Luftfahrtsicherheitsgesetz 2011 (LSG 2011), BGBl. I Nr. 111/2010, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 161/2013, wird wie folgt geändert:\n1. § 1 Abs. 1 und 2 lautet:\n„(1) Der Bundesminister für Inneres legt im Einvernehmen mit dem Bundesminister für Innovation, Mobilität und Infrastruktur durch Verordnung ein nationales Sicherheitsprogramm gemäß Art. 10 der Verordnung (EG) Nr. 300/2008 über gemeinsame Vorschriften für die Sicherheit in der Zivilluftfahrt und zur Aufhebung der Verordnung (EG) Nr. 2320/2002, ABl. Nr. L 97 vom 09.04.2008 S. 72, fest. Darin sind die erforderlichen Zuständigkeiten für die Anwendung der in Art. 4 der Verordnung (EG) Nr. 300/2008 sowie der Durchführungsverordnung (EU) Nr. 2015/1998 zur Festlegung von detaillierten Maßnahmen für die Durchführung der gemeinsamen Grundstandards in der Luftsicherheit, ABl. Nr. L 299 vom 14.11.2015 S. 1, normierten gemeinsamen Grundstandards für den Schutz der Zivilluftfahrt vor unrechtmäßigen Eingriffen, die die Sicherheit der Zivilluftfahrt gefährden, festzulegen sowie die Voraussetzungen für alternative Sicherheitsmaßnahmen aufzunehmen. Die Bestimmungen des Luftfahrtgesetzes (LFG), BGBl. Nr. 253/1957, bleiben unberührt.\n(2) Die Zivilflugplatzhalter, Luftfahrtunternehmen und Stellen im Sinne des Art. 3 Abs. 6 der Verordnung (EG) Nr. 300/2008 (Stellen) haben die Anwendung der G [...]"
+  },
+  {
+   "id": "REGV_6D7930B6_B243_4A9D_971F_97281CF4E9E0",
+   "app": "RegV",
+   "Kurztitel": "Bundesgesetz, mit dem das Bundesgesetz über das Verbot der geologischen Speicherung von Kohlenstoffdioxid aufgehoben und das Bundesgesetz über die geologische Speicherung von Kohlenstoffdioxid (KSp-G) erlassen wird",
+   "Titel": "Bundesgesetz, mit dem das Bundesgesetz über das Verbot der geologischen Speicherung von Kohlenstoffdioxid aufgehoben und das Bundesgesetz über die geologische Speicherung von Kohlenstoffdioxid (KSp-G) erlassen wird",
+   "Geaendert": "2026-12-02",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/RegV/REGV_6D7930B6_B243_4A9D_971F_97281CF4E9E0/REGV_6D7930B6_B243_4A9D_971F_97281CF4E9E0.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=RegV&Dokumentnummer=REGV_6D7930B6_B243_4A9D_971F_97281CF4E9E0",
+   "text_datei": "voll/2026-12-03/REGV_6D7930B6_B243_4A9D_971F_97281CF4E9E0.txt",
+   "zeichen": 86098,
+   "text": "RIS Dokument Regierungsvorlage\nBundesgesetz, mit dem das Bundesgesetz über das Verbot der geologischen Speicherung von Kohlenstoffdioxid aufgehoben und das Bundesgesetz über die geologische Speicherung von Kohlenstoffdioxid (KSp-G) erlassen wird\nDer Nationalrat hat beschlossen:\nInhaltsverzeichnis\nArtikel 1\nAufhebung des Bundesgesetzes über das Verbot der geologischen Speicherung von Kohlenstoffdioxid\nArtikel 2\nKohlenstoffdioxid-Speicherungsgesetz (KSp-G)\nArtikel 1\nAufhebung des Bundesgesetzes über das\nVerbot der geologischen Speicherung von Kohlenstoffdioxid\nMit Inkrafttreten des Bundesgesetzes über die geologische Speicherung von Kohlenstoffdioxid tritt das Bundesgesetz über das Verbot der geologischen Speicherung von Kohlenstoffdioxid, BGBl. I Nr. 144/2011, mit Ablauf des 31. [XXX 202Xaußer Kraft.\nArtikel 2\nBundesgesetz über die geologische Speicherung von Kohlenstoffdioxid\n(Kohlenstoffdioxid-Speicherungsgesetz – KSp-G)\nInhaltsverzeichnis\nI. Hauptstück\nAllgemeine Bestimmungen\n§ 1.\nGegenstand\n§ 2.\nAnwendungsbereich\n§ 3.\nBegriffsbestimmungen\nII. Hauptstück\nExploration geologischer Formationen, die sich zur geologischen Speicherung von Kohlenstoffdioxid eignen\nI. Abschnitt\nInformationen\n§ 4.\nVerzeichnis\n§ 5.\nVeröffentlichung begehrter Explorationsgebiete\nII. Abschnitt\nExplorationsberechtigung und Explorationsgenehmigung\n§ 6.\nExplorationsberechtigung\n§ 7.\nAnsuchen um Explorationsberechtigung\n§ 8.\nBerechtigungsvoraussetzungen\n§ 9.\nBeteiligung am Verfahren zur Erteilung der Explo [...]"
+  },
+  {
+   "id": "REGV_F2D435FE_518D_4045_8D13_C85BAE336453",
+   "app": "RegV",
+   "Kurztitel": "Bundesgesetz, mit dem das Einkommensteuergesetz 1988, das Versicherungssteuergesetz 1953 und das Familienlastenausgleichsgesetz 1967 geändert werden sowie ein Startguthabengesetz erlassen wird",
+   "Titel": "Bundesgesetz, mit dem das Einkommensteuergesetz 1988, das Versicherungssteuergesetz 1953 und das Familienlastenausgleichsgesetz 1967 geändert werden sowie ein Startguthabengesetz erlassen wird",
+   "Geaendert": "2026-12-02",
+   "Schlagworte": "Zukunftsdepot, Einkommensteuer, Familienlastenausgleichsgesetz, Startguthabengesetz",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/RegV/REGV_F2D435FE_518D_4045_8D13_C85BAE336453/REGV_F2D435FE_518D_4045_8D13_C85BAE336453.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=RegV&Dokumentnummer=REGV_F2D435FE_518D_4045_8D13_C85BAE336453",
+   "text_datei": "voll/2026-12-03/REGV_F2D435FE_518D_4045_8D13_C85BAE336453.txt",
+   "zeichen": 32875,
+   "text": "RIS Dokument Regierungsvorlage\nBundesgesetz, mit dem das Einkommensteuergesetz 1988, das Versicherungssteuergesetz 1953 und das Familienlastenausgleichsgesetz 1967 geändert werden sowie ein Startguthabengesetz erlassen wird\nDer Nationalrat hat beschlossen:\nArtikel 1\nÄnderung des Einkommensteuergesetzes 1988\nDas Einkommensteuergesetz 1988 – EStG 1988, BGBl. Nr. 400/1988, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. xxx/2026, wird wie folgt geändert:\n1. Nach § 108i wird folgender § 108j samt Überschrift eingefügt:\n„Zukunftsdepot\n§ 108j.\n(1) Für unbeschränkt steuerpflichtige Minderjährige (§ 21 Abs. 2 des Allgemeinen bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811) kann von deren gesetzlichen Vertretern ein Zukunftsdepot (Abs. 2) eingerichtet werden, auf dem Einkünfte aus begünstigten Wertpapieren (Abs. 3) nach Maßgabe der folgenden Bestimmungen steuerfrei (Abs. 4) bleiben, wenn die Laufzeit (Abs. 2 Z 1) erfüllt ist. Auszahlungen und Entnahmen innerhalb dieses Zeitraums sind nachzuversteuern (Abs. 5); danach können die begünstigten Wertpapiere entnommen werden (Abs. 4 Z 3). Für jeden Minderjährigen kann nur ein Zukunftsdepot oder eine Zukunftsversicherung gemäß § 11 des Versicherungssteuergesetzes 1953 eingerichtet bzw. abgeschlossen werden (Abs. 6). Diese Bestimmungen sind auch im Rahmen des Kapitalertragsteuerabzuges (§§ 93 bis 97) zu berücksichtigen.\n(2) Ein Zukunftsdepot besteht aus einem Depot zur Verwahrung der begünstigten Wertpapiere sowie dem dazugehörigen Ver [...]"
+  },
+  {
+   "id": "REGV_F23FF35C_3F10_4B3B_A35E_5DCF7661D29E",
+   "app": "RegV",
+   "Kurztitel": "Bundesgesetz, mit dem das Hagelversicherungs-Förderungsgesetz geändert wird",
+   "Titel": "Bundesgesetz, mit dem das Hagelversicherungs-Förderungsgesetz geändert wird",
+   "Geaendert": "2026-12-02",
+   "Schlagworte": "Hagelversicherung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/RegV/REGV_F23FF35C_3F10_4B3B_A35E_5DCF7661D29E/REGV_F23FF35C_3F10_4B3B_A35E_5DCF7661D29E.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=RegV&Dokumentnummer=REGV_F23FF35C_3F10_4B3B_A35E_5DCF7661D29E",
+   "text_datei": "voll/2026-12-03/REGV_F23FF35C_3F10_4B3B_A35E_5DCF7661D29E.txt",
+   "zeichen": 684,
+   "text": "RIS Dokument Regierungsvorlage\nBundesgesetz, mit dem das Hagelversicherungs-Förderungsgesetz geändert wird\nDer Nationalrat hat beschlossen:\nDas Hagelversicherungs-Förderungsgesetz, BGBl. I Nr. 64/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 25/2025, wird wie folgt geändert:\n1. In § 1 wird nach Abs. 1 folgender Abs. 1a eingefügt:\n„(1a) Abweichend von Abs. 1 wird das Förderausmaß für Versicherungsprämien gegen Schäden an landwirtschaftlichen Kulturen infolge von Dürre einmalig für das Jahr 2027 auf 32,5 % angehoben.“\n2. Dem § 5 wird folgender Abs. 5 angefügt:\n„(5) § 1 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. XX/2027, tritt mit 1. Jänner 2027 in Kraft.“"
+  },
+  {
+   "id": "REGV_C3EB7091_E4E2_4C0B_87C5_9C8D583752B6",
+   "app": "RegV",
+   "Kurztitel": "Bundesgesetz, mit dem das Umweltverträglichkeitsprüfungsgesetz 2000 geändert wird",
+   "Titel": "Bundesgesetz, mit dem das Umweltverträglichkeitsprüfungsgesetz 2000 geändert wird",
+   "Geaendert": "2026-12-02",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/RegV/REGV_C3EB7091_E4E2_4C0B_87C5_9C8D583752B6/REGV_C3EB7091_E4E2_4C0B_87C5_9C8D583752B6.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=RegV&Dokumentnummer=REGV_C3EB7091_E4E2_4C0B_87C5_9C8D583752B6",
+   "text_datei": "voll/2026-12-03/REGV_C3EB7091_E4E2_4C0B_87C5_9C8D583752B6.txt",
+   "zeichen": 52425,
+   "text": "RIS Dokument Regierungsvorlage\nBundesgesetz, mit dem das Umweltverträglichkeitsprüfungsgesetz 2000 geändert wird\nDer Nationalrat hat beschlossen:\nDas Bundesgesetz über die Prüfung der Umweltverträglichkeit (Umweltverträglichkeitsprüfungsgesetz 2000 – UVP-G 2000), BGBl. Nr. 697/1993, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 35/2025, wird wie folgt geändert:\n1. In § 1 Abs. 2 Z 3 wird der Punkt am Ende durch einen Strichpunkt ersetzt und folgende Z 4 angefügt:\n„4.\nRichtlinie (EU) Nr. 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018, S. 82, in der Fassung der Richtlinie (EU) 2023/2413, ABl. Nr. L 2023/2413 vom 31.10.2023.“\n2. § 2 Abs. 7 lautet:\n„(7) Vorhaben der Energiewende sind\n1.\nEnergieanlagen gemäß § 5 Z 8 des Erneuerbaren-Ausbau-Beschleunigungsgesetzes (EABG), BGBl. I Nr. 47/2026,\n2.\nVorhaben, die der Anwendung transformativer industrieller Technologien für die Dekarbonisierung energieintensiver Vorhaben dienen, sowie\n3.\nProjekte des Eisenbahnausbaus nach Z 10 des Anhanges 1 .“\n3. § 3 Abs. 1 bis 3 lautet:\n„(1) Vorhaben, die in Anhang 1 angeführt sind, sowie Änderungen dieser Vorhaben sind nach Maßgabe der folgenden Bestimmungen einer Umweltverträglichkeitsprüfung im konzentrierten Genehmigungsverfahren zu unterziehen.\n(2) Wenn ein Vorhaben einer Umweltverträglichkeitsprüfung zu unterziehen ist, sind die nach den bundes- oder landesrechtlichen Verwaltungsvorschriften, auch soweit sie im eigenen Wirkungsbereich [...]"
+  },
+  {
+   "id": "REGV_00E68C94_C62D_4101_AD2C_7CC502C44D89",
+   "app": "RegV",
+   "Kurztitel": "Bundesverfassungsgesetz, mit dem das Bundes-Verfassungsgesetz geändert wird",
+   "Titel": "Bundesverfassungsgesetz, mit dem das Bundes-Verfassungsgesetz geändert wird",
+   "Geaendert": "2026-12-02",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/RegV/REGV_00E68C94_C62D_4101_AD2C_7CC502C44D89/REGV_00E68C94_C62D_4101_AD2C_7CC502C44D89.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=RegV&Dokumentnummer=REGV_00E68C94_C62D_4101_AD2C_7CC502C44D89",
+   "text_datei": "voll/2026-12-03/REGV_00E68C94_C62D_4101_AD2C_7CC502C44D89.txt",
+   "zeichen": 1165,
+   "text": "RIS Dokument Regierungsvorlage\nBundesverfassungsgesetz, mit dem das Bundes-Verfassungsgesetz geändert wird\nDer Nationalrat hat beschlossen:\nDas Bundes-Verfassungsgesetz – B-VG, BGBl. Nr. 1/1930, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 41/2026, wird wie folgt geändert:\n1. Dem Art. 10 Abs. 1 Z 9 wird die Wortfolge „soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, Genehmigung solcher Vorhaben;“ angefügt.\n2. In Art. 11 Abs. 6 entfällt die Wortfolge „sowie die Genehmigung der in Art. 10 Abs. 1 Z 9 genannten Vorhaben“ .\n3. In Art. 102 Abs. 2 wird nach der Wortfolge „Post- und Fernmeldewesen;“ die Wortfolge „Umweltverträglichkeitsprüfung von Bundesstraßen und Eisenbahn-Hochleistungsstrecken und Genehmigung solcher Vorhaben;“ eingefügt.\n4. Dem Art. 151 wird folgender Abs. 74 angefügt:\n„(74) Art. 10 Abs. 1 Z 9, Art. 11 Abs. 6 und Art. 102 Abs. 2 in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. xxx/202x treten mit Ablauf des Tages der Kundmachung des genannten Bundesverfassungsgesetzes in Kraft. Nähere Bestimmungen über den Übergang zur neuen Rechtslage können bundesgesetzlich getroffen werden.“"
+  },
+  {
+   "id": "REGV_C64453C5_47B2_4A9C_9526_05CE0C78BE45",
+   "app": "RegV",
+   "Kurztitel": "Klimagesetz",
+   "Titel": "Bundesgesetz zur Schaffung eines Rahmens für Maßnahmen zum Klimaschutz, zur Klimawandelanpassung und zur Kreislaufwirtschaft (Klimagesetz – KliG)",
+   "Geaendert": "2026-12-02",
+   "Schlagworte": "Klimaschutz",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/RegV/REGV_C64453C5_47B2_4A9C_9526_05CE0C78BE45/REGV_C64453C5_47B2_4A9C_9526_05CE0C78BE45.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=RegV&Dokumentnummer=REGV_C64453C5_47B2_4A9C_9526_05CE0C78BE45",
+   "text_datei": "voll/2026-12-03/REGV_C64453C5_47B2_4A9C_9526_05CE0C78BE45.txt",
+   "zeichen": 34645,
+   "text": "RIS Dokument Regierungsvorlage\nBundesgesetz zur Schaffung eines Rahmens für Maßnahmen zum Klimaschutz, zur Klimawandelanpassung und zur Kreislaufwirtschaft (Klimagesetz – KliG)\nDer Nationalrat hat beschlossen:\n1. Abschnitt\nZiele\nKlimaneutralität\n§ 1.\n(1) Dieses Bundesgesetz soll die Erfüllung unionsrechtlicher Klimaziele durch die Schaffung eines Rahmens für die Erarbeitung und Umsetzung wirksamer Maßnahmen zum Klimaschutz, zur Klimawandelanpassung und zur Kreislaufwirtschaft gewährleisten.\n(2) Die Grundlage aller Ziele dieses Bundesgesetzes bildet die Vorgabe gemäß Art. 2 Abs. 1 des Übereinkommens von Paris, BGBl. III Nr. 197/2016, den Anstieg der globalen Durchschnittstemperatur auf deutlich unter zwei Grad Celsius und möglichst auf 1,5 Grad Celsius gegenüber dem vorindustriellen Niveau zu begrenzen, um die Auswirkungen des weltweiten Klimawandels so gering wie möglich zu halten und die Fähigkeit zur Anpassung an unvermeidbare Folgen des Klimawandels zu erhöhen.\n(3) Der Bund setzt sich zum Ziel, dass Österreich in Einklang mit den Vorgaben aus dem Übereinkommen von Paris sowie dem Unionsrecht, insbesondere der Verordnung (EU) 2021/1119 zur Schaffung des Rahmens für die Verwirklichung der Klimaneutralität und zur Änderung der Verordnungen (EG) Nr. 401/2009 und (EU) 2018/1999 (Europäisches Klimagesetz), ABl. Nr. L 243 vom 09.07.2021 S. 1, in der Fassung der Verordnung (EU) 2026/667, ABl. Nr. L 2026/667 vom 18.03.2026, klimaneutral wird und die unionsrechtlichen Zwischenziele  [...]"
+  },
+  {
+   "id": "REGV_487B7166_2652_4D4D_BCB2_A0273055F717",
+   "app": "RegV",
+   "Kurztitel": "Vertrag über Freundschaft und Zusammenarbeit in Südostasien samt der drei Änderungsprotokolle",
+   "Titel": "Vertrag über Freundschaft und Zusammenarbeit in Südostasien samt der drei Änderungsprotokolle",
+   "Geaendert": "2026-12-02",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/RegV/REGV_487B7166_2652_4D4D_BCB2_A0273055F717/REGV_487B7166_2652_4D4D_BCB2_A0273055F717.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=RegV&Dokumentnummer=REGV_487B7166_2652_4D4D_BCB2_A0273055F717",
+   "text_datei": "voll/2026-12-03/REGV_487B7166_2652_4D4D_BCB2_A0273055F717.txt",
+   "zeichen": 283,
+   "text": "RIS Dokument Regierungsvorlage\nVertrag über Freundschaft und Zusammenarbeit in Südostasien samt der drei Änderungsprotokolle\n[Vertragstext samt Änderungsprotokollen in englischer Sprache, siehe Anlagen]\n[Vertragstext samt Änderungsprotokollen in deutscher Übersetzung, siehe Anlagen]"
+  },
+  {
+   "id": "JFR_20261007_25G00179_01",
+   "app": "Vfgh",
+   "Geschaeftszahl": [
+    "G179/2025 ua",
+    "G193/2025 ua",
+    "G177/2026 ua"
+   ],
+   "Entscheidungsdatum": "2026-10-07",
+   "Geaendert": "2026-12-02",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verfassungsgerichtshof (VfGH)",
+   "Entscheidungsart": "Beschluss",
+   "Normen": [
+    "B-VG Art140 Abs1 Z1 litd, Art140 Abs1b",
+    "StPO §134, §135, §137, §138, §140",
+    "EU-JZG §55a, §55d",
+    "VfGG §7 Abs2"
+   ],
+   "Schlagworte": "Strafprozessrecht, VfGH / Parteiantrag, VfGH / Ablehnung, Eventualantrag",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vfgh/JFR_20261007_25G00179_01/JFR_20261007_25G00179_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vfgh&Dokumentnummer=JFR_20261007_25G00179_01",
+   "text_datei": "voll/2026-12-03/JFR_20261007_25G00179_01.txt",
+   "zeichen": 892,
+   "text": "RIS Dokument Gericht\nVerfassungsgerichtshof\nEntscheidungsdatum\n07.10.2026\nGeschäftszahl\nG179/2025 ua; G193/2025 ua; G177/2026 ua\nLeitsatz\nAblehnung eines Parteiantrags auf Aufhebung von Bestimmungen der StPO und der EU-JZG betreffend die Verwertung von im Ausland zulässigerweise erhobenen Beweisen (Chatprotokollen) im inländischen Strafverfahren\nRechtssatz\nVor dem Hintergrund der Rsp des VfGH zu gleichartigen Bedenken lässt das Vorbringen des Antrages die behaupteten Verfassungswidrigkeiten von §134 Z3, §134 Z5, §135 Abs3, §137, §138 und §140 der StPO 1975 idF BGBl I 182/2023 sowie §55a und §55d EU‑JZG idF BGBl I 94/2021, als so wenig wahrscheinlich erkennen, dass er keine hinreichende Aussicht auf Erfolg hat (E v 29.09.2026, G 123/2025 ua; E v 29.09.2026, G 180/2025).\n(Vgl G193/2025 ua und G177/2026, beide B v 07.09.2026).\nEuropean Case Law Identifier\nECLI:AT:VFGH:2026:G179.2025"
+  },
+  {
+   "id": "LVWGT_NI_20261202_LVwG_AV_1847_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-1847/001-2026",
+   "Entscheidungsdatum": "2026-12-02",
+   "Geaendert": "2026-12-02",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Beschluss",
+   "Normen": "AVG 1991 §62 Abs4",
+   "Schlagworte": "Verfahrensrecht; Berichtigungsbeschluss; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261202_LVwG_AV_1847_001_2026_00/LVWGT_NI_20261202_LVwG_AV_1847_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261202_LVwG_AV_1847_001_2026_00",
+   "text_datei": "voll/2026-12-03/LVWGT_NI_20261202_LVwG_AV_1847_001_2026_00.txt",
+   "zeichen": 2657,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n02.12.2026\nGeschäftszahl\nLVwG-AV-1847/001-2026\nText\nDas Landesverwaltungsgericht Niederösterreich fasst durch Dr. in Enengel-Binder als Einzelrichterin über die Beschwerden des A sowie der B, beide vertreten durch C, Rechtsanwalt in ***, gegen den Bescheid der Bezirkshauptmannschaft Amstetten vom 07.10.2026, Zl. ***, betreffend einen gewässerpolizeilichen Auftrag nach § 138 Abs. 2 WRG 1959, den\nBESCHLUSS\n1.\nDer Spruch des Erkenntnisses vom 16.11.2026, Zl. LVwG-AV-1847/001-2026, wird gemäß § 62 Abs. 4 AVG dahingehend berichtigt, als in Spruchpunkt 1. die Erfüllungsfrist „15.01.2026“ durch „15.01.2027“ ersetzt wird.\n2.\nGegen diesen Berichtigungsbeschluss ist gemäß § 25a VwGG eine ordentliche Revision nicht zulässig.\nBegründung:\n1.\nRechtliche Würdigung\nGemäß § 62 Abs. 4 AVG kann die Behörde Schreib- und Rechenfehler oder diesen gleichzuhaltende, offenbar auf einem Versehen beruhende Unrichtigkeiten in Bescheiden, jederzeit von Amts wegen berichtigen. Gleiches gilt infolge des Verweises der §§ 17 und 38 VwGVG auch für die Verwaltungsgerichte bezüglich ihrer Entscheidungen.\nDie Anwendbarkeit dieser Bestimmung setzt eine fehlerhafte Erledigung mit der Maßgabe voraus, dass eine auf einem Versehen beruhende Unrichtigkeit sowie deren Offenkundigkeit gegeben sind. Eine solche liegt vor, wenn sie zumindest für jene Personen ohne weiteres erkennbar ist, für die die Erledigung bestimmt ist (VwGH 10.6.1986, 8 [...]"
+  },
+  {
+   "id": "LVWGT_WI_20261112_VGW_152_005_14233_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "VGW-152/005/14233/2026",
+    "VGW-153/005/14235/2026",
+    "VGW-153/005/14238/202",
+    "VGW-153/005/14239/2026",
+    "VGW-153/005/14240/2026"
+   ],
+   "Entscheidungsdatum": "2026-11-12",
+   "Geaendert": "2026-12-02",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Wien",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AVG §13 Abs8",
+    "B-VG Art130 Abs1 Z3",
+    "IntG §7",
+    "IntG §10",
+    "IntG §12",
+    "StbG §10a",
+    "StbG §16",
+    "StbG §17",
+    "StbG §19",
+    "StbG §39",
+    "VwGVG §8",
+    "VwGVG §31 Abs1"
+   ],
+   "Schlagworte": "Antragsänderung, Deutschkenntnisse, Erstreckung der Verleihung, Integrationsprüfung, Integrationsvereinbarung, konkludent, ordentliche Revision, Sache, Säumnisbeschwerde, Verleihung, Verschulden, Zurückziehung, Zuständigkeit",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_WI_20261112_VGW_152_005_14233_2026_00/LVWGT_WI_20261112_VGW_152_005_14233_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20261112_VGW_152_005_14233_2026_00",
+   "text_datei": "voll/2026-12-03/LVWGT_WI_20261112_VGW_152_005_14233_2026_00.txt",
+   "zeichen": 23945,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Wien\nEntscheidungsdatum\n12.11.2026\nGeschäftszahl\nVGW-152/005/14233/2026; VGW-153/005/14235/2026; VGW-153/005/14238/202; VGW-153/005/14239/2026; VGW-153/005/14240/2026\nText\nA )\nIM NAMEN DER REPUBLIK\nDas Verwaltungsgericht Wien erkennt durch seinen Richter Mag. Sinai über die Säumnisbeschwerde 1) des A. B. , vertreten Rechtsanwalt in Wien, betreffend das Verfahren der Wiener Landesregierung zur Zl. ... in einer Angelegenheit nach dem Staatsbürgerschaftsgesetz 1985 (StbG) nach Durchführung einer öffentlichen mündlichen Verhandlung am 05.11.2026\nzu Recht :\nI.\nDer Antrag des Erstbeschwerdeführers A. B., geboren am ... in G., tadschikischer Staatsangehöriger, auf Verleihung der österreichischen Staatsbürgerschaft vom 28.04.2025 wird gemäß § 10a Abs. 1 Z 1 StbG abgewiesen.\nII.\nGegen dieses Erkenntnis ist eine Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG unzulässig.\nB )\nDas Verwaltungsgericht fasst durch seinen Richter Mag. Sinai über die Säumnisbeschwerde 2) des mj. C. B. , 3) der mj. D. B. , 4) des mj. E. B. und 5) des mj. F. B. , vertreten durch ihren Vater A. B., dieser vertreten durch Rechtsanwalt in Wien, in einer Angelegenheit nach dem Staatsbürgerschaftsgesetz 1985 (StbG) nach Durchführung einer öffentlichen mündlichen Verhandlung am 05.11.2026 den\nBESCHLUSS\nI.\nDie Säumnisbeschwerde wird in Hinblick auf die zweit- bis fünftbeschwerdeführenden Parteien für gegenstandslos geworden erklärt und das Beschwerdeverfah [...]"
+  },
+  {
+   "id": "LVWGR_WI_20261112_VGW_152_005_14233_2026_01",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "VGW-152/005/14233/2026",
+    "VGW-153/005/14235/2026",
+    "VGW-153/005/14238/202",
+    "VGW-153/005/14239/2026",
+    "VGW-153/005/14240/2026"
+   ],
+   "Entscheidungsdatum": "2026-11-12",
+   "Geaendert": "2026-12-02",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Wien",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AVG §13 Abs8",
+    "B-VG Art130 Abs1 Z3",
+    "IntG §7",
+    "IntG §10",
+    "IntG §12",
+    "StbG §10a",
+    "StbG §16",
+    "StbG §17",
+    "StbG §19",
+    "StbG §39",
+    "VwGVG §8",
+    "VwGVG §31 Abs1"
+   ],
+   "Schlagworte": "Antragsänderung, Deutschkenntnisse, Erstreckung der Verleihung, Integrationsprüfung, Integrationsvereinbarung, konkludent, ordentliche Revision, Sache, Säumnisbeschwerde, Verleihung, Verschulden, Zurückziehung, Zuständigkeit",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_WI_20261112_VGW_152_005_14233_2026_01/LVWGR_WI_20261112_VGW_152_005_14233_2026_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_WI_20261112_VGW_152_005_14233_2026_01",
+   "text_datei": "voll/2026-12-03/LVWGR_WI_20261112_VGW_152_005_14233_2026_01.txt",
+   "zeichen": 1394,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Wien\nEntscheidungsdatum\n12.11.2026\nGeschäftszahl\nVGW-152/005/14233/2026; VGW-153/005/14235/2026; VGW-153/005/14238/202; VGW-153/005/14239/2026; VGW-153/005/14240/2026\nRechtssatz\nDie zweit- bis fünftbeschwerdeführenden Parteien haben unmissverständlich erklärt, dass sie ihre Erstreckungsanträge auf selbständige Anträge auf Verleihung der österreichischen Staatsbürgerschaft umstellen. Damit haben sie das „Wesen“ der Sache ihrer ursprünglichen Erstreckungsanträge geändert, weil es sich bei den nunmehrigen Anträgen auf Verleihung der Staatsbürgerschaft um neue Anträge handelt, im Lichte des StbG eine andere Qualität als die ursprünglichen Erstreckungsanträge aufweisen und sich auf andere Tatbestände nach dem StbG beziehen. Eine ausdrückliche Aufrechterhaltung der (ursprünglichen unveränderten) Erstreckungsanträge ist nicht erfolgt, weshalb über diese nicht mehr abzusprechen ist.\nSomit ist von neuen Anträgen der zweit- bis fünftbeschwerdeführenden Parteien auf Verleihung der Staatsbürgerschaft unter gleichzeitiger konkludenter Zurückziehung ihrer ursprünglichen Erstreckungsanträge auszugehen. Durch diese Zurückziehung der verfahrenseinleitenden Anträge ist die Grundlage für eine Sachentscheidung des Verwaltungsgerichts im Sinn des § 28 Abs. 2 VwGVG weggefallen.\nEuropean Case Law Identifier\nECLI:AT:LVWGWI:2026:VGW.152.005.14233.2026"
+  },
+  {
+   "id": "LVWGT_VO_20261109_LVwG_1_77_2026_R23_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-1-77/2026-R23",
+   "Entscheidungsdatum": "2026-11-09",
+   "Geaendert": "2026-12-02",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Vorarlberg",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "StVO 1960 §8 Abs4 Z1",
+    "StVO 1960 §19 Abs5",
+    "StVO 1960 §19 Abs7"
+   ],
+   "Schlagworte": "Straßenverkehrsordnung, Queren eines Gehsteiges mit Fahrzeug, Kfz-Lenker benutzt Gehsteig",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_VO_20261109_LVwG_1_77_2026_R23_00/LVWGT_VO_20261109_LVwG_1_77_2026_R23_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_VO_20261109_LVwG_1_77_2026_R23_00",
+   "text_datei": "voll/2026-12-03/LVWGT_VO_20261109_LVwG_1_77_2026_R23_00.txt",
+   "zeichen": 19637,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Vorarlberg\nEntscheidungsdatum\n09.11.2026\nGeschäftszahl\nLVwG-1-77/2026-R23\nText\nZahl: LVwG-1-77/2026 -R23\nBregenz, am 09.11.2026\nIm Namen der Republik!\nErkenntnis\nDas Landesverwaltungsgericht Vorarlberg hat durch die Richterin Mag. Sara Kofler, BSc, über die Beschwerde der I S, L, vertreten durch die Rechtsanwälte Dr. Ralph Vetter und Dr. Andreas Fritsch, gegen das Straferkenntnis der Bezirkshauptmannschaft D vom xx.xx.2025, Zl , betreffend eine Übertretung der Straßenverkehrsordnung 1960 (StVO 1960), nach Durchführung einer mündlichen Verhandlung, zu Recht erkannt:\nGemäß § 50 Verwaltungsgerichtsverfahrensgesetz (VwGVG) wird der Beschwerde Folge gegeben, das angefochtene Straferkenntnis aufgehoben und das Verwaltungsstrafverfahren eingestellt.\nGegen dieses Erkenntnis ist gemäß § 25a Verwaltungsgerichtshofgesetz 1985 (VwGG) eine Revision an den Verwaltungsgerichtshof unzulässig.\nBegründung\n1. Im angefochtenen Straferkenntnis wurde der Beschuldigten vorgeworfen, sie habe am xx.xx.2025, um 14:20 Uhr, in D, H, Höhe HausNr x, als wartepflichtige Lenkerin des PKW mit dem Kennzeichen xx-xxxxx als entgegenkommende Linkseinbiegerin einem geradausfahrenden die Fahrtrichtung beibehaltenden Fahrzeug (E-Roller auf dem Fahrradstreifen) nicht den Vorrang gegeben, wodurch der E-Roller-Lenker zu unvermitteltem Bremsen und Ablenken seines Fahrzeuges genötigt wurde und in weiterer Folge mit ihrem Fahrzeug kollidiert, zu Sturz gekommen und leicht verl [...]"
+  },
+  {
+   "id": "LVWGR_VO_20261109_LVwG_1_77_2026_R23_01",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-1-77/2026-R23",
+   "Entscheidungsdatum": "2026-11-09",
+   "Geaendert": "2026-12-02",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Vorarlberg",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "StVO 1960 §8 Abs4 Z1",
+    "StVO 1960 §19 Abs5",
+    "StVO 1960 §19 Abs7"
+   ],
+   "Schlagworte": "Straßenverkehrsordnung, Queren eines Gehsteiges mit Fahrzeug, Kfz-Lenker benutzt Gehsteig",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_VO_20261109_LVwG_1_77_2026_R23_01/LVWGR_VO_20261109_LVwG_1_77_2026_R23_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_VO_20261109_LVwG_1_77_2026_R23_01",
+   "text_datei": "voll/2026-12-03/LVWGR_VO_20261109_LVwG_1_77_2026_R23_01.txt",
+   "zeichen": 616,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Vorarlberg\nEntscheidungsdatum\n09.11.2026\nGeschäftszahl\nLVwG-1-77/2026-R23\nRechtssatz\nEinem Lenker, der vorschriftswidrig mit seinem Kraftfahrzeug den Gehsteig benutzt, kommt gegenüber einem anderen Lenker, der mit seinem Fahrzeug den Gehsteig überquert, kein. Vorrang gemäß § 19 Abs 5 StVO 1960 zu; es kommt die speziellere Regelung des § 8 Abs 4 Z 1 StVO 1960 zur Anwendung, gemäß dem der Gehsteig mit einem Fahrzeug überquert werden darf, sofern dabei keine Fußgänger gefährdet oder behindert werden.\nEuropean Case Law Identifier\nECLI:AT:LVWGVO:2026:LVwG.1.77.2026.R23"
+  },
+  {
+   "id": "LVWGT_VO_20261109_LVwG_458_12_2026_R23_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-458-12/2026-R23",
+   "Entscheidungsdatum": "2026-11-09",
+   "Geaendert": "2026-12-02",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Vorarlberg",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "FPG 2005 §52 Abs5",
+    "FPG 2005 §53 Abs3",
+    "NAG 2005 §28 Abs1"
+   ],
+   "Schlagworte": "Niederlassungsrecht, Rückstufung, bedingte Haftstrafen, unbedingte Geldstrafe, zweijähriges Wohlverwalten, keine gegenwärtige, hinreichend schwere Gefahr für die öffentliche Ordnung oder Sicherheit<br/>",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_VO_20261109_LVwG_458_12_2026_R23_00/LVWGT_VO_20261109_LVwG_458_12_2026_R23_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_VO_20261109_LVwG_458_12_2026_R23_00",
+   "text_datei": "voll/2026-12-03/LVWGT_VO_20261109_LVwG_458_12_2026_R23_00.txt",
+   "zeichen": 43746,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Vorarlberg\nEntscheidungsdatum\n09.11.2026\nGeschäftszahl\nLVwG-458-12/2026-R23\nText\nIm Namen der Republik!\nErkenntni s\nDas Landesverwaltungsgericht Vorarlberg hat durch die Richterin Mag. Sara Kofler, BSc, über die Beschwerde des A C (StA: T), D, vertreten durch Rechtsanwalt Mag. Stefan Harg, Bregenz, gegen den Bescheid der Bezirkshauptmannschaft D vom xx.xx.2026, Zl, betreffend die Rückstufung des Aufenthaltstitels nach dem Niederlassungs- und Aufenthaltsgesetz (NAG) und die Abweisung der beantragten Verlängerung des Aufenthaltstitels „Daueraufenthalt – EU“, nach Durchführung einer mündlichen Verhandlung, zu Recht erkannt:\nI.\nGemäß § 28 Abs 1 und 2 Verwaltungsgerichtsverfahrensgesetz (VwGVG) wird der Beschwerde Folge gegeben, der angefochtene Bescheid im Umfang der Feststellung des Endes des unbefristeten Niederlassungsrechtes und der Verleihung des Aufenthaltstitels „Rot-Weiß-Rot – Karte plus“ (Rückstufung) ersatzlos aufgehoben und dem Antrag auf Verlängerung des Aufenthaltstitels „Daueraufenthalt – EU“ stattgegeben.\nII.\nGemäß § 76 Abs 1 Allgemeines Verwaltungsverfahrensgesetz (AVG) iVm § 17 VwGVG werden dem Beschwerdeführer Dolmetscherkosten in der Höhe von 151 Euro vorgeschrieben. Dieser Betrag ist binnen zwei Wochen ab Zustellung dieses Erkenntnisses an das Landesverwaltungsgericht Vorarlberg zu entrichten.\nGegen dieses Erkenntnis ist gemäß § 25a Verwaltungsgerichtshofgesetz 1985 (VwGG) eine Revision an den Verwaltungsgerichtsho [...]"
+  },
+  {
+   "id": "LVWGT_BU_20261106_E_263_07_2026_006_015_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "E 263/07/2026.006/015",
+   "Entscheidungsdatum": "2026-11-06",
+   "Geaendert": "2026-12-02",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Burgenland",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": "WaffG 1996 §13 Abs2",
+   "Schlagworte": "Maßnahmenbeschwerde; Aufrechterhaltung der Beschlagnahme von Waffen trotz Wegfalls der Voraussetzungen für die Erlassung eines (vorläufigen) Waffenverbotes; Nichtinformation des Betroffenen; nicht sofortige Ausfolgung sichergestellter Gegenstände; Verletzung des Bf in seinen Rechten",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_BU_20261106_E_263_07_2026_006_015_00/LVWGT_BU_20261106_E_263_07_2026_006_015_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_BU_20261106_E_263_07_2026_006_015_00",
+   "text_datei": "voll/2026-12-03/LVWGT_BU_20261106_E_263_07_2026_006_015_00.txt",
+   "zeichen": 39378,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Burgenland\nEntscheidungsdatum\n06.11.2026\nGeschäftszahl\nE 263/07/2026.006/015\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Burgenland erkennt durch seinen Richter Mag. Aminger über die Maßnahmenbeschwerde des Herrn Bf, geb. ***, in ***, ***, wohnhaft, vom 31.07.2026 hinsichtlich der am 20.05.2026, gegen 20 Uhr, an der zuvor genannten Wohnadresse erfolgten Durchsuchung nach Waffen, deren Beschlagnahme sowie die anschließend erfolgte zwangsweise Vorführung zu einer Amtsärztin als Akt unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt durch der Bezirkshauptmannschaft AA zurechenbare Polizeibeamte der Polizeiinspektionen BB und CC sowie die behauptete systematische Verweigerung der Schriftlichkeit, psychischen Nötigung und Aktenmanipulation durch das Bezirkspolizeikommando CC, nach Durchführung einer öffentlichen mündlichen Verhandlung,\nzu Recht:\nI.\nDer erhobenen Maßnahmenbeschwerde wird hinsichtlich der Einbehaltung der beschlagnahmten Waffen vom 20.05.2026, 22:05 Uhr bis zum 03.07.2026, um 11:25 Uhr, Folge gegeben und festgestellt, dass die Aufrechterhaltung der Beschlagnahme trotz negativer Parere nach dem UbG rechtswidrig war und der Beschwerdeführer dadurch in seinen Rechten verletzt worden ist.\nII.\nGemäß § 35 Abs. 2, 4 und 7 VwGVG iVm § 1 Z 1 u. 2 der VwG-Aufwandersatzverordnung wird dem Antrag des Beschwerdeführers auf Ersatz seiner Aufwendungen Folge gegeben. Die belangte Behörde hat dem Beschwerdeführer [...]"
+  },
+  {
+   "id": "LVWGT_WI_20261005_VGW_102_076_13887_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "VGW-102/076/13887/2026",
+   "Entscheidungsdatum": "2026-10-05",
+   "Geaendert": "2026-12-02",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Wien",
+   "Entscheidungsart": "Beschluss",
+   "Normen": [
+    "B-VG Art 130 Abs1 Z2",
+    "AVG §13 Abs3"
+   ],
+   "Schlagworte": "Maßnahmenbeschwerde, Audio-Datei, Mängelbehebungsauftrag, Mangel",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_WI_20261005_VGW_102_076_13887_2026_00/LVWGT_WI_20261005_VGW_102_076_13887_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20261005_VGW_102_076_13887_2026_00",
+   "text_datei": "voll/2026-12-03/LVWGT_WI_20261005_VGW_102_076_13887_2026_00.txt",
+   "zeichen": 5203,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Wien\nEntscheidungsdatum\n05.10.2026\nGeschäftszahl\nVGW-102/076/13887/2026\nText\nDas Verwaltungsgericht Wien hat durch seine Richterin Mag. NUSSGRUBER-HAHN über die Eingabe vom 24.07.2026 betreffend „Maßnahmenbeschwerde Betretungsverbot A. B.“, den\nBESCHLUSS\ngefasst:\nI. Die Eingabe vom 24.07.2026 wird gemäß § 31 Abs. 1 VwGVG als unzulässig zurückgewiesen.\nII. Gegen diesen Beschluss ist gemäß § 25a VwGG eine ordentliche Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG unzulässig.\nBegründung\nI. 1. Mit Eingabe vom 24.07.2026 betreffend „Maßnahmenbeschwerde Betretungsverbot A. B.“, übermittelte der Beschwerdeführer seine Beschwerde als Audio-Datei.\n2. Mit Schreiben des Verwaltungsgerichtes Wien vom 19.03.2025 wurde dem Beschwerdeführer mitgeteilt, dass gemäß § 20 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG Beschwerde, Anträge etc. im elektronischen Verkehr ausschließlich per E-Mail an das Verwaltungsgericht Wien eingebracht werden können. Demgegenüber hat der Beschwerdeführer seine Beschwerde als Audio-Datei eingebracht. Es wurde dem Beschwerdeführer daher gemäß § 9 Abs. 1 VwGVG iVm § 13 Abs. 3 AVG aufgetragen, innerhalb einer Frist von zwei Wochen ab Zustellung des gegenständlichen Auftrages diesen Mangel zu beheben, in dem er die Maßnahmenbeschwerde entsprechend den dargestellten Möglichkeiten entweder in Papierform oder per E-Mail an das Verwaltungsgericht Wien übermittelt respektive die per Audio-Datei eingebrach [...]"
+  },
+  {
+   "id": "LVWGT_ST_20260724_LVwG_30_19_2353_2026_11_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG 30.19-2353/2026-11",
+   "Entscheidungsdatum": "2026-07-24",
+   "Geaendert": "2026-12-02",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Steiermark",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "StVO 1960 §5 Abs1",
+    "StVO 1960 §99 Abs1b",
+    "VStG §19"
+   ],
+   "Schlagworte": "E-Scooter, Alkohol, Alkoholgehalt, Strafhöhe, Erschwerungsgrund, Milderungsgrund, Fremdgefährdung, Eigengefährdung, Irrtum, Fahrtüchtigkeit, Geständnis, Vormerkung, Rückfälligkeit, Insolvenz, Abschöpfungsverfahren, Strafbemessung, Generalprävention, Straßenverkehrsordnung 1960, Verwaltungsstrafgesetz 1991",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_ST_20260724_LVwG_30_19_2353_2026_11_00/LVWGT_ST_20260724_LVwG_30_19_2353_2026_11_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_ST_20260724_LVwG_30_19_2353_2026_11_00",
+   "text_datei": "voll/2026-12-03/LVWGT_ST_20260724_LVwG_30_19_2353_2026_11_00.txt",
+   "zeichen": 22297,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Steiermark\nEntscheidungsdatum\n24.07.2026\nGeschäftszahl\nLVwG 30.19-2353/2026-11\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Steiermark hat durch den Richter Mag. Paul Plotho über die Beschwerde des A, geb. am ****, B-Straße, A-Ort, vertreten durch Mag. Leopold Zechner, Fridrichallee 3, 8600 Bruck an der Mur, gegen die Strafhöhe des Straferkenntnisses der Landespolizeidirektion Steiermark, Polizeikommissariat Leoben, vom 26.03.2026, GZ: VStV/925301408821/2025, nach Durchführung einer öffentlichen mündlichen Verhandlung\nz u R e c h t e r k a n n t:\nI. Gemäß § 50 Abs 1 iVm § 28 Abs 1 Verwaltungsgerichtsverfahrensgesetz (im Folgenden VwGVG) wird die Beschwerde abgewiesen .\nII. Gemäß § 52 Abs 1 und 2 VwGVG hat der Beschwerdeführer binnen zwei Wochen ab Zustellung bei sonstiger Exekution einen Beitrag zu den Kosten des Beschwerdeverfahrens in der Höhe von EUR 600,00 zu leisten.\nIII. Gegen dieses Erkenntnis ist gemäß § 25a Verwaltungsgerichtshofgesetz (im Folgenden VwGG) eine ordentliche Revision an den Verwaltungsgerichtshof nach Art. 133 Abs 4 B-VG unzulässig .\nE n t s c h e i d u n g s g r ü n d e\nI.\nVerfahrensgang:\nMit Straferkenntnis der Landespolizeidirektion Steiermark, Polizeikommissariat Leoben (im Folgenden belangte Behörde) vom 26.03.2026, GZ: VStV/925301408821/2025 wurde Herrn A (im Folgenden Beschwerdeführer) folgender Tatvorwurf gemacht und folgende Strafe verhängt:\n1.\nEr habe am 27.07.2025, 01:27 Uhr, in A-Ort ( [...]"
+  }
+ ]
+}

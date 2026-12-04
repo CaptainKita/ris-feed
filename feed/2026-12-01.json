@@ -1,0 +1,164 @@
+{
+ "erzeugt": "2026-12-01T05:30:01+01:00",
+ "fenster": "EinerWoche",
+ "quellen": {
+  "Bundesrecht/BgblAuth": {
+   "neu": 2,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/Begut": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/RegV": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Judikatur/Justiz": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vfgh": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vwgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Lvwg": {
+   "neu": 3,
+   "abgeschnitten": false
+  }
+ },
+ "fehler": [],
+ "dokumente": [
+  {
+   "id": "BGBLA_2026_II_334",
+   "app": "BgblAuth",
+   "Kurztitel": "Treibstoffpreisabfederungsverordnung Dezember 2026",
+   "Titel": "Verordnung des Bundesministers für Finanzen zur Umsetzung eines temporären Mechanismus zur Abfederung von übermäßigen Preissteigerungen bei Treibstoffen im Dezember 2026 (Treibstoffpreisabfederungsverordnung Dezember 2026)",
+   "Ausgabedatum": "2026-11-30",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_334/BGBLA_2026_II_334.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_334",
+   "text_datei": "voll/2026-12-01/BGBLA_2026_II_334.txt",
+   "zeichen": 1739,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 30. November 2026\nTeil II\n334. Verordnung:\nTreibstoffpreisabfederungsverordnung Dezember 2026\n334. Verordnung des Bundesministers für Finanzen zur Umsetzung eines temporären Mechanismus zur Abfederung von übermäßigen Preissteigerungen bei Treibstoffen im Dezember 2026 (Treibstoffpreisabfederungsverordnung Dezember 2026)\nAufgrund des § 64 Abs. 1 und 4 des Mineralölsteuergesetzes 2022, BGBl. Nr. 630/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 82/2026, wird verordnet:\nAllgemeines\n§ 1.\nGegenstand dieser Verordnung ist die nähere Regelung der temporären Ermäßigung der Steuersätze nach den §§ 3 und 64 des Bundesgesetzes über eine Verbrauchsteuer auf Mineralöl, Kraftstoffe und Heizstoffe (Mineralölsteuergesetz 2022 – MinStG 2022), BGBl. Nr. 630/1994, mit dem Ziel einer Abfederung von übermäßigen Preissteigerungen bei besonders gängigen Treibstoffen.\nSteuersätze\n§ 2.\nDie Mineralölsteuer beträgt\n1.\nfür 1 000 l Benzin gemäß § 3 Abs. 1 Z 1 lit. a MinStG 2022, für das die Steuerschuld nach dem 30. November 2026 und vor dem 1. Jänner 2027 entsteht, 467 Euro;\n2.\nfür 1 000 l Gasöl gemäß § 3 Abs. 1 Z 4 lit. a MinStG 2022, für das die Steuerschuld nach dem 30. November 2026 und vor dem 1. Jänner 2027 entsteht, 382 Euro.\nSchlussbestimmungen\n§ 3.\nUnter der Voraussetzung, dass die Bundesregierung eine Verordnung gemäß § 5aa des Preisgesetzes 1992, BGBl. Nr. 145/1992, für Dezember 2026 erlassen ha [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_333",
+   "app": "BgblAuth",
+   "Kurztitel": "Margenbegrenzung bei Treibstoffen",
+   "Titel": "Verordnung der Bundesregierung zur Margenbegrenzung bei Treibstoffen",
+   "Ausgabedatum": "2026-11-30",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_333/BGBLA_2026_II_333.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_333",
+   "text_datei": "voll/2026-12-01/BGBLA_2026_II_333.txt",
+   "zeichen": 6636,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 30. November 2026\nTeil II\n333. Verordnung:\nMargenbegrenzung bei Treibstoffen\n333. Verordnung der Bundesregierung zur Margenbegrenzung bei Treibstoffen\nAuf Grund des § 5aa des Preisgesetzes, BGBl. Nr. 145/1992, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 13/2026, wird verordnet:\nZielbestimmung\n§ 1.\nDiese Verordnung hat die Begrenzung von Margen durch unverzügliche Weitergabe von Preissenkungen für den Verkauf von Diesel B7 und Euro-Super E10 zum Ziel.\nBegriffsbestimmungen und Geltungsbereich\n§ 2.\n(1) Im Sinne dieser Verordnung bedeutet:\n1.\n„Verpflichtete“ Verkäufer von Diesel B7 und Euro-Super E10, dies umfasst, sofern in Abs. 2 nichts anderes bestimmt ist:\na)\nHersteller, Inhaber eines Steuerlagers, sowie Eigentümer der darin eingelagerten Produkte für Diesel B7 und Euro-Super E10 nach den Bestimmungen der §§ 26-29 des Mineralölsteuergesetzes 2022 (MinStG 2022), BGBl. Nr. 630/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2026;\nb)\nBetreiber von Tankstellen sowie registrierte Empfänger (§ 32 MinStG 2022);\n2.\n„Hersteller“ Herstellungsbetriebe nach § 26 MinStG 2022 des Fertigproduktes Diesel B7 und Euro-Super E10;\n3.\n„Produktnotierung“ Produktnotierungen von internationalen Preisinformationsdiensten, wie zB Argus Media oder S&P Global Platts, die in Versorgungsverträgen als Referenzpreise für Diesel B7 und Euro-Super E10 herangezogen werden. Unter anderem sind das:\na)\nProduktnot [...]"
+  },
+  {
+   "id": "BEGUT_036A7447_4597_43FF_BCE3_0E99B151FD87",
+   "app": "Begut",
+   "Kurztitel": "Änderung des Wirtschaftstreuhandberufsgesetzes 2017",
+   "Titel": "Bundesgesetz, mit dem das Wirtschaftstreuhandberufsgesetz 2017 geändert wird",
+   "Geaendert": "2026-11-30",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_036A7447_4597_43FF_BCE3_0E99B151FD87/BEGUT_036A7447_4597_43FF_BCE3_0E99B151FD87.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_036A7447_4597_43FF_BCE3_0E99B151FD87",
+   "text_datei": "voll/2026-12-01/BEGUT_036A7447_4597_43FF_BCE3_0E99B151FD87.txt",
+   "zeichen": 4642,
+   "text": "RIS Dokument Entwurf\nBundesgesetz, mit dem das Wirtschaftstreuhandberufsgesetz 2017 geändert wird\nDer Nationalrat hat beschlossen:\nDas Wirtschaftstreuhandberufsgesetz 2017, BGBl. I Nr.137/2017, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 6/2026, wird wie folgt geändert:\n1. § 21 Abs. 1 Z 5 lautet:\n„5.\ndem mündlichen Prüfungsteil gemäß § 23 Abs. 1.“\n2. § 21 Abs. 2 Z 5 lautet:\n„5.\ndem mündlichen Prüfungsteil gemäß § 23 Abs. 2.“\n3. § 180 Abs. 6 vierter und fünfter Satz lautet:\n„Für die Berufsunfähigkeitspension und die Hinterbliebenenpension sind Mindestleistungen vorzusehen. Die Methode zur Berechnung der Mindestleistungen ist in der Leistungsordnung festzusetzen.“\n4. § 180 Abs. 7 lautet:\n„(7) In der Beitragsordnung ist die Höhe der jährlichen Beiträge festzusetzen. Dabei ist auf die wirtschaftliche Leistungsfähigkeit der Kammermitglieder Bedacht zu nehmen. Die Beiträge können auch angemessene, nach versicherungsmathematischen Grundsätzen zu ermittelnde Risikobeiträge zur Finanzierung der Berufsunfähigkeits- und Hinterbliebenenvorsorge enthalten. In der Beitragsordnung können Höchst- und Mindestbeiträge festgelegt werden. Die Beiträge können sowohl als Fixbeiträge als auch in Relation zu einer in der Satzung festzulegenden Bemessungsbasis geregelt werden. Die Höhe der Beiträge darf 10% der jährlichen Einkünfte aus selbständiger und unselbständiger Tätigkeit in einem Wirtschaftstreuhandberuf nicht übersteigen. Wenn der Beitrag als Fixbetrag festgelegt wird, hat die Satzun [...]"
+  },
+  {
+   "id": "REGV_42726BD3_14A2_40A6_BF07_A4C3CAB37E7D",
+   "app": "RegV",
+   "Kurztitel": "Vereinbarung zwischen der Regierung der Republik Österreich, der Regierung der Schweizerischen Eidgenossenschaft und der Regierung des Fürstentums Liechtenstein zur Abänderung der Vereinbarung zwischen der Regierung der Republik Österreich, der Regierung der Schweizerischen Eidgenossenschaft sowie der Regierung des Fürstentums Liechtenstein über die Durchführung von Artikel 13 Abs. 1 lit. c und Kapitel VI des Vertrages zwischen der Republik Österreich, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit",
+   "Titel": "Vereinbarung zwischen der Regierung der Republik Österreich, der Regierung der Schweizerischen Eidgenossenschaft und der Regierung des Fürstentums Liechtenstein zur Abänderung der Vereinbarung zwischen der Regierung der Republik Österreich, der Regierung der Schweizerischen Eidgenossenschaft sowie der Regierung des Fürstentums Liechtenstein über die Durchführung von Artikel 13 Abs. 1 lit. c und Kapitel VI des Vertrages zwischen der Republik Österreich, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit",
+   "Geaendert": "2026-11-30",
+   "Schlagworte": "Kartei PO/37/1/1/*",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/RegV/REGV_42726BD3_14A2_40A6_BF07_A4C3CAB37E7D/REGV_42726BD3_14A2_40A6_BF07_A4C3CAB37E7D.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=RegV&Dokumentnummer=REGV_42726BD3_14A2_40A6_BF07_A4C3CAB37E7D",
+   "text_datei": "voll/2026-12-01/REGV_42726BD3_14A2_40A6_BF07_A4C3CAB37E7D.txt",
+   "zeichen": 4517,
+   "text": "RIS Dokument Regierungsvorlage\nVereinbarung zwischen\nder Regierung der Republik Österreich,\nder Regierung der Schweizerischen Eidgenossenschaft\nund\nder Regierung des Fürstentums Liechtenstein\nzur Abänderung der Vereinbarung zwischen der Regierung der Republik Österreich, der Regierung der Schweizerischen Eidgenossenschaft sowie der Regierung des Fürstentums Liechtenstein\nüber die Durchführung von Artikel 13 Abs. 1 lit. c und Kapitel VI des Vertrages zwischen der Republik Österreich, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit\nDie Regierung der Republik Österreich, die Regierung der Schweizerischen Eidgenossenschaft und die Regierung des Fürstentums Liechtenstein sind\nin Erwägung der nachstehenden Gründe:\nunter Berücksichtigung der Weiterentwicklung der technischen Infrastruktur im Fürstentum Liechtenstein seit Unterzeichnung der Durchführungsvereinbarung und der damit einhergehenden Möglichkeit eines direkten Fahrzeughalterdatenaustausches zwischen dem Fürstentum Liechtenstein und der Republik Österreich;\nunter Berücksichtigung der Erfahrungen aus der Praxis in Bezug auf die Notwendigkeit von Online-Abfragen in Echtzeit sowie der Notwendigkeit von Abfragen mit vollständiger Fahrzeugidentifikationsnummer;\nübereingekommen, die Vereinbarung vom 10. September 2015 zwischen der Regierung der Republik Österreich, der Regierung der Schweizerischen Eidgenossenschaft sowie der Regierung des Fürstentum [...]"
+  },
+  {
+   "id": "JFR_20260921_26E01057_01",
+   "app": "Vfgh",
+   "Geschaeftszahl": "E1057/2026",
+   "Entscheidungsdatum": "2026-09-21",
+   "Geaendert": "2026-11-30",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verfassungsgerichtshof (VfGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "BVG-Rassendiskriminierung ArtI Abs1",
+    "AsylG 2005 §8, §10, §57",
+    "FremdenpolizeiG 2005 §46, §52, §55",
+    "VfGG §7 Abs2"
+   ],
+   "Schlagworte": "Asylrecht, Ermittlungsverfahren, Entscheidungsbegründung, Rückkehrentscheidung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vfgh/JFR_20260921_26E01057_01/JFR_20260921_26E01057_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vfgh&Dokumentnummer=JFR_20260921_26E01057_01",
+   "text_datei": "voll/2026-12-01/JFR_20260921_26E01057_01.txt",
+   "zeichen": 3104,
+   "text": "RIS Dokument Gericht\nVerfassungsgerichtshof\nEntscheidungsdatum\n21.09.2026\nGeschäftszahl\nE1057/2026\nLeitsatz\nVerletzung im Recht auf Gleichbehandlung von Fremden untereinander betreffend die Nichtzuerkennung des Status eines subsidiär Schutzberechtigten an einen Staatsangehörigen von Somalia; mangelhafte Auseinandersetzung mit der Sicherheits- und Versorgungslage, der Clanzugehörigkeit sowie der innerstaatlichen Fluchtalternative\nRechtssatz\nDas BVwG geht unter Verweis auf die allgemeine Versorgungslage und die individuelle Situation des Beschwerdeführers davon aus, dass ihm eine Rückkehr nach Buulobarde (Region Hiiraan; auch: Hiran) nicht zumutbar sei; gleichwohl seien aber \"keine Gründe hervorgekommen, weshalb der Beschwerdeführer nicht (wieder) in der Hauptstadt Mogadischu […] leben könnte\". Die von der EUAA veröffentlichte \"Country Guidance: Somalia\" vom Oktober 2025 hält – ähnlich wie schon der Leitfaden des UNHCR \"International Protection Considerations with Regard to People Fleeing Somalia\" vom September 2022 – zur Möglichkeit einer innerstaatlichen Fluchtalternative in Mogadischu fest, dass eine solche – ausgehend von der allgemeinen volatilen Situation in Mogadischu – nur in außergewöhnlichen Fällen vertretbar erscheine. Zu diesen Ausnahmefällen gehörten insbesondere alleinstehende, arbeitsfähige Männer und Ehepaare ohne Kinder und/oder ohne zusätzliche Vulnerabilitäten, die einem lokalen Mehrheitsclan oder einer lokalen dominanten Clanfamilie angehörten, über einen Bi [...]"
+  },
+  {
+   "id": "LVWGT_NI_20261126_LVwG_AV_1653_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-1653/001-2026",
+   "Entscheidungsdatum": "2026-11-26",
+   "Geaendert": "2026-11-30",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": "WaffG 1996 §41a Abs3",
+   "Schlagworte": "Ordnungsrecht; Waffenrecht; Waffenpass; Entziehung; Verzichtserklärung; Sach- und Rechtslage; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261126_LVwG_AV_1653_001_2026_00/LVWGT_NI_20261126_LVwG_AV_1653_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261126_LVwG_AV_1653_001_2026_00",
+   "text_datei": "voll/2026-12-01/LVWGT_NI_20261126_LVwG_AV_1653_001_2026_00.txt",
+   "zeichen": 6792,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n26.11.2026\nGeschäftszahl\nLVwG-AV-1653/001-2026\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich erkennt durch Mag. Baumgartner als Einzelrichterin über die Beschwerde des A, vertreten durch B, Rechtsanwalt in ***, gegen den Bescheid der Bezirkshauptmannschaft Korneuburg vom 03.09.2026, Zl. ***, betreffend Entziehung des Waffenpasses, nach Durchführung einer öffentlichen mündlichen Verhandlung am 03.11.2026 zu Recht:\nI.\nDer Beschwerde wird Folge gegeben und der angefochtene Bescheid aufgehoben.\nII.\nGegen dieses Erkenntnis ist eine ordentliche Revision nicht zulässig.\nEntscheidungsgründe:\n1.\nWesentlicher Verfahrensgang:\n1.1. Mit Bescheid der Bezirkshauptmannschaft Korneuburg (im Folgenden: belangte Behörde) vom 03.09.2026, Zl. ***, wurde A (im Folgenden: Beschwerdeführer) der Waffenpass mit der Nr. *** ausgestellt am 17.01.1996 von der Landespolizeidirektion Wien, entzogen. Begründend führte die belangte Behörde aus, der Beschwerdeführer habe seine Waffe(n) im Zuge einer Verlässlichkeitsüberprüfung nicht ordnungsgemäß verwahrt und sei daher seine Verlässlichkeit nicht mehr gegeben.\n1.2. Gegen diesen Bescheid erhob der Beschwerdeführer fristgerecht Beschwerde und führte darin zusammengefasst aus, der gegenständliche Sachverhalt begründe keine negative Zukunftsprognose.\n1.3. Mit Schreiben vom 07.10.2026 legte die belangte Behörde die Beschwerde sowie den bezughabenden Verwalt [...]"
+  },
+  {
+   "id": "LVWGR_NI_20261126_LVwG_AV_1653_001_2026_01",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-1653/001-2026",
+   "Entscheidungsdatum": "2026-11-26",
+   "Geaendert": "2026-11-30",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": "WaffG 1996 §41a Abs3",
+   "Schlagworte": "Ordnungsrecht; Waffenrecht; Waffenpass; Entziehung; Verzichtserklärung; Sach- und Rechtslage; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261126_LVwG_AV_1653_001_2026_01/LVWGR_NI_20261126_LVwG_AV_1653_001_2026_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261126_LVwG_AV_1653_001_2026_01",
+   "text_datei": "voll/2026-12-01/LVWGR_NI_20261126_LVwG_AV_1653_001_2026_01.txt",
+   "zeichen": 533,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n26.11.2026\nGeschäftszahl\nLVwG-AV-1653/001-2026\nRechtssatz\nDurch die während des anhängigen Beschwerdeverfahrens erfolgte freiwillige Rückgabe des Waffenpasses und den ausdrücklichen Verzicht auf die damit verbundenen waffenrechtlichen Berechtigungen ist der Gegenstand der Entziehungsmaßnahme nach § 41a Abs 3 WaffG weggefallen. Der angefochtene Bescheid ist ersatzlos zu beheben.\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.1653.001.2026"
+  },
+  {
+   "id": "LVWGT_NI_20261119_LVwG_AV_591_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-591/001-2026",
+   "Entscheidungsdatum": "2026-11-19",
+   "Geaendert": "2026-11-30",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "WaffG 1996 §12 Abs1",
+    "AVG 1991 §76 Abs2"
+   ],
+   "Schlagworte": "Ordnungsrecht; Waffenrecht; Waffenverbot; Gefährlichkeit; Verfahrensrecht; nichtamtlicher Sachverständiger; Barauslagen; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261119_LVwG_AV_591_001_2026_00/LVWGT_NI_20261119_LVwG_AV_591_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261119_LVwG_AV_591_001_2026_00",
+   "text_datei": "voll/2026-12-01/LVWGT_NI_20261119_LVwG_AV_591_001_2026_00.txt",
+   "zeichen": 56731,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n19.11.2026\nGeschäftszahl\nLVwG-AV-591/001-2026\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich erkennt durch die Richterin Mag. Strasser, LL.M., über die Beschwerde des A, in ***, ***, gegen den Bescheid der Landespolizeidirektion Niederösterreich vom 17. März 2026, Zl. ***, betreffend das Verbot des Besitzes von Waffen und Munition nach dem Waffengesetz (WaffG), nach Durchführung einer öffentlichen mündlichen Verhandlung zu Recht:\n1.\nDie Beschwerde wird gemäß § 28 VwGVG als unbegründet abgewiesen .\n2.\nDer Beschwerdeführer hat gemäß § 53a iVm § 76 Abs. 2 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG) und § 17 des Verwaltungsgerichtsverfahrensgesetzes (VwGVG) die mit Beschluss des Landesverwaltungsgerichtes Niederösterreich zur GZ: LVwG-AV-591/002-2026 sowie zur GZ: LVwG-AV-591/003-2026, jeweils vom 22.10.2026, mit insgesamt EUR 3.654,-- festgesetzten und aus Amtsgeldern ausbezahlten Barauslagen für die im Beschwerdeverfahren beigezogene nichtamtliche Sachverständige binnen 14 Tagen bei sonstiger Exekution zu ersetzen .\n3.\nEine Revision ist gemäß Art. 133 Abs. 4 B-VG nicht zulässig .\nEntscheidungsgründe:\n1. Maßgeblicher Verfahrensgang :\n1.1. Mit Mandatsbescheid vom 16.02.2026 der Landespolizeidirektion Niederösterreich, Polizeikommissariat *** (in der Folge: „belangte Behörde“), zur GZ ***, wurde über A, geboren am *** (in der Folge: „Beschwerdeführer“), gemäß §  [...]"
+  }
+ ]
+}

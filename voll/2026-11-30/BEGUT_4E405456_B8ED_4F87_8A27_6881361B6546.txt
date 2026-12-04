@@ -1,0 +1,81 @@
+RIS Dokument Entwurf
+Bundesgesetz, mit dem das Schulunterrichtsgesetz, das Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge, das Schulpflichtgesetz 1985 und das Schulzeitgesetz 1985 geändert werden
+Der Nationalrat hat beschlossen:
+Inhaltsverzeichnis
+Artikel 1
+Änderung des Schulunterrichtsgesetzes
+Artikel 2
+Änderung des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge
+Artikel 3
+Änderung des Schulpflichtgesetzes 1985
+Artikel 4
+Änderung des Schulzeitgesetzes 1985
+Artikel 1
+Änderung des Schulunterrichtsgesetzes
+Das Schulunterrichtsgesetz, BGBl. Nr. 472/1986, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 76/2026, wird wie folgt geändert:
+1. Nach § 10 wird folgender § 10a samt Überschrift eingefügt:
+„Organisatorische Maßnahmen zum Hitzeschutz
+§ 10a.
+(1) Bei Vorliegen einer Hitzewarnung am Schulstandort hat die Schulleitung organisatorische Maßnahmen zum Schutz vor Hitze zu treffen, wenn und soweit dies am Schulstandort erforderlich ist. Diese können für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen angeordnet werden. Dabei ist auf die Aufrechterhaltung eines ordnungsgemäßen Schul- und Unterrichtsbetriebes Bedacht zu nehmen. Der Schutz vor Hitze ist jährlich bis spätestens zum Ende des Wintersemesters zu beraten und zu entscheiden welche Maßnahmen gemäß Abs. 2 und 3 an der Schule allenfalls ergriffen werden sollen. Dabei kann die Schulleitung durch Beschluss im Sinne des § 63a und § 64 ermächtigt werden, die Vorverlegung des Unterrichtsbeginns auf frühestens 7.00 Uhr je nach Schulart im Sinne des § 3 Abs. 2 sowie § 9 Abs. 3 des Schulzeitgesetzes 1985 anzuordnen.
+(2) Für Schultage, an denen die GeoSphere Austria eine Hitzewarnung mindestens der Stufe 2 (Vorsicht, gelb) am Schulstandort ausweist, können neben allgemeinen organisatorischen Maßnahmen folgende spezielle Maßnahmen auf Anordnung der Schulleitung umgesetzt werden:
+1.
+Entscheidung über eintägige Schulveranstaltungen (§ 13), wobei die gemäß § 13 Abs. 2 Z 1 festgelegte Höchstzahl keine Anwendung findet,
+2.
+Entscheidung über die Änderungen in der Durchführung von mehrtägigen Schulveranstaltungen (§ 13) oder
+3.
+Anordnung von schulzeitlichen Maßnahmen (Vorverlegung des Unterrichtsbeginns auf frühestens 7.00 Uhr und Änderung der Pausenregelung) je nach Schulart gemäß § 3 Abs. 2, § 4 Abs. 3 erster Satz und § 9 Abs. 1 und 3 des Schulzeitgesetzes 1985, wenn die Schulleitung erforderlichenfalls gemäß Abs. 1 dazu ermächtigt wurde.
+Die Schulleitung hat sicherzustellen, dass an diesen Schultagen von körperlich anstrengenden Übungen im Sportunterricht sowie nach Möglichkeit von Leistungsfeststellungen abgesehen wird. Bei Anordnungen gemäß Z 3 ist auf Fahrschüler Bedacht zu nehmen.
+(3) An Schultagen, an denen die GeoSphere Austria am Schulstandort eine Hitzewarnung mindestens der Stufe 3 (Achtung, orange) ausweist und Maßnahmen gemäß Abs. 2 nicht ausreichen oder umsetzbar sind, können von der Schulleitung
+1.
+der Entfall des Unterrichts nach der Mittagspause (Nachmittagsunterricht), ausgenommen eines allfälligen Betreuungsteils,
+2.
+eine Herabsetzung der Dauer einzelner oder aller Unterrichtsstunden je nach Schulart gemäß § 4 Abs. 3 zweiter Satz oder § 9 Abs. 1 des Schulzeitgesetzes 1985 oder
+3.
+IKT-gestützter Unterricht (§ 14a) ohne physische Anwesenheit in der Schule soweit diese Unterrichtsform möglich und aufgrund des Alters sowie der Unterrichts- und Erziehungssituation der Schülerinnen und Schüler zweckmäßig ist
+angeordnet werden.
+(4) Die Schülerinnen und Schüler sowie die Erziehungsberechtigten von minderjährigen Schülerinnen und Schülern sind von jeder Änderung gemäß Abs. 2 und 3 sowie von Bekanntgaben gemäß
+§ 9 Abs. 3 Z 6 des Schulpflichtgesetzes 1985 und § 45 Abs. 2 ehestmöglich in Kenntnis zu setzen.
+(5) Wenn durch die getroffenen Maßnahmen gemäß Abs. 2 und 3 der Unterricht vorzeitig endet, hat die Schulleitung für die Beaufsichtigung der Schülerinnen und Schüler bis zum stundenplanmäßig vorgesehenen Unterrichtsende bzw. Ende des Betreuungsteils zu sorgen, soweit ansonsten eine Gefährdung der Schülerinnen und Schüler zu befürchten ist.“
+2. In § 45 Abs. 2 wird nach dem Wort „Mutterschutz“ der Punkt durch einen Strichpunkt ersetzt und die Wendung „ wenn für den Schultag die GeoSphere Austria am Schulstandort eine Hitzewarnung mindestens der Stufe 3 (Achtung, orange) ausweist und nach Bekanntgabe durch die Schulleitung für die jeweilige Klasse kein Unterricht in einer ausreichend kühlen Umgebung möglich ist.“ angefügt.
+3. In § 45 Abs. 7 wird am Ende der lit. c der Punkt durch einen Beistrich ersetzt und folgende lit. d angefügt:
+„d)
+auf Verlangen der Erziehungsberechtigten, wenn der Entfall des Nachmittagsunterrichtes gemäß § 10a Abs. 3 angeordnet wurde.“
+4. § 63a Abs. 2 Z 1 lit. p lautet:
+„p)
+über Maßnahmen zum Schutz vor Hitze gemäß § 10a,“
+5. § 64 Abs. 2 Z 1 wird der Strichpunkt am Ende der lit. s durch einen Beistrich ersetzt und folgende lit. t angefügt:
+„t)
+über Maßnahmen zum Schutz vor Hitze gemäß § 10a;“
+6. Dem § 82 wird folgender Abs. xx angefügt:
+„(xx) § 10a samt Überschrift, § 45 Abs. 2 und 7, § 63a Abs. 2 Z 1 lit. p, § 64 Abs. 2 Z 1 lit. t sowie § 82i samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/202x treten mit Ablauf des Tages der Kundmachung in Kraft und § 82i samt Überschrift tritt mit 1. Oktober 2027 außer Kraft.“
+7. Nach § 82h wird folgender § 82i samt Überschrift eingefügt:
+„Übergangsrecht betreffend organisatorische Maßnahmen zum Hitzeschutz
+§ 82i.
+Im Schuljahr 2026/27 kann die vorgesehene Beratung gemäß § 10a Abs. 1 bis zum Ende des Unterrichtsjahres erfolgen.“
+Artikel 2
+Änderung des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge
+Das Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge, BGBl. Nr. 33/1997, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 2/2026, wird wie folgt geändert:
+1. In § 5 Abs. 2 wird das Wort „Schulunterrichtsgesetzes“ durch die Wendung „Schulunterrichtsgesetzes, BGBl. Nr. 472/1986,“ ersetzt.
+2. Dem § 12 wird folgender Abs. 4 angefügt:
+„(4) Die Bestimmungen über die organisatorischen Maßnahmen zum Hitzeschutz gemäß § 10a des Schulunterrichtsgesetzes gelten sinngemäß für Studierende dieses Bundesgesetzes.“
+3. Dem § 69 wird folgender Abs. xx angefügt:
+„(xx) § 5 Abs. 2 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/202x treten mit Ablauf des Tages der Kundmachung in Kraft.“
+Artikel 3
+Änderung des Schulpflichtgesetzes 1985
+Das Bundesgesetz über die Schulpflicht, BGBl. Nr. 76/1985, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 117/2025, wird wie folgt geändert:
+1. In § 9 Abs. 3 wird am Ende der Z 5 der Punkt durch einen Beistrich ersetzt und folgende Z 6 angefügt:
+„6.
+wenn für den Schultag die GeoSphere Austria am Schulstandort eine Hitzewarnung mindestens der Stufe 3 (Achtung, orange) ausweist und nach Bekanntgabe durch die Schulleitung für die jeweilige Klasse kein Unterricht in einer ausreichend kühlen Umgebung möglich ist.“
+2. Dem § 30 wird folgender Abs. xx angefügt:
+„(xx) § 9 Abs. 3 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/202x tritt mit Ablauf des Tages der Kundmachung in Kraft.“
+Artikel 4
+Änderung des Schulzeitgesetzes 1985
+Das Bundesgesetz über die Unterrichtszeit an den im Schulorganisationsgesetz geregelten Schularten, BGBl. Nr. 77/1985, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 96/2022, wird wie folgt geändert:
+1. In § 1a wird nach dem Wort „unter“ die Wendung „Schulleitung bzw.“ eingefügt.
+2. Dem § 4 wird folgender Abs. 3 angefügt:
+„(3) Als Maßnahme zum Schutz vor Hitze im Sinne des § 10a Abs. 2 des Schulunterrichtsgesetzes kann die Schulleitung eine geänderte Regelung der Pausen anordnen. Als Maßnahme zum Schutz vor Hitze im Sinne des § 10a Abs. 3 des Schulunterrichtsgesetzes kann die Schulleitung die Dauer einzelner oder aller Unterrichtsstunden herabsetzen.“
+3. Dem § 9 Abs. 1 wird folgender Satz angefügt:
+„§ 4 Abs. 3 gilt sinngemäß.“
+4. § 15a, § 16d, § 16e samt Überschriften und Art. II entfallen.
+5. Dem § 16a wird folgender Abs. 19 angefügt:
+„(19) § 1a, § 4 Abs. 3 sowie § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/202x treten mit Ablauf des Tages der Kundmachung in Kraft sowie § 15a, § 16d, § 16e samt Überschriften und Art. II außer Kraft.“

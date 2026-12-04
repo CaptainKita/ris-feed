@@ -1,0 +1,257 @@
+{
+ "erzeugt": "2026-12-02T05:30:02+01:00",
+ "fenster": "EinerWoche",
+ "quellen": {
+  "Bundesrecht/BgblAuth": {
+   "neu": 3,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/Begut": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/RegV": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Justiz": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vfgh": {
+   "neu": 2,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vwgh": {
+   "neu": 3,
+   "abgeschnitten": false
+  },
+  "Judikatur/Lvwg": {
+   "neu": 3,
+   "abgeschnitten": false
+  }
+ },
+ "fehler": [],
+ "dokumente": [
+  {
+   "id": "BGBLA_2026_II_337",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der Verordnung, mit der der Bundesrechenzentrum GmbH der Betrieb und die Weiterentwicklung eines Internetserviceportals für Bürgerinnen und Bürger (Bürgerserviceportal) und von bestimmten IT-Verfahren, die bisher zum Wirkungsbereich der Steuer- und Zollverwaltung gehört haben, übertragen werden",
+   "Titel": "Verordnung des Bundeskanzlers, mit der die Verordnung, mit der der Bundesrechenzentrum GmbH der Betrieb und die Weiterentwicklung eines Internetserviceportals für Bürgerinnen und Bürger (Bürgerserviceportal) und von bestimmten IT-Verfahren, die bisher zum Wirkungsbereich der Steuer- und Zollverwaltung gehört haben, übertragen werden, geändert wird",
+   "Ausgabedatum": "2026-12-01",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_337/BGBLA_2026_II_337.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_337",
+   "text_datei": "voll/2026-12-02/BGBLA_2026_II_337.txt",
+   "zeichen": 1859,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 1. Dezember 2026\nTeil II\n337. Verordnung:\nÄnderung der Verordnung, mit der der Bundesrechenzentrum GmbH der Betrieb und die Weiterentwicklung eines Internetserviceportals für Bürgerinnen und Bürger (Bürgerserviceportal) und von bestimmten IT-Verfahren, die bisher zum Wirkungsbereich der Steuer- und Zollverwaltung gehört haben, übertragen werden\n337. Verordnung des Bundeskanzlers, mit der die Verordnung, mit der der Bundesrechenzentrum GmbH der Betrieb und die Weiterentwicklung eines Internetserviceportals für Bürgerinnen und Bürger (Bürgerserviceportal) und von bestimmten IT-Verfahren, die bisher zum Wirkungsbereich der Steuer- und Zollverwaltung gehört haben, übertragen werden, geändert wird\nAuf Grund des § 2 Abs. 6 des Bundesgesetzes über die Bundesrechenzentrum GmbH (BRZ GmbH), BGBl. I Nr. 156/2023, wird im Einvernehmen mit dem Bundesminister für Finanzen verordnet:\nDie Verordnung, mit der der Bundesrechenzentrum GmbH der Betrieb und die Weiterentwicklung eines Internetserviceportals für Bürgerinnen und Bürger (Bürgerserviceportal) und von bestimmten IT-Verfahren, die bisher zum Wirkungsbereich der Steuer- und Zollverwaltung gehört haben, übertragen werden, BGBl. II Nr. 256/2018, wird wie folgt geändert:\n1. Im Titel der Verordnung wird die Wortfolge „der Bundesministerin für Digitalisierung und Wirtschaftsstandort“ durch „des Bundeskanzlers“ ersetzt und der Klammerausdruck „(BRZ IT-Verfa [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_336",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der Verordnung betreffend Mitteilungen gemäß § 109a EStG 1988",
+   "Titel": "Verordnung des Bundesministers für Finanzen, mit der die Verordnung betreffend Mitteilungen gemäß § 109a EStG 1988 geändert wird",
+   "Ausgabedatum": "2026-12-01",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_336/BGBLA_2026_II_336.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_336",
+   "text_datei": "voll/2026-12-02/BGBLA_2026_II_336.txt",
+   "zeichen": 989,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 1. Dezember 2026\nTeil II\n336. Verordnung:\nÄnderung der Verordnung betreffend Mitteilungen gemäß § 109a EStG 1988\n336. Verordnung des Bundesministers für Finanzen, mit der die Verordnung betreffend Mitteilungen gemäß § 109a EStG 1988 geändert wird\nAuf Grund des § 44 und des § 109a des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400/1988, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 88/2026, wird verordnet:\nDie Verordnung des Bundesministers für Finanzen betreffend Mitteilungen gemäß § 109a EStG 1988 wird wie folgt geändert:\n1. In § 1 Abs. 2 wird der Betrag „900 Euro“ durch den Betrag „1 800 Euro“ und der Betrag „450 Euro“ durch den Betrag „900 Euro“ ersetzt.\n2. Dem § 5 wird folgender Abs. 4 angefügt:\n„(4) § 1 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 336/2026 ist erstmals auf Leistungen anzuwenden, für die das Entgelt ab dem 1. Jänner 2027 geleistet wird.“\nMarterbauer"
+  },
+  {
+   "id": "BGBLA_2026_II_335",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der Herkunftsnachweispreis-Verordnung",
+   "Titel": "Verordnung des Vorstands der E-Control, mit der die Herkunftsnachweispreis-Verordnung geändert wird",
+   "Ausgabedatum": "2026-12-01",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_335/BGBLA_2026_II_335.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_335",
+   "text_datei": "voll/2026-12-02/BGBLA_2026_II_335.txt",
+   "zeichen": 999,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 1. Dezember 2026\nTeil II\n335. Verordnung:\nÄnderung der Herkunftsnachweispreis-Verordnung\n335. Verordnung des Vorstands der E-Control, mit der die Herkunftsnachweispreis-Verordnung geändert wird\nAuf Grund des § 10 Abs. 12 des Ökostromgesetzes 2012 (ÖSG 2012), BGBl. I Nr. 75/2011, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 69/2025, wird verordnet:\nDie Herkunftsnachweispreis-Verordnung, BGBl. II Nr. 472/2022, zuletzt geändert durch die Verordnung BGBl. II Nr. 261/2025, wird wie folgt geändert:\n§ 1 lautet:\n„ § 1.\nAls Preis für die von der Ökostromabwicklungsstelle gemäß § 37 Abs. 1 Z 3 ÖSG 2012, BGBl. I Nr. 75/2011, zuzuweisenden Herkunftsnachweise wird festgelegt:\n1.\nFür das Kalenderjahr 2023\n1,17 Euro/MWh;\n2.\nfür das Kalenderjahr 2024\n1,89 Euro/MWh;\n3.\nfür das Kalenderjahr 2025\n2,43 Euro/MWh;\n4.\nfür das Kalenderjahr 2026\n1,34 Euro/MWh;\n5.\nfür das Kalenderjahr 2027\n1,89 Euro/MWh.“\nHaber Strebl"
+  },
+  {
+   "id": "BEGUT_49238BCE_A76B_49E9_869C_B0F197B62F95",
+   "app": "Begut",
+   "Kurztitel": "4. Novelle zur Automatisiertes Fahren Verordnung",
+   "Titel": "Verordnung des Bundesministers für Innovation, Mobilität und Infrastruktur, mit der die Automatisiertes Fahren Verordnung geändert wird (4. Novelle zur AutomatFahrV)",
+   "Geaendert": "2026-12-01",
+   "Schlagworte": "Automatisiertes Fahren Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_49238BCE_A76B_49E9_869C_B0F197B62F95/BEGUT_49238BCE_A76B_49E9_869C_B0F197B62F95.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_49238BCE_A76B_49E9_869C_B0F197B62F95",
+   "text_datei": "voll/2026-12-02/BEGUT_49238BCE_A76B_49E9_869C_B0F197B62F95.txt",
+   "zeichen": 15551,
+   "text": "RIS Dokument Entwurf\nVerordnung des Bundesministers für Innovation, Mobilität und Infrastruktur, mit der die Automatisiertes Fahren Verordnung geändert wird (4. Novelle zur AutomatFahrV)\nAuf Grund der §§ 34 Abs. 6 sowie 102 Abs. 3a des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. xx/202x wird verordnet:\nDie Automatisiertes Fahren Verordnung – AutomatFahrV, BGBl. II Nr. 402/2016, zuletzt geändert durch die Verordnung BGBl. II Nr. 287/2024, wird wie folgt geändert:\n1. Im gesamten Verordnungstext wird jeweils die Wortfolge „Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie“ durch die Wortfolge „Innovation, Mobilität und Infrastruktur“ ersetzt.\n2. In § 1 Abs. 3 Z 2 entfällt der Punkt am Ende der lit. k und folgende lit. l wird angefügt:\n„l) im Fall von Testfahrten nach dem Phasenmodell gemäß § 3a Angaben und Nachweise zur Erfüllung der Voraussetzungen sowie Angaben zum Bediener für den Ferneingriff.“\n3. § 1 Abs. 4 letzter Satz lautet:\n„Diese Bescheinigung ist den Organen des öffentlichen Sicherheitsdienstes oder der Straßenaufsicht zur Überwachung und Überprüfung auf Verlangen zur Verfügung zu stellen.“\n4. § 1 Abs. 5 und 6 lauten:\n„(5) Testfahrten dürfen in dem vom Antragsteller beantragten Zeitraum durchgeführt werden. Der jeweilige Testzeitraum darf 2 Jahre nicht übersteigen und ist in der Bescheinigung gemäß Abs. 4 anzuführen. Eine Verlängerung der Bescheinigung kann gestattet werden.\n(6) Nach Ende des Testze [...]"
+  },
+  {
+   "id": "JFR_20260921_25V00056_01",
+   "app": "Vfgh",
+   "Geschaeftszahl": "V56/2025",
+   "Entscheidungsdatum": "2026-09-21",
+   "Geaendert": "2026-12-01",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verfassungsgerichtshof (VfGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "B-VG Art139 Abs1 Z1",
+    "ParkverbotsV des Bürgermeisters der Landeshauptstadt Salzburg als Bezirksverwaltungsbehörde vom 13.09.2011",
+    "StVO 1960 §43, §94b, §94d, §98",
+    "Sbg LandesstraßenG 1972 §1, §7, §19, §29",
+    "Sbg LandesG betr die Übernahme von im Land Salzburg bisher bestehenden Bundesstraßen als Landesstraßen",
+    "BStG 1971 §3",
+    "Sbg Raumordnungsgesetz 2009 §35",
+    "VfGG §7 Abs2"
+   ],
+   "Schlagworte": "Bundesstraße, Landesstraße, Gemeindestraße, Bezirksverwaltungsbehörde, Halte(Park-)verbot, Verordnung, Verordnungserlassung, Zuständigkeit, Bürgermeister, Straßenverwaltung, VfGH / Gerichtsantrag, Landesverwaltung, Wirkungsbereich eigener, Kompetenz Bund - Länder Straßenverwaltung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vfgh/JFR_20260921_25V00056_01/JFR_20260921_25V00056_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vfgh&Dokumentnummer=JFR_20260921_25V00056_01",
+   "text_datei": "voll/2026-12-02/JFR_20260921_25V00056_01.txt",
+   "zeichen": 4478,
+   "text": "RIS Dokument Gericht\nVerfassungsgerichtshof\nEntscheidungsdatum\n21.09.2026\nGeschäftszahl\nV56/2025\nLeitsatz\nKeine Gesetzwidrigkeit einer ParkverbotsV; Zuständigkeit des Bürgermeisters der Landeshauptstadt Salzburg als Bezirksverwaltungsbehörde für die Erlassung einer ParkverbotsV auf einer ehemaligen Bundesstraße, die als Landesstraße übernommen wurde\nRechtssatz\nAbweisung eines Antrags des LVwG Salzburg auf Aufhebung der ParkverbotsV des Bürgermeisters der Landeshauptstadt Salzburg als Bezirksverwaltungsbehörde vom 13.09.2011, Z05/04/37440/2011/002, betreffend die Gaisbergstraße (B 150 - Salzburger Straße).\nGemäß §94d Z4 lita StVO 1960 ist die Gemeinde im eigenen Wirkungsbereich für die Erlassung von Verordnungen nach §43 StVO 1960, mit denen Beschränkungen für das Halten und Parken, normiert werden, zuständig, sofern die Verordnung nur für das Gebiet der betreffenden Gemeinde wirksam werden und sich auf Straßen, die nach den Rechtsvorschriften weder als Autobahnen, Autostraßen, Bundesstraßen oder Landesstraßen gelten noch diesen Straßen gleichzuhalten sind, beziehen soll. Gemäß §94b Abs1 litb StVO 1960 ist die Bezirksverwaltungsbehörde für die Erlassung von Verordnungen und Bescheiden nach der StVO 1960 zuständig, sofern diese nur für den betreffenden politischen Bezirk wirksam werden soll und sich nicht die Zuständigkeit der Gemeinde oder allenfalls der Landespolizeidirektion ergibt. Für die Erlassung von Halte- und Parkverboten gemäß §43 Abs1 litb Z1 StVO 1960 auf Landesstra [...]"
+  },
+  {
+   "id": "JFR_20260921_25V00076_01",
+   "app": "Vfgh",
+   "Geschaeftszahl": "V76/2025",
+   "Entscheidungsdatum": "2026-09-21",
+   "Geaendert": "2026-12-01",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verfassungsgerichtshof (VfGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "B-VG Art139 Abs1 Z1",
+    "StVO 1960 §43, §44, §48",
+    "GeschwindigkeitsbeschränkungsV der Bezirkshauptmannschaft Gmunden vom 19.11.2013 betreffend die B166",
+    "VfGG §7 Abs2"
+   ],
+   "Schlagworte": "Geschwindigkeitsbeschränkung, Verkehrsbeschränkungen, Verordnung Kundmachung, VfGH / Gerichtsantrag, Bundesstraße, Geltungsbereich (örtlicher) einer Verordnung, Straßenverkehrszeichen",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vfgh/JFR_20260921_25V00076_01/JFR_20260921_25V00076_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vfgh&Dokumentnummer=JFR_20260921_25V00076_01",
+   "text_datei": "voll/2026-12-02/JFR_20260921_25V00076_01.txt",
+   "zeichen": 2318,
+   "text": "RIS Dokument Gericht\nVerfassungsgerichtshof\nEntscheidungsdatum\n21.09.2026\nGeschäftszahl\nV76/2025\nLeitsatz\nKeine Gesetzwidrigkeit einer GeschwindigkeitsbeschränkungsV der Bezirkshauptmannschaft Gmunden; (ausnahmsweise) Zulässigkeit der Aufstellung eines Straßenverkehrszeichens außerhalb des maximal erlaubten Abstands zum Fahrbahnrand der Freilandstraße auf Grund der geringen Breite des Grünstreifens und der Einhaltung des Lichtraumprofiles\nRechtssatz\nAbweisung eines Antrags der LVwG Oberösterreich auf Aufhebung der GeschwindigkeitsbeschränkungsV der BH Gmunden vom 19.11.2013, VerkR10-663-2013, betreffend die B166 Pass-Gschütt-Straße im Bereich dem Gemeinde Gosau.\nGemäß §48 Abs5 zweiter Satz StVO 1960 idF vor BGBl I 122/2022 durfte bei seitlicher Anbringung der seitliche Abstand zwischen dem der Fahrbahn zunächst liegenden Rand eines Straßenverkehrszeichens und dem Fahrbahnrand auf Freilandstraßen nur in Ausnahmefällen weniger als 1 m und mehr als 2,50 m betragen.\n§1 der GeschwindigkeitsbeschränkungsV normiert eine Geschwindigkeitsbeschränkung von 70 km/h auf der B166 Pass-Gschütt-Straße zwischen Strkm 36,679 und Strkm 38,202 in beide Fahrtrichtungen. Ausweislich der vorgelegten Akten ist das bei Strkm 38,202 aufgestellte Straßenverkehrszeichen betreffend das Ende der Geschwindigkeitsbeschränkung von 70 km/h in einem Abstand von 4,50 m zum rechten Fahrbahnrand positioniert. Rechts neben der Fahrbahn verläuft zunächst ein etwa 90 cm breiter Grünstreifen und rechts davon ein Geh- [...]"
+  },
+  {
+   "id": "JWR_2026140464_20261105L01",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2026/14/0464",
+   "Entscheidungsdatum": "2026-11-05",
+   "Veroeffentlicht": "2026-12-01",
+   "Geaendert": "2026-12-01",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Beschluss",
+   "Normen": [
+    "AsylG 2005 §18",
+    "AVG §46"
+   ],
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2026140464_20261105L01/JWR_2026140464_20261105L01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2026140464_20261105L01",
+   "text_datei": "voll/2026-12-02/JWR_2026140464_20261105L01.txt",
+   "zeichen": 1383,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n05.11.2026\nGeschäftszahl\nRa 2026/14/0464\nHinweis auf Stammrechtssatz\nGRS wie Ra 2015/18/0100 E 15. Dezember 2015 VwSlg 19261 A/2015 RS 4 (hier: ohne die letzten zwei Sätze)\nStammrechtssatz\nEigenen hoheitlichen Ermittlungen der Asylbehörden im Herkunftsstaat des Asylwerbers stehen allgemeine Prinzipien des Völkerrechts entgegen. Danach sind Staaten grundsätzlich verpflichtet, in fremden Hoheitsräumen keine Amtshandlungen ohne Genehmigung des Territorialstaates vorzunehmen. Dieser Grundsatz wird meist streng gehandhabt und gestattet nicht einmal eine hoheitliche Tätigkeit, die keine unmittelbare Auswirkung im Territorialstaat hat, z.B. polizeiliche Erhebungen oder amtliche Vorladungen. Ermittlungen, die diesen Prinzipien widersprechen, sind von den Ermittlungspflichten des § 18 AsylG 2005 daher nicht umfasst und den Asylbehörden auch nicht erlaubt. Davon zu unterscheiden sind jedoch zulässige allgemein gehaltene Auskünfte, die von den Asylbehörden im Wege österreichischer Vertretungsbehörden im Heimatland eines Asylwerbers eingeholt werden, zumal sie keine hoheitliche Tätigkeit im fremden Staat mit sich bringen. An solchen Erhebungen im Rahmen der Amtshilfe sind die Asylbehörden nicht gehindert (Hinweis E vom 27. Jänner 2000, 99/20/0488).\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2026140464.L01"
+  },
+  {
+   "id": "JWR_2026140464_20261105L02",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2026/14/0464",
+   "Entscheidungsdatum": "2026-11-05",
+   "Veroeffentlicht": "2026-12-01",
+   "Geaendert": "2026-12-01",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Beschluss",
+   "Normen": [
+    "AVG §13a",
+    "VwGVG 2014 §17"
+   ],
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2026140464_20261105L02/JWR_2026140464_20261105L02.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2026140464_20261105L02",
+   "text_datei": "voll/2026-12-02/JWR_2026140464_20261105L02.txt",
+   "zeichen": 498,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n05.11.2026\nGeschäftszahl\nRa 2026/14/0464\nHinweis auf Stammrechtssatz\nGRS wie Ra 2023/07/0014 B 30. März 2023 RS 3\nStammrechtssatz\nDie - gemäß § 17 VwGVG 2014 auch im Verfahren vor den VwG geltende - Manuduktionspflicht gemäß § 13a AVG besteht nur gegenüber einer nicht durch einen berufsmäßigen Parteienvertreter vertretenen Partei (vgl. VwGH 24.9.2019, Ra 2019/06/0120).\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2026140464.L03"
+  },
+  {
+   "id": "JWR_2026140464_20261105L03",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2026/14/0464",
+   "Entscheidungsdatum": "2026-11-05",
+   "Veroeffentlicht": "2026-12-01",
+   "Geaendert": "2026-12-01",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Beschluss",
+   "Normen": [
+    "AVG §13a",
+    "VwGVG 2014 §17"
+   ],
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2026140464_20261105L03/JWR_2026140464_20261105L03.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2026140464_20261105L03",
+   "text_datei": "voll/2026-12-02/JWR_2026140464_20261105L03.txt",
+   "zeichen": 460,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n05.11.2026\nGeschäftszahl\nRa 2026/14/0464\nHinweis auf Stammrechtssatz\nGRS wie Ra 2016/07/0020 B 31. März 2016 RS 4\nStammrechtssatz\nDer nach § 17 VwGVG 2014 auch im Verfahren vor den VwG anzuwendende § 13a AVG verpflichtet nicht dazu, die Partei zur Stellung bestimmter Beweisanträge anzuleiten (vgl. E 9. November 2011, 2010/06/0029).\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2026140464.L02"
+  },
+  {
+   "id": "LVWGT_NI_20261125_LVwG_AV_581_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-581/001-2026",
+   "Entscheidungsdatum": "2026-11-25",
+   "Geaendert": "2026-12-01",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "WaffG 1996 §21 Abs2",
+    "WaffG 1996 §22 Abs2 Z1"
+   ],
+   "Schlagworte": "Ordnungsrecht; Waffenrecht; Waffenpass; Ausstellung; Bedarf; besondere Gefahren;",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261125_LVwG_AV_581_001_2026_00/LVWGT_NI_20261125_LVwG_AV_581_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261125_LVwG_AV_581_001_2026_00",
+   "text_datei": "voll/2026-12-02/LVWGT_NI_20261125_LVwG_AV_581_001_2026_00.txt",
+   "zeichen": 17513,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n25.11.2026\nGeschäftszahl\nLVwG-AV-581/001-2026\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich hat durch Mag. Weber als Einzelrichter über die Beschwerde des Herrn A, vertreten durch Rechtsanwalt B, gegen den Bescheid der Bezirkshauptmannschaft Baden vom 18.03.2026, Zl. ***, nach Durchführung einer öffentlichen mündlichen Verhandlung am 23.09.2026 zu Recht erkannt:\nI.\nDer Beschwerde wird gemäß § 28 Abs 1 VwGVG keine Folge gegeben und der angefochtene Bescheid bestätigt.\nII.\nGegen dieses Erkenntnis ist gemäß § 25a Abs 1 VwGG eine ordentliche Revision an den Verwaltungsgerichtshof nach Art 133 Abs 4 B-VG nicht zulässig.\nEntscheidungsgründe:\n1.\nZum verwaltungsbehördlichen Verfahren:\n1.1.\nDer Beschwerdeführer stellte durch seinen Rechtsvertreter mit Schreiben vom 17.11.2025 bei der Bezirkshauptmannschaft Baden den Antrag auf Ausstellung eines Waffenpasses und führte begründend aus, seit 18.08.2025 vollbeschäftigtes Wacheorgan bei der Firma C GmbH zu sein. Bei dem Unternehmen handle es sich um ein Sicherheitsunternehmen, das ca. 130 Mitarbeiter beschäftige. Sein Dienstgeber führe im Rahmen des Bewachungsgewerbes gemäß § 129 Abs 5 Z 3 GewO gewerbliche Geldtransporte im Auftrag der D GmbH (D), einer Tochter der E, unter der geschützten Dienstleistungsmarke „C“ durch. Zu seinem Aufgabenbereich gehöre es, diese Transporte als Wachorgan zu begleiten. Die von ihm durchgeführten Geld [...]"
+  },
+  {
+   "id": "LVWGT_BU_20261116_E_270_15_2026_038_008_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "E 270/15/2026.038/008",
+   "Entscheidungsdatum": "2026-11-16",
+   "Geaendert": "2026-12-01",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Burgenland",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "ZustG §26",
+    "VStG §45 Abs1 Z1 1. Fall"
+   ],
+   "Schlagworte": "Verfahrensrecht; Informationsschreiben gemäß Richtlinie 2015/413/EU; Zustellung im Ausland ohne Zustellnachweis; Ermittlung der tatsächlichen Zustellung bei Zustellung ohne Zustellnachweis",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_BU_20261116_E_270_15_2026_038_008_00/LVWGT_BU_20261116_E_270_15_2026_038_008_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_BU_20261116_E_270_15_2026_038_008_00",
+   "text_datei": "voll/2026-12-02/LVWGT_BU_20261116_E_270_15_2026_038_008_00.txt",
+   "zeichen": 12240,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Burgenland\nEntscheidungsdatum\n16.11.2026\nGeschäftszahl\nE 270/15/2026.038/008\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Burgenland erkennt durch seine Richterin Mag. Hankemeier über die Beschwerde von BF, geboren am ***, wohnhaft in ***, *** (H), vom 22.10.2026, gegen das Straferkenntnis der Bezirkshauptmannschaft AA vom 12.10.2026, GZ: ***, wegen einer Übertretung des Kraftfahrgesetzes 1967 – KFG 1967,\nzu Recht:\nI.\nDer Beschwerde wird Folge gegeben, das angefochtene Straferkenntnis behoben und das Verwaltungsstrafverfahren gemäß § 45 Abs. 1 Z. 1 erster Fall Verwaltungsstrafgesetz 1991 (VStG) eingestellt.\nII.\nEine Revision an den Verwaltungsgerichtshof ist nach Art. 133 Abs. 4 B-VG unzulässig.\nE n t s c h e i d u n g s g r ü n d e\nI. Sachverhalt, Verfahren, Beschwerde:\nI.1. Im Spruch des bekämpften Straferkenntnisses der Bezirkshauptmannschaft AA (im Folgenden „Behörde“) vom 12.10.2026, GZ: ***, wurde BF (im Folgenden „Beschwerdeführer“) vorgeworfen (siehe nachfolgenden Scan):\n„Sie haben es als gemäß § 9 VStG Verantwortliche/r der Firma BB Kft. in ***, *** (H), diese ist Zulassungsbesitzerin des PKW mit dem Kennzeichen *** zu verantworten, dass der mit Schreiben der Bezirkshauptmannschaft AA vom 01.07.2026 ergangenen Aufforderung, binnen zwei Wochen ab Zustellung der anfragenden Behörde bekanntzugeben, wer das angeführte Kraftfahrzeug mit dem angeführten Kennzeichen am 26.06.2026, 17:12 Uhr in Nickelsdorf gelenkt hat, [...]"
+  },
+  {
+   "id": "LVWGT_BU_20261027_E_270_19_2026_029_008_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "E 270/19/2026.029/008",
+   "Entscheidungsdatum": "2026-10-27",
+   "Geaendert": "2026-12-01",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Burgenland",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AVG §71",
+    "ZustG §17"
+   ],
+   "Schlagworte": "Verfahrensrecht; Wiedereinsetzung in den vorigen Stand; Zustellung Lenkererhebung durch Hinterlegung; Zustellmängel begründen keinen Wiedereinsetzungsgrund",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_BU_20261027_E_270_19_2026_029_008_00/LVWGT_BU_20261027_E_270_19_2026_029_008_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_BU_20261027_E_270_19_2026_029_008_00",
+   "text_datei": "voll/2026-12-02/LVWGT_BU_20261027_E_270_19_2026_029_008_00.txt",
+   "zeichen": 28041,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Burgenland\nEntscheidungsdatum\n27.10.2026\nGeschäftszahl\nE 270/19/2026.029/008\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Burgenland erkennt durch seinen Richter Mag. Wimmer über die Beschwerde der BF, geboren am ***, wohnhaft in ***, ***, vertreten durch RA RechtsanwältInnen OG, ***, ***, vom 29. Juli 2026, gegen den Bescheid der Bezirkshauptmannschaft BB vom 8. Juli 2026,\nZl. ***, mit welchem der Antrag vom 10. Juni 2026 auf Wiedereinsetzung in den vorigen Stand nicht bewilligt wurde,\nzu Recht:\nI. Die Beschwerde wird als unbegründet abgewiesen.\nII. Gegen dieses Erkenntnis ist eine Revision an den Verwaltungsgerichtshof gemäß Art. 133 Abs. 4 B-VG unzulässig.\nE n t s c h e i d u n g s g r ü n d e\nI. Verfahrensgang:\nI.1. Mit Schreiben vom 2. März 2026, Zl. ***, forderte die belangte Behörde die nunmehrige Beschwerdeführerin gestützt auf § 103 Abs. 2 Kraftfahrzeuggesetz 1967 (KFG. 1967) auf, eine Auskunft darüber zu erteilen, wer das Kraftfahrzeug mit dem behördlichen Kennzeichen „***“ in ***, *** abgestellt hat, sodass es dort am 28. Februar 2026 um 10:00 Uhr gestanden ist (Lenkerauskunft).\nI.2. Am 26. Mai 2026, Zl. ***, erlies die belangte Behörde gegenüber der Beschwerdeführerin eine Strafverfügung. Darin wurde der Beschwerdeführerin zusammengefasst zur Last gelegt, sie habe die unter I.1. beschriebene Auskunft nicht innerhalb der vorgeschriebenen Frist erteilt.\nI.3.a. Am 10. Juni 2026 stellte die rechtsfreundlich vert [...]"
+  }
+ ]
+}

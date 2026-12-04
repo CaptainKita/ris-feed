@@ -1,0 +1,416 @@
+{
+ "erzeugt": "2026-11-30T05:30:01+01:00",
+ "fenster": "EinerWoche",
+ "quellen": {
+  "Bundesrecht/BgblAuth": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/Begut": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/RegV": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Justiz": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vfgh": {
+   "neu": 3,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vwgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Lvwg": {
+   "neu": 13,
+   "abgeschnitten": false
+  }
+ },
+ "fehler": [],
+ "dokumente": [
+  {
+   "id": "BEGUT_4E405456_B8ED_4F87_8A27_6881361B6546",
+   "app": "Begut",
+   "Kurztitel": "Bundesgesetz, mit dem das Schulunterrichtsgesetz, das Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge, das Schulpflichtgesetz 1985 und das Schulzeitgesetz 1985 geändert werden",
+   "Titel": "Bundesgesetz, mit dem das Schulunterrichtsgesetz, das Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge, das Schulpflichtgesetz 1985 und das Schulzeitgesetz 1985 geändert werden",
+   "Geaendert": "2026-11-27",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_4E405456_B8ED_4F87_8A27_6881361B6546/BEGUT_4E405456_B8ED_4F87_8A27_6881361B6546.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_4E405456_B8ED_4F87_8A27_6881361B6546",
+   "text_datei": "voll/2026-11-30/BEGUT_4E405456_B8ED_4F87_8A27_6881361B6546.txt",
+   "zeichen": 8313,
+   "text": "RIS Dokument Entwurf\nBundesgesetz, mit dem das Schulunterrichtsgesetz, das Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge, das Schulpflichtgesetz 1985 und das Schulzeitgesetz 1985 geändert werden\nDer Nationalrat hat beschlossen:\nInhaltsverzeichnis\nArtikel 1\nÄnderung des Schulunterrichtsgesetzes\nArtikel 2\nÄnderung des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge\nArtikel 3\nÄnderung des Schulpflichtgesetzes 1985\nArtikel 4\nÄnderung des Schulzeitgesetzes 1985\nArtikel 1\nÄnderung des Schulunterrichtsgesetzes\nDas Schulunterrichtsgesetz, BGBl. Nr. 472/1986, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 76/2026, wird wie folgt geändert:\n1. Nach § 10 wird folgender § 10a samt Überschrift eingefügt:\n„Organisatorische Maßnahmen zum Hitzeschutz\n§ 10a.\n(1) Bei Vorliegen einer Hitzewarnung am Schulstandort hat die Schulleitung organisatorische Maßnahmen zum Schutz vor Hitze zu treffen, wenn und soweit dies am Schulstandort erforderlich ist. Diese können für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen angeordnet werden. Dabei ist auf die Aufrechterhaltung eines ordnungsgemäßen Schul- und Unterrichtsbetriebes Bedacht zu nehmen. Der Schutz vor Hitze ist jährlich bis spätestens zum Ende des Wintersemesters zu beraten und zu entscheiden welche Maßnahmen gemäß Abs. 2 und 3 an der Schule allenfalls ergriffen werden sollen. Dabei kann die Schulleitung durch Beschluss im Sinne des § 63a und § 64 ermächtigt werden,  [...]"
+  },
+  {
+   "id": "JFR_20260921_25V00040_01",
+   "app": "Vfgh",
+   "Geschaeftszahl": "V40/2025 (V40/2025-7)",
+   "Entscheidungsdatum": "2026-09-21",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verfassungsgerichtshof (VfGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "B-VG Art139 Abs1 Z1",
+    "StVO 1960 §20, §43",
+    "GeschwindigkeitsbeschränkungsV des Gemeinderats der Stadtgemeinde Leoben vom 27.09.2007",
+    "VfGG §7 Abs2"
+   ],
+   "Schlagworte": "Geschwindigkeitsbeschränkung, Grundlagenforschung, Ermittlungsverfahren, Verordnungserlassung, VfGH / Gerichtsantrag, VfGH / Prüfungsumfang, VfGH / Präjudizialität, Geltungsbereich (örtlicher) einer Verordnung, Gemeinderecht",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vfgh/JFR_20260921_25V00040_01/JFR_20260921_25V00040_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vfgh&Dokumentnummer=JFR_20260921_25V00040_01",
+   "text_datei": "voll/2026-11-30/JFR_20260921_25V00040_01.txt",
+   "zeichen": 5477,
+   "text": "RIS Dokument Gericht\nVerfassungsgerichtshof\nEntscheidungsdatum\n21.09.2026\nGeschäftszahl\nV40/2025 (V40/2025-7)\nLeitsatz\nAufhebung von Teilen der Erweiterung einer GeschwindigkeitsbeschränkungsV der Stadtgemeinde Leoben mangels Durchführung eines Ermittlungsverfahrens; keine Auseinandersetzung mit der Erforderlichkeit der konkreten Verkehrsbeschränkung\nRechtssatz\nGesetzwidrigkeit der Wortfolge \"Verbindungsstraße Parkstraße – Dominikanergasse gesamter Straßenzug\" der GeschwindigkeitsbeschränkungsV des Gemeinderates der Stadtgemeinde Leoben vom 27.09.2007, Zl 8 Ve 1/11 - 2007.\nIm Übrigen: Zurückweisung des Antrags des LVwG mangels Präjudizialität. Der VfGH geht in Ansehung der vorgelegten Gerichts-, Verwaltungs- und Verordnungsakten davon aus, dass der \"Kremplweg\", auf dem der Beschwerdeführer im Anlassverfahren die ihm zur Last gelegte Verwaltungsübertretung begangen hat, in der angefochtenen Verordnung als \"Verbindungsstraße Parkstraße – Dominikanergasse\" bezeichnet wird. Die angefochtene Verordnung ist daher präjudiziell, soweit damit in der \"Verbindungsstraße Parkstraße – Dominikanergasse\" eine Geschwindigkeitsbeschränkung von 30 km/h festgelegt wird. Der auf Aufhebung der gesamten Verordnung gerichtete Hauptantrag umfasst Bestimmungen, die im Anlassfall offenkundig nicht präjudiziell und offensichtlich trennbar sind.\nAuf Grundlage der vorgelegten Verordnungsakten kann der VfGH nicht erkennen, dass hinsichtlich der \"Verbindungsstraße Parkstraße – Dominikanergasse\" und damit d [...]"
+  },
+  {
+   "id": "JFR_20260921_25V00077_01",
+   "app": "Vfgh",
+   "Geschaeftszahl": "V77/2025 (V77/2025-9)",
+   "Entscheidungsdatum": "2026-09-21",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verfassungsgerichtshof (VfGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "B-VG Art139 Abs1 Z1",
+    "StVO 1960 §43, §44, §48, §52",
+    "ÜberholverbotsV der Bezirkshauptmannschaft Gmunden vom 23.07.2009 betreffend die B166",
+    "VfGG §7 Abs2"
+   ],
+   "Schlagworte": "Verkehrsbeschränkungen, Straßenverkehrszeichen, Verordnung Kundmachung, Bundesstraße, Überholen, VfGH / Gerichtsantrag",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vfgh/JFR_20260921_25V00077_01/JFR_20260921_25V00077_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vfgh&Dokumentnummer=JFR_20260921_25V00077_01",
+   "text_datei": "voll/2026-11-30/JFR_20260921_25V00077_01.txt",
+   "zeichen": 3145,
+   "text": "RIS Dokument Gericht\nVerfassungsgerichtshof\nEntscheidungsdatum\n21.09.2026\nGeschäftszahl\nV77/2025 (V77/2025-9)\nLeitsatz\nAufhebung einer ÜberholverbotsV der Bezirkshauptmannschaft Gmunden mangels gesetzmäßiger Kundmachung; Überschreitung des gesetzlich zugelassenen Abstands des Straßenverkehrszeichen vom rechten Fahrbahnrand einer Freilandstraße mangels Vorliegens eines Ausnahmefalls\nRechtssatz\nGesetzwidrigkeit der ÜberholverbotsV der BH Gmunden vom 23.07.2009, ZVerkR10-8-14-2008, betreffend die B166 Pass-Gschütt-Straße.\nGemäß §48 Abs5 zweiter Satz StVO 1960 idF vor BGBl I 122/2022, durfte bei seitlicher Anbringung der seitliche Abstand zwischen dem der Fahrbahn zunächst liegenden Rand eines Straßenverkehrszeichens und dem Fahrbahnrand auf Freilandstraßen nur in Ausnahmefällen weniger als 1 m und mehr als 2,50 m betragen. Grundsätzlich sind nach §48 Abs2 StVO 1960 Straßenverkehrszeichen auf der rechten Straßenseite oder oberhalb der Fahrbahn anzubringen, sofern sich aus der StVO 1960 nichts anderes ergibt; die zusätzliche Anbringung an anderen Stellen ist zulässig. Abweichend davon sieht §52 lita Z4a StVO 1960 vor, dass das Vorschriftszeichen \"ÜBERHOLEN VERBOTEN\" an beiden Seiten der Fahrbahn anzubringen ist.\n§1 der ÜberholverbotsV normiert ein Überholverbot – mit näher bezeichneten Einschränkungen – auf der B166 Pass-Gschütt-Straße zwischen Strkm 37,186 und Strkm 37,772 in beide Fahrtrichtungen. Ausweislich der vorgelegten Akten befindet sich bei Strkm 37,186 auf beiden Seiten [...]"
+  },
+  {
+   "id": "JFR_20260921_25V00078_01",
+   "app": "Vfgh",
+   "Geschaeftszahl": "V78/2025 ua (V78-79/2025-9)",
+   "Entscheidungsdatum": "2026-09-21",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verfassungsgerichtshof (VfGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "B-VG Art18 Abs1 / Verordnung",
+    "B-VG Art139 Abs1 Z1",
+    "StVO 1960 §43, §90",
+    "GeschwindigkeitsbeschränkungsV der Bezirkshauptmannschaft St. Pölten vom 10.05.2023 betreffend die A1",
+    "VfGG §7 Abs2"
+   ],
+   "Schlagworte": "Geschwindigkeitsbeschränkung, Verkehrsbeschränkungen, Geltungsbereich (örtlicher) einer Verordnung, Determinierungsgebot, Verordnung Kundmachung, Verweisung, VfGH / Gerichtsantrag, VfGH / Prüfungsumfang, VfGH / Präjudizialität, Geltungsbereich (zeitlicher) einer Verordnung, Straßenverkehrszeichen, Straßenpolizei",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vfgh/JFR_20260921_25V00078_01/JFR_20260921_25V00078_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vfgh&Dokumentnummer=JFR_20260921_25V00078_01",
+   "text_datei": "voll/2026-11-30/JFR_20260921_25V00078_01.txt",
+   "zeichen": 3314,
+   "text": "RIS Dokument Gericht\nVerfassungsgerichtshof\nEntscheidungsdatum\n21.09.2026\nGeschäftszahl\nV78/2025 ua (V78-79/2025-9)\nLeitsatz\nVerstoß einer GeschwindigkeitsbeschränkungsV der Bezirkshauptmannschaft St. Pölten gegen das Bestimmtheitsgebot mangels hinreichend genauer Umschreibung des örtlichen Geltungsbereiches hinsichtlich der stufenweisen Geschwindigkeitsreduktion\nRechtssatz\nGesetzwidrigkeit der GeschwindigkeitsbeschränkungsV der BH St. Pölten vom 10.05.2023, ZPLS1-V-062/213, betreffend die A1.\nDer Annahme des LVwG, dass es die angefochtene Verordnung in den zugrunde liegenden Beschwerdeverfahren anzuwenden hat, ist im Hinblick auf die in den Anträgen angeführten Tatzeitpunkte nicht entgegenzutreten, soweit damit eine Geschwindigkeitsbeschränkung von 80 km/h in Fahrtrichtung Wien verordnet wird. Soweit sich die (zulässigen) Hauptanträge darüber hinaus auf weitere Verkehrsbeschränkungen, -gebote und -verbote beziehen, betreffen sie zwar Bestimmungen, die im Anlassfall offenkundig nicht präjudiziell sind, die aber angesichts der Formulierung des Verordnungstextes und des Verweises auf bereichsübergreifende Pläne eine untrennbare Einheit mit den präjudiziellen Bestimmungen bilden.\nNach dem Wortlaut der GeschwindigkeitsbeschränkungsV \"werden im Bereich Knoten Steinhäusl bis HASt St. Christophen auf der A1 Westautobahn, beide RFB, von km 32,500 bis km 40,700, sowie ASt Altlengbach Rampe 1 bis 5, jene Verkehrsbeschränkungen, Verkehrsgebote und [-]verbote erlassen,\" welche in den exp [...]"
+  },
+  {
+   "id": "LVWGT_WI_20261015_VGW_031_029_18922_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "VGW-031/029/18922/2026",
+   "Entscheidungsdatum": "2026-10-15",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Wien",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "VStG §54 Abs3",
+    "VStG §54b"
+   ],
+   "Schlagworte": "Ratenzahlung, Teilzahlung, entschiedene Sache, Einkommensverhältnisse",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_WI_20261015_VGW_031_029_18922_2026_00/LVWGT_WI_20261015_VGW_031_029_18922_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20261015_VGW_031_029_18922_2026_00",
+   "text_datei": "voll/2026-11-30/LVWGT_WI_20261015_VGW_031_029_18922_2026_00.txt",
+   "zeichen": 5823,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Wien\nEntscheidungsdatum\n15.10.2026\nGeschäftszahl\nVGW-031/029/18922/2026\nText\nIM NAMEN DER REPUBLIK\nDas Verwaltungsgericht Wien erkennt durch seinen Richter Mag. HALM-FORSTHUBER über die Beschwerde des Herrn A. B. gegen den Teilzahlungsbescheid der Landespolizeidirektion Wien, Polizeikommissariat Donaustadt, vom 16.09.2026, Zl. ..., mit welchem das Ansuchen vom 16.09.2026 um Teilzahlung abgewiesen wurde,\nzu Recht:\nI. Gemäß § 50 Abs. 1 VwGVG wird die Beschwerde mit der Maßgabe, dass der Antrag auf Teilzahlung vom 16.09.2026 zurückgewiesen wird, als unbegründet abgewiesen.\nII. Gegen dieses Erkenntnis ist gemäß § 25a VwGG eine Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG unzulässig.\nE n t s c h e i d u n g s g r ü n d e\nVerfahrensgang:\nMit Strafverfügung vom 15.01.2026, Zl. ..., wurde über den Beschwerdeführer eine Geldstrafe von EUR 363,-- (Ersatzfreiheitsstrafe 6 Tage und 22 Stunden) gemäß §§ 37 Abs. 1 iVm 37 Abs. 3 Z 1 FSG und EUR 100,-- (Ersatzfreiheitsstrafe 1 Tag und 22 Stunden) gemäß § 99 Abs. 3 lit. a StVO verhängt.\nMit Teilzahlungsbescheid vom 13.02.2026, Zl. ..., wurden dem Beschwerdeführer aufgrund seines Antrags vom 03.02.2026 monatliche Teilzahlungen von EUR 30,-- ab März 2026 mit der Maßgabe bewilligt, dass alle noch aushaftenden Teilbeträge sofort fällig werden, wenn der Beschwerdeführer mit mindestens zwei Raten in Verzug ist, bewilligt.\nMit dem angefochtenen Bescheid wies die belangte Behörde ein w [...]"
+  },
+  {
+   "id": "LVWGT_WI_20261014_VGW_031_012_10815_2025_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "VGW-031/012/10815/2025",
+   "Entscheidungsdatum": "2026-10-14",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Wien",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "WLSG §1 Abs1 Z1",
+    "MRK Art10 Abs1"
+   ],
+   "Schlagworte": "freie Meinungsäußerung, Anstandsverletzung, Polizei, Beschimpfung, Gesamtsicht ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_WI_20261014_VGW_031_012_10815_2025_00/LVWGT_WI_20261014_VGW_031_012_10815_2025_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20261014_VGW_031_012_10815_2025_00",
+   "text_datei": "voll/2026-11-30/LVWGT_WI_20261014_VGW_031_012_10815_2025_00.txt",
+   "zeichen": 10649,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Wien\nEntscheidungsdatum\n14.10.2026\nGeschäftszahl\nVGW-031/012/10815/2025\nText\nIM NAMEN DER REPUBLIK\nDas Verwaltungsgericht Wien hat durch seine Richterin Mag. Hornschall über die Beschwerde vom 02.07.2025 des Herrn A. B. gegen das Straferkenntnis der Landespolizeidirektion Wien, Polizeikommissariat Josefstadt, vom 06.06.2025, Zl. ..., betreffend eine Verwaltungsübertretung nach dem Wiener Landes-Sicherheitsgesetz (WLSG), durch mündliche Verkündung am 30.09.2026\nzu Recht e r k a n n t:\nI. Gemäß § 50 Abs. 1 Verwaltungsgerichtsverfahrensgesetz – VwGVG wird der Beschwerde Folge gegeben, das Straferkenntnis behoben und das Verfahren gemäß § 38 VwGVG iVm § 45 Abs. 1 Z 1 Verwaltungsstrafgesetz - VStG eingestellt.\nII. Gemäß § 52 Abs. 8 VwGVG hat die beschwerdeführende Partei keinen Beitrag zu den Kosten des Beschwerdeverfahrens zu leisten.\nIII. Gegen diese Entscheidung ist gemäß § 25a Abs. 1 Verwaltungsgerichtshofgesetz - VwGG eine Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4 Bundes-Verfassungsgesetz – B-VG unzulässig, sofern diese nicht bereits nach § 25a Abs. 4 VwGG ausgeschlossen ist.\nE n t s c h e i d u n g s g r ü n d e\nGang des Verfahrens\n1. Über den Beschwerdeführer, Herrn A. B., wurde mit Straferkenntnis der Landespolizeidirektion Wien, Polizeikommissariat Josefstadt, vom 06.06.2025, Zl. ..., wegen Verletzung des § 1 Abs. 1 Z 1 Wiener Landes-Sicherheitsgesetz – WLSG eine Geldstrafe in der Höhe von € 200,00 und eine E [...]"
+  },
+  {
+   "id": "LVWGT_WI_20260923_VGW_113_092_14049_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "VGW-113/092/14049/2026",
+   "Entscheidungsdatum": "2026-09-23",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Wien",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AVG §13 Abs8",
+    "IFG §2 Abs1",
+    "IFG §6 Abs1 Z7 lita",
+    "IFG §6 Abs1 Z7 lite",
+    "IFG §9",
+    "IFG §16"
+   ],
+   "Schlagworte": "Abbruchbewilligung, Antragsänderung, Akteneinsicht, Baubewilligung, Datenschutz, geistiges Eigentum, Information, Missbrauch, Parteistellung, Urheberrecht, wirtschaftliches Interesse",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_WI_20260923_VGW_113_092_14049_2026_00/LVWGT_WI_20260923_VGW_113_092_14049_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20260923_VGW_113_092_14049_2026_00",
+   "text_datei": "voll/2026-11-30/LVWGT_WI_20260923_VGW_113_092_14049_2026_00.txt",
+   "zeichen": 14721,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Wien\nEntscheidungsdatum\n23.09.2026\nGeschäftszahl\nVGW-113/092/14049/2026\nText\nIM NAMEN DER REPUBLIK\nDas Verwaltungsgericht Wien erkennt durch seinen Richter Mag. Dr. Gerhard Kienast über die Beschwerde des Dipl.-Ing. A. B., vertreten durch Rechtsanwalt, gegen den Bescheid des Magistrats der Stadt Wien (Magistratsabteilung 37, Baupolizei - Gebietsgruppe Süd, Stadterneuerung I) vom 29.6.2026, Zl.: ..., betreffend Verweigerung des Zugangs zu Information gemäß § 11 Abs. 1 Informationsfreiheitsgesetz (IFG), nach öffentlicher, mündlicher Verhandlung am 31.8.2026\nzu Recht :\nI. Der belangte Magistrat hat dem Beschwerdeführer binnen vier Wochen durch Übermittlung einer Kopie Zugang zu folgender Information zugänglich zu machen:\nBaubewilligungsbescheid vom 24.2.2026, MA37/411513-2021-138, inklusive aller einen integrierenden Bestandteil bildenden Pläne.\nIm Übrigen, somit soweit sich der Antrag auf Zugänglichmachung von Informationen auf die die Liegenschaft 1070 Wien, Mariahilfer Straße 18 betreffende „Abbruchsbewilligung für den zwischenzeitlich errichteten Rohbau“ bezieht, wird die Beschwerde mangels Vorhandenseins dieser Information abgewiesen.\nII. Die in der mündlichen Verhandlung vor dem erkennenden Verwaltungsgericht vorgenommene Antragsmodifikation (Zugänglichmachung der Abbruchsbewilligung vom 20.12.2019) wird als unzulässig zurückgewiesen.\nIII. Gegen dieses Erkenntnis ist gemäß § 25a VwGG eine (ordentliche) Revision an den Verwaltun [...]"
+  },
+  {
+   "id": "LVWGT_BU_20260922_E_270_13_2026_032_002_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "E 270/13/2026.032/002",
+   "Entscheidungsdatum": "2026-09-22",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Burgenland",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "KFG 1967 §103 Abs2",
+    "KFG 1967 §134 Abs1 Z1",
+    "ZustG §2",
+    "ZustG §28",
+    "ZustG §28b",
+    "ZustG §34 Abs1",
+    "ZustG §35",
+    "VStG §31",
+    "VStG §32 Abs2",
+    "VStG §44a Z1"
+   ],
+   "Schlagworte": "Kraftfahrrecht, Nichterteilung einer Lenkerauskunft, elektronische Zustellung, Verfolgungshandlung, Tatzeit, Spruchkorrektur",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_BU_20260922_E_270_13_2026_032_002_00/LVWGT_BU_20260922_E_270_13_2026_032_002_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_BU_20260922_E_270_13_2026_032_002_00",
+   "text_datei": "voll/2026-11-30/LVWGT_BU_20260922_E_270_13_2026_032_002_00.txt",
+   "zeichen": 25526,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Burgenland\nEntscheidungsdatum\n22.09.2026\nGeschäftszahl\nE 270/13/2026.032/002\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Burgenland erkennt durch seine Richterin Mag. Rubak über die Beschwerde des BF, ***, ***, gegen das Straferkenntnis der Bezirkshauptmannschaft AA vom 26.08.2026, Zl. ***, wegen Übertretung des Kraftfahrgesetzes 1967 (KFG 1967) zu Recht:\nI.\nDie Beschwerde wird mit der Maßgabe als unbegründet abgewiesen, dass die Tatzeit „11.02.2026“ anstelle von „12.02.2026“ zu lauten hat.\nII.\nDer Beschwerdeführer hat einen Beitrag zu den Kosten des Beschwerdeverfahrens von 30 Euro zu leisten.\nIII.\nDie Revision ist gemäß Art. 133 Abs. 4 B-VG nicht zulässig.\nE n t s c h e i d u n g s g r ü n d e\nI. Verfahrensgang:\nDer Spruch des angefochtenen Straferkenntnisses lautet:\n\"1. Datum/Zeit: 12.02.2026\nOrt: ***, ***\nSie wurden als Zulassungsbesitzer/in des PKW mit dem Kennzeichen *** mit Schreiben der Bezirkshauptmannschaft AA vom 27.01.2026 aufgefordert, binnen zwei Wochen ab Zustellung der anfragenden Behörde bekanntzugeben, wer das angeführte Kraftfahrzeug mit dem angeführten Kennzeichen am 29.11.2025 um 16:46 Uhr in ***, B ***, Strkm ***, Fahrtrichtung *** gelenkt hat. Sie haben diese Auskunft nicht innerhalb der vorgeschriebenen Frist erteilt. Sie haben auch keine andere Person benannt, die die Auskunft erteilen hätte können.\nSie haben dadurch folgende Rechtsvorschrift(en) verletzt:\n1.\n§ 103 Abs. 2 Kraftfahrgesetz 1967 - [...]"
+  },
+  {
+   "id": "LVWGT_BU_20260921_E_270_13_2026_012_002_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "E 270/13/2026.012/002",
+   "Entscheidungsdatum": "2026-09-21",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Burgenland",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "KFG 1967 §103 Abs2",
+    "KFG 1967 §134 Abs1 Z1",
+    "VStG §31",
+    "VStG §32 Abs2",
+    "VStG §44a Z1"
+   ],
+   "Schlagworte": "Kraftfahrrecht, Nichterteilung einer Lenkerauskunft, Verfolgungshandlung, Tatzeit, Spruchkorrektur",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_BU_20260921_E_270_13_2026_012_002_00/LVWGT_BU_20260921_E_270_13_2026_012_002_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_BU_20260921_E_270_13_2026_012_002_00",
+   "text_datei": "voll/2026-11-30/LVWGT_BU_20260921_E_270_13_2026_012_002_00.txt",
+   "zeichen": 15896,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Burgenland\nEntscheidungsdatum\n21.09.2026\nGeschäftszahl\nE 270/13/2026.012/002\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Burgenland erkennt durch seine Richterin Mag. Rubak über die Beschwerde des BF, ***, ***, gegen das Straferkenntnis der Bezirkshauptmannschaft AA vom 17.03.2026, Zl. ***, wegen Übertretung des Kraftfahrgesetzes 1967 (KFG 1967) zu Recht:\nI.\nDie Beschwerde wird mit der Maßgabe als unbegründet abgewiesen, dass die Tatzeit „18.12.2025“ anstelle von „19.12.2025“ zu lauten hat.\nII.\nDer Beschwerdeführer hat einen Beitrag zu den Kosten des Beschwerdeverfahrens von 10 Euro zu leisten.\nIII.\nDie Revision ist gemäß Art. 133 Abs. 4 B-VG nicht zulässig.\nE n t s c h e i d u n g s g r ü n d e\nI. Verfahrensgang:\nDer Spruch des angefochtenen Straferkenntnisses lautet:\n\"1. Datum/Zeit: 19.12.2025\nOrt: ***, ***\nSie wurden als Zulassungsbesitzer/in des PKW mit dem Kennzeichen *** mit Schreiben der Bezirkshauptmannschaft AA vom 01.12.2025 aufgefordert, binnen zwei Wochen ab Zustellung der anfragenden Behörde bekanntzugeben, wer das angeführte Kraftfahrzeug mit dem angeführten Kennzeichen am 15.09.2025 um 16:25 Uhr in ***, B ***, Strkm *** Fahrtrichtung *** gelenkt hat. Sie haben diese Auskunft nicht innerhalb der vorgeschriebenen Frist erteilt. Sie haben auch keine andere Person benannt, die die Auskunft erteilen hätte können.\nSie haben dadurch folgende Rechtsvorschrift(en) verletzt:\n1.\n§ 103 Abs. 2 Kraftfahrgesetz 1967 -  [...]"
+  },
+  {
+   "id": "LVWGT_NI_20260630_LVwG_AV_757_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-757/001-2026",
+   "Entscheidungsdatum": "2026-06-30",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "InformationsfreiheitsG §3 Abs3",
+    "InformationsfreiheitsG §11 Abs2",
+    "B-VG Art118",
+    "B-VG Art132 Abs5",
+    "GdO NÖ 1973 §60",
+    "AVG 1991 §61 Abs3"
+   ],
+   "Schlagworte": "Auskunftsrecht; Informationsbegehren; Gemeinde; eigener Wirkungsbereich; Instanzenzug; Berufung; Verspätung; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20260630_LVwG_AV_757_001_2026_00/LVWGT_NI_20260630_LVwG_AV_757_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20260630_LVwG_AV_757_001_2026_00",
+   "text_datei": "voll/2026-11-30/LVWGT_NI_20260630_LVwG_AV_757_001_2026_00.txt",
+   "zeichen": 13488,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n30.06.2026\nGeschäftszahl\nLVwG-AV-757/001-2026\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich erkennt durch den Richter Mag. Honeder, MSc (WU), über die Beschwerde der A , vertreten durch B, Rechtsanwalt in ***, ***, gegen den Bescheid des Stadtrates der Stadtgemeinde *** vom 28. April 2026, betreffend Abweisung einer Berufung in einer Angelegenheit des IFG, zu Recht:\nI.\nDie Beschwerde wird mit der Maßgabe abgewiesen, dass die Berufung als verspätet zurückgewiesen wird.\nII.\nGegen dieses Erkenntnis ist eine Revision gemäß Art. 133 Abs. 4 B-VG zulässig.\nRechtsgrundlagen:\nArt. 118 und 132 Abs. 5 B-VG\n§ 61 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG\n§§ 3 Abs. 3 und 11 des Informationsfreiheitsgesetzes – IFG\n§ 25a des Verwaltungsgerichtshofgesetzes 1985 – VwGG\nEntscheidungsgründe:\n1.\nVerfahrensgang und Feststellungen:\nAufgrund eines auf die Erteilung von Informationen hinsichtlich der Zulässigkeit der Bauführung in Bezug auf ein konkretes Grundstück und der allfälligen Information des Voreigentümers über bestehende öffentlich-rechtliche Beschränkungen durch die Baubehörde gerichteten Informationsbegehrens wurde mit Bescheid des Bürgermeisters der Stadtgemeinde *** (in der Folge: Stadtgemeinde) vom 10. März 2026 festgestellt, dass für die Beschwerdeführerin kein Recht auf Zugang zu den begehrten Informationen bestehe und daher der Zugang nicht gewährt werde [...]"
+  },
+  {
+   "id": "LVWGR_NI_20260630_LVwG_AV_757_001_2026_04",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-757/001-2026",
+   "Entscheidungsdatum": "2026-06-30",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "InformationsfreiheitsG §3 Abs3",
+    "InformationsfreiheitsG §11 Abs2",
+    "B-VG Art118",
+    "B-VG Art132 Abs5",
+    "GdO NÖ 1973 §60",
+    "AVG 1991 §61 Abs3"
+   ],
+   "Schlagworte": "Auskunftsrecht; Informationsbegehren; Gemeinde; eigener Wirkungsbereich; Instanzenzug; Berufung; Verspätung; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20260630_LVwG_AV_757_001_2026_04/LVWGR_NI_20260630_LVwG_AV_757_001_2026_04.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20260630_LVwG_AV_757_001_2026_04",
+   "text_datei": "voll/2026-11-30/LVWGR_NI_20260630_LVwG_AV_757_001_2026_04.txt",
+   "zeichen": 631,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n30.06.2026\nGeschäftszahl\nLVwG-AV-757/001-2026\nRechtssatz\nDie im erstinstanzlichen Bescheid enthaltene unrichtige Rechtsmittelbelehrung, wonach gegen den Bescheid binnen vier Wochen Beschwerde an das LVwG NÖ zu erheben sei, vermag die Berufungsfrist nicht zu verlängern, weil sich § 61 Abs 3 AVG nur auf die Frist jenes Rechtsmittels bezieht, welches in der Rechtsmittelbelehrung genannt ist (vgl VwGH 95/08/0213; Hengstschläger/Leeb, AVG, § 61 [Stand 1.3.2023, rdb.at], Rz 23/1).\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.757.001.2026"
+  },
+  {
+   "id": "LVWGR_NI_20260630_LVwG_AV_757_001_2026_01",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-757/001-2026",
+   "Entscheidungsdatum": "2026-06-30",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "InformationsfreiheitsG §3 Abs3",
+    "InformationsfreiheitsG §11 Abs2",
+    "B-VG Art118",
+    "B-VG Art132 Abs5",
+    "GdO NÖ 1973 §60",
+    "AVG 1991 §61 Abs3"
+   ],
+   "Schlagworte": "Auskunftsrecht; Informationsbegehren; Gemeinde; eigener Wirkungsbereich; Instanzenzug; Berufung; Verspätung; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20260630_LVwG_AV_757_001_2026_01/LVWGR_NI_20260630_LVwG_AV_757_001_2026_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20260630_LVwG_AV_757_001_2026_01",
+   "text_datei": "voll/2026-11-30/LVWGR_NI_20260630_LVwG_AV_757_001_2026_01.txt",
+   "zeichen": 435,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n30.06.2026\nGeschäftszahl\nLVwG-AV-757/001-2026\nRechtssatz\nDie behördliche Tätigkeit einer Gemeinde im Rahmen der örtlichen Baupolizei bzw der örtlichen Raumplanung ist gemäß § 3 der NÖ BO 2014 bzw § 49 des NÖ ROG 2014 iVm Art 118 Abs 3 Z 9 B-VG im eigenen Wirkungsbereich zu besorgen.\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.757.001.2026"
+  },
+  {
+   "id": "LVWGR_NI_20260630_LVwG_AV_757_001_2026_03",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-757/001-2026",
+   "Entscheidungsdatum": "2026-06-30",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "InformationsfreiheitsG §3 Abs3",
+    "InformationsfreiheitsG §11 Abs2",
+    "B-VG Art118",
+    "B-VG Art132 Abs5",
+    "GdO NÖ 1973 §60",
+    "AVG 1991 §61 Abs3"
+   ],
+   "Schlagworte": "Auskunftsrecht; Informationsbegehren; Gemeinde; eigener Wirkungsbereich; Instanzenzug; Berufung; Verspätung; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20260630_LVwG_AV_757_001_2026_03/LVWGR_NI_20260630_LVwG_AV_757_001_2026_03.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20260630_LVwG_AV_757_001_2026_03",
+   "text_datei": "voll/2026-11-30/LVWGR_NI_20260630_LVwG_AV_757_001_2026_03.txt",
+   "zeichen": 433,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n30.06.2026\nGeschäftszahl\nLVwG-AV-757/001-2026\nRechtssatz\nEs besteht in Angelegenheiten des IFG kein Ausschluss des innergemeindlichen Instanzenzuges, sodass eine unmittelbar an das LVwG gerichtete Beschwerde mangels Erschöpfung des Instanzenzuges als unzulässig zurückzuweisen ist.\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.757.001.2026"
+  },
+  {
+   "id": "LVWGR_NI_20260630_LVwG_AV_757_001_2026_02",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-757/001-2026",
+   "Entscheidungsdatum": "2026-06-30",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "InformationsfreiheitsG §3 Abs3",
+    "InformationsfreiheitsG §11 Abs2",
+    "B-VG Art118",
+    "B-VG Art132 Abs5",
+    "GdO NÖ 1973 §60",
+    "AVG 1991 §61 Abs3"
+   ],
+   "Schlagworte": "Auskunftsrecht; Informationsbegehren; Gemeinde; eigener Wirkungsbereich; Instanzenzug; Berufung; Verspätung; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20260630_LVwG_AV_757_001_2026_02/LVWGR_NI_20260630_LVwG_AV_757_001_2026_02.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20260630_LVwG_AV_757_001_2026_02",
+   "text_datei": "voll/2026-11-30/LVWGR_NI_20260630_LVwG_AV_757_001_2026_02.txt",
+   "zeichen": 403,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n30.06.2026\nGeschäftszahl\nLVwG-AV-757/001-2026\nRechtssatz\nWerden Tätigkeiten von einer Gemeinde im eigenen Wirkungsbereich besorgt, ist auch die Information hinsichtlich dieser Angelegenheiten gemäß § 3 Abs 3 IFG im eigenen Wirkungsbereich zu besorgen.\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.757.001.2026"
+  },
+  {
+   "id": "LVWGT_VO_20250730_LVwG_1_190_2025_R13_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-1-190/2025-R13",
+   "Entscheidungsdatum": "2025-07-30",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Vorarlberg",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "VStG §5 Abs2",
+    "BauG Vlbg §43 Abs2 idF 2001/52"
+   ],
+   "Schlagworte": "Verwaltungsstrafrecht, Verbotsirrtum, Positive Schlussüberprüfung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_VO_20250730_LVwG_1_190_2025_R13_00/LVWGT_VO_20250730_LVwG_1_190_2025_R13_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_VO_20250730_LVwG_1_190_2025_R13_00",
+   "text_datei": "voll/2026-11-30/LVWGT_VO_20250730_LVwG_1_190_2025_R13_00.txt",
+   "zeichen": 39917,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Vorarlberg\nEntscheidungsdatum\n30.07.2025\nGeschäftszahl\nLVwG-1-190/2025-R13\nText\nIm Namen der Republik!\nErkenntni s\nDas Landesverwaltungsgericht Vorarlberg hat durch die Richterin Dr. Isabel Vonbank, LL.M., über die Beschwerde des R M, T, vertreten durch Sutterlütty Klagian Brändle Gisinger Lingenhöle Rechtsanwälte GmbH, Dornbirn, gegen das Straferkenntnis der Bezirkshauptmannschaft B vom 18.02.2025, Zl X, betreffend Übertretung des Baugesetzes, nach Durchführung einer mündlichen Verhandlung, zu Recht erkannt:\nGemäß § 50 Verwaltungsgerichtsverfahrensgesetz (VwGVG) wird der Beschwerde insoweit Folge gegeben, als die verhängte Geldstrafe auf 7.000 Euro und die für den Fall ihrer Uneinbringlichkeit festgesetzte Ersatzfreiheitsstrafe auf 3 Tage und 12 Stunden herabgesetzt werden. Im Übrigen wird der Beschwerde keine Folge gegeben und das angefochtene Straferkenntnis mit der Maßgabe bestätigt, dass die Tatzeit statt „23.07.2012 bis 17.02.2025“ zu lauten hat: „21.03.2013 bis 01.04.2015 und 13.02.2024 bis 17.02.2025“.\nDer gemäß § 64 Abs 1 und 2 Verwaltungsstrafgesetz (VStG) iVm § 38 VwGVG zu leistende Beitrag zu den Kosten des behördlichen Verfahrens verringert sich auf 700 Euro.\nHinweis : Sie müssen somit einen Gesamtbetrag von 7.700 Euro binnen 14 Tagen an die Bezirkshauptmannschaft B bezahlen. Betreffend die Bezahlung der Strafe beachten Sie bitte die Anlage .\nGegen dieses Erkenntnis ist gemäß § 25a Verwaltungsgerichtshofgesetz 1985 (V [...]"
+  },
+  {
+   "id": "LVWGR_VO_20250730_LVwG_1_190_2025_R13_01",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-1-190/2025-R13",
+   "Entscheidungsdatum": "2025-07-30",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Vorarlberg",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "VStG §5 Abs2",
+    "BauG Vlbg §43 Abs2 idF 2001/52"
+   ],
+   "Schlagworte": "Verwaltungsstrafrecht, Verbotsirrtum, Positive Schlussüberprüfung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_VO_20250730_LVwG_1_190_2025_R13_01/LVWGR_VO_20250730_LVwG_1_190_2025_R13_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_VO_20250730_LVwG_1_190_2025_R13_01",
+   "text_datei": "voll/2026-11-30/LVWGR_VO_20250730_LVwG_1_190_2025_R13_01.txt",
+   "zeichen": 1263,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Vorarlberg\nEntscheidungsdatum\n30.07.2025\nGeschäftszahl\nLVwG-1-190/2025-R13\nRechtssatz\nEine baurechtliche Schlussüberprüfung ohne Beanstandung kann einer Auskunft durch die zuständige Behörde gleichgehalten werden.\n(hier: Zwar hatte der Bauausführende ursprünglich Kenntnis von der Abweichung von der Baubewilligung. Jedoch konnte er aufgrund der nachgereichten Deckpläne, welche den Ist-Bestand darstellen und in der Bauausschusssitzung in Anwesenheit des Bürgermeister zur Kenntnis genommen wurden, dem Verweis im Protokoll der Schlussüberprüfung auf ebendiese Deckpläne, der Schlussüberprüfung ohne Beanstandungen, deren positives Ergebnis durch das Schreiben des Bürgermeisters noch einmal dokumentiert wurde, sowie der Nichterlassung eines Beseitigungsauftrages auf das Vorliegen eines Baukonsenses für die „Planabweichungen“ vertrauen, womit ab dem Zeitpunkt der Schlussüberprüfung aufgrund eines nicht vorwerfbaren Verbotsirrtums das Verschulden weggefallen ist.)\nErkenntnis wurde vom Verwaltungsgerichtshof (10.11.2026, Ra 2025/06/0320 bis 321) wegen Rechtswidrigkeit seines Inhaltes aufgehoben.\nRechtssatz war nicht revisionsgegenständlich.\nEuropean Case Law Identifier\nECLI:AT:LVWGVO:2025:LVwG.1.190.2025.R13"
+  },
+  {
+   "id": "LVWGT_WI_20250415_VGW_121_082_10580_2022_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "VGW-121/082/10580/2022",
+   "Entscheidungsdatum": "2025-04-15",
+   "Geaendert": "2026-11-27",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Wien",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "GebrauchsabgabeG Wr 1966 §1",
+    "GebrauchsabgabeG Wr 1966 §1b",
+    "GebrauchsabgabeG Wr 1966 §2",
+    "GebrauchsabgabeG Wr 1966 §3",
+    "GebrauchsabgabeG Wr 1966 §17 Abs1",
+    "GebrauchsabgabeG Wr 1966 §18",
+    "StVO 1960 §82 Abs1"
+   ],
+   "Schlagworte": "Unzuständigkeitseinwand, funktionelle Zuständigkeit, organisatorische Gliederung, Geschäftseinteilung, Baubewilligung, Bewilligungsbescheid, Gesamtrechtsnachfolge, Selbstbemessungsabgabe, Gebrauchserlaubnis, Übernahme, Verkaufsstand, Befristung, Grundrechte, Eigentumsrecht, Erwerbsfreiheit, Gleichheitsgrundsatz, Zonierungsverordnung, Interessenabwägung, Gemeingebrauch, Übergangsfrist, Verhältnismäßigkeit, Sondernutzung, pflichtgemäßes Ermessen, Versagungsgrund, Stadtbild, öffentliche Rücksichten, Nutzungskonzept, Aufenthaltsqualität, Sondernutzung, nicht-kommerzielle Kommunikations- und Aufenthaltsbereiche, Kundenverhalten, Altbestandsschutz",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_WI_20250415_VGW_121_082_10580_2022_00/LVWGT_WI_20250415_VGW_121_082_10580_2022_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20250415_VGW_121_082_10580_2022_00",
+   "text_datei": "voll/2026-11-30/LVWGT_WI_20250415_VGW_121_082_10580_2022_00.txt",
+   "zeichen": 73343,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Wien\nEntscheidungsdatum\n15.04.2025\nGeschäftszahl\nVGW-121/082/10580/2022\nText\nIM NAMEN DER REPUBLIK\nDas Verwaltungsgericht Wien hat durch den Richter Dr. Trefil über die Beschwerde der beschwerdeführenden GmbH, vertreten durch Rechtsanwältin, vom 18.8.2022 gegen den Bescheid des Magistrats der Stadt Wien, Magistratsabteilung 36, vom 12.7.2022, Zl. ..., betreffend Gebrauchserlaubnis nach dem Wiener Gebrauchsabgabegesetz 1966 - GAG, LGBl. für Wien Nr. 20/1966, nach Durchführung einer öffentlichen mündlichen Verhandlung am 22.1.2025 und am 10.3.2025,\nzu Recht erkannt und verkündet:\nI. Gemäß § 28 Abs. 1 und 2 VwGVG wird die Beschwerde als unbegründet abgewiesen .\nII. Gemäß § 25a VwGG ist gegen dieses Erkenntnis eine ordentliche Revision an den Verwaltungsgerichtshof nicht zulässig .\nEntscheidungsgründe\n1. Sachverhalt\nMit (nicht verfahrensgegenständlichem) Bescheid der Magistratsabteilung 35 vom 15.7.1996, ..., wurde der damals antragstellenden B. GmbH (Sitz in Wien, Handelsgericht Wien, ... - im Folgenden als \" B. GmbH \" bezeichnet) im Spruchpunkt I eine Gebrauchserlaubnis und Bewilligung nach der Straßenverkehrsordnung, und im Spruchpunkt II eine Baubewilligung erteilt (im Folgenden kurz als \" Bewilligungsbescheid \" bezeichnet). Im August 2002 wurde unter Neufassung des Gesellschaftsvertrags die Firma der B. GmbH in C. GmbH geändert (der Rechtsträger blieb unverändert, die C. GmbH ist unter dieser Firma im Firmenbuch auch heute noch a [...]"
+  }
+ ]
+}

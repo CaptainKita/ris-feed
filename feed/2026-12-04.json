@@ -1,0 +1,713 @@
+{
+ "erzeugt": "2026-12-04T05:30:01+01:00",
+ "fenster": "EinerWoche",
+ "quellen": {
+  "Bundesrecht/BgblAuth": {
+   "neu": 19,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/Begut": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/RegV": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Justiz": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vfgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vwgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Lvwg": {
+   "neu": 18,
+   "abgeschnitten": false
+  }
+ },
+ "fehler": [],
+ "dokumente": [
+  {
+   "id": "BGBLA_2026_II_358",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Vorarlberg",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Vorarlberg festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_358/BGBLA_2026_II_358.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_358",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_358.txt",
+   "zeichen": 9279,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n358. Verordnung:\nFestsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Vorarlberg\n358. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Vorarlberg festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 3. Dezember 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür Hausbesorgerinnen und Hausbesorger – Vorarlberg\nM 14/2026/XXVI/99/14\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Vorarlberg;\n2.\npersönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,\na)\ndie in ihrer Eigenschaft als Arbeitgeberinn [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_357",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Tirol",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Tirol festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_357/BGBLA_2026_II_357.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_357",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_357.txt",
+   "zeichen": 9252,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n357. Verordnung:\nFestsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Tirol\n357. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Tirol festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 3. Dezember 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür Hausbesorgerinnen und Hausbesorger – Tirol\nM 12/2026/XXVI/99/12\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Tirol;\n2.\npersönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,\na)\ndie in ihrer Eigenschaft als Arbeitgeberinnen und Arbeitgeber v [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_356",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Vorarlberg",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Vorarlberg festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_356/BGBLA_2026_II_356.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_356",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_356.txt",
+   "zeichen": 8810,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n356. Verordnung:\nFestsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Vorarlberg\n356. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Vorarlberg festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 3. Dezember 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften/Vorarlberg\nM 15/2026/XXVI/99/15\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Vorarlberg;\n2.\npersönlich: für Personen, die mit der Betreuung und Bedienung von Anlagen und Einrichtungen auf Lie [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_355",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Tirol",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Tirol festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_355/BGBLA_2026_II_355.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_355",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_355.txt",
+   "zeichen": 8749,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n355. Verordnung:\nFestsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Tirol\n355. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Tirol festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 3. Dezember 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften/Tirol\nM 13/2026/XXVI//99/13\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Tirol;\n2.\npersönlich: für Personen, die mit der Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften (Häuser [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_354",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbetreuerinnen und Hausbetreuer für Österreich festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_354/BGBLA_2026_II_354.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_354",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_354.txt",
+   "zeichen": 13866,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n354. Verordnung:\nFestsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich\n354. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbetreuerinnen und Hausbetreuer für Österreich festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 26. November 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür Hausbetreuerinnen und Hausbetreuer für Österreich\nM 1/2026/XXVI/99/1\nAbschnitt I\nAllgemeine Bestimmungen\nGeltungsbereich\n§ 1.\na)\nRäumlich: Dieser Mindestlohntarif gilt für das Bundesgebiet der Republik Österreich.\nb)\nPersönlich: Dieser Mindestlohntarif gilt für Arbeitnehmerinnen und Arbeitnehmer, die mit einer oder mehreren der folgenden Aufgaben betraut sind:\n1.\nReinhaltung\n2.\nWartung\n [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_353",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Wien",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Wien festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_353/BGBLA_2026_II_353.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_353",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_353.txt",
+   "zeichen": 9008,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n353. Verordnung:\nFestsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Wien\n353. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Wien festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 26. November 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür Hausbesorgerinnen und Hausbesorger – Wien\nM 2/2026/XXVI/99/2\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Wien;\n2.\npersönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,\na)\ndie in ihrer Eigenschaft als Arbeitgeberinnen und Arbeitgeber von Ha [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_352",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Steiermark",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Steiermark festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_352/BGBLA_2026_II_352.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_352",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_352.txt",
+   "zeichen": 8958,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n352. Verordnung:\nFestsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Steiermark\n352. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Steiermark festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 30. November 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür Hausbesorgerinnen und Hausbesorger – Steiermark\nM 10/2026/XXVI/99/10\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Steiermark;\n2.\npersönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,\na)\ndie in ihrer Eigenschaft als Arbeitgeberin [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_351",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Salzburg",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Salzburg festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_351/BGBLA_2026_II_351.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_351",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_351.txt",
+   "zeichen": 9603,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n351. Verordnung:\nFestsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Salzburg\n351. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Salzburg festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 1. Dezember 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür Hausbesorgerinnen und Hausbesorger – Salzburg\nM 18/2026/XXVI/99/18\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Salzburg;\n2.\npersönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,\na)\ndie in ihrer Eigenschaft als Arbeitgeberinnen und A [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_350",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Oberösterreich",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Oberösterreich festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_350/BGBLA_2026_II_350.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_350",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_350.txt",
+   "zeichen": 9384,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n350. Verordnung:\nFestsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Oberösterreich\n350. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Oberösterreich festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 1. Dezember 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür Hausbesorgerinnen und Hausbesorger – Oberösterreich\nM 16/2026/XXVI/99/16\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Oberösterreich;\n2.\npersönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,\na)\ndie in ihrer Eigenschaft al [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_349",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Niederösterreich",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Niederösterreich festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_349/BGBLA_2026_II_349.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_349",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_349.txt",
+   "zeichen": 9238,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n349. Verordnung:\nFestsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Niederösterreich\n349. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Niederösterreich festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 26. November 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür Hausbesorgerinnen und Hausbesorger – Niederösterreich\nM 4/2026/XXVI/99/4\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Niederösterreich;\n2.\npersönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,\na)\ndie in ihrer Eigensc [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_348",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Kärnten",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Kärnten festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_348/BGBLA_2026_II_348.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_348",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_348.txt",
+   "zeichen": 8167,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n348. Verordnung:\nFestsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Kärnten\n348. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Kärnten festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 30. November 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür Hausbesorgerinnen und Hausbesorger – Kärnten\nM 8/2026/XXVI/99/8\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Kärnten;\n2.\npersönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,\na)\ndie in ihrer Eigenschaft als Arbeitgeberinnen und Arbeit [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_347",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Burgenland",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Burgenland festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_347/BGBLA_2026_II_347.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_347",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_347.txt",
+   "zeichen": 8936,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n347. Verordnung:\nFestsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Burgenland\n347. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für Hausbesorgerinnen und Hausbesorger für Burgenland festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 26. November 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür Hausbesorgerinnen und Hausbesorger – Burgenland\nM 6/2026/XXVI/99/6\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Burgenland;\n2.\npersönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,\na)\ndie in ihrer Eigenschaft als Arbeitgeberinne [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_346",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_346/BGBLA_2026_II_346.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_346",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_346.txt",
+   "zeichen": 8312,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n346. Verordnung:\nFestsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien\n346. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 26. November 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften/Wien\nM 3/2026/XXVI/99/3\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Wien;\n2.\npersönlich: für Personen, die mit der Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften (Häuser mit W [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_345",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Steiermark",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Steiermark festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_345/BGBLA_2026_II_345.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_345",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_345.txt",
+   "zeichen": 7555,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n345. Verordnung:\nFestsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Steiermark\n345. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Steiermark festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 30. November 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften/Steiermark\nM 11/2026/XXVI/99/11\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Steiermark;\n2.\npersönlich: für Personen, die mit der Betreuung und Bedienung von Anlagen und Einrichtungen auf Li [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_344",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Salzburg",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Salzburg festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_344/BGBLA_2026_II_344.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_344",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_344.txt",
+   "zeichen": 9327,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n344. Verordnung:\nFestsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Salzburg\n344. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Salzburg festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 1. Dezember 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften/Salzburg\nM 19/2026/XXVI/99/19\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Salzburg;\n2.\npersönlich: für Personen, die mit der Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaf [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_343",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Oberösterreich",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Oberösterreich festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_343/BGBLA_2026_II_343.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_343",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_343.txt",
+   "zeichen": 9240,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n343. Verordnung:\nFestsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Oberösterreich\n343. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Oberösterreich festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 1. Dezember 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften/Oberösterreich\nM 17/2026/XXVI/99/17\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Oberösterreich;\n2.\npersönlich: für Personen, die mit der Betreuung und Bedienung von Anlagen und Einri [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_342",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_342/BGBLA_2026_II_342.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_342",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_342.txt",
+   "zeichen": 8562,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n342. Verordnung:\nFestsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich\n342. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 26. November 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften/Niederösterreich\nM 5/2026/XXVI/99/5\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: Für das Bundesland Niederösterreich;\n2.\npersönlich: für Personen, die mit der Betreuung und Bedienung von Anlagen un [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_341",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Kärnten",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Kärnten festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_341/BGBLA_2026_II_341.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_341",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_341.txt",
+   "zeichen": 8353,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n341. Verordnung:\nFestsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Kärnten\n341. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Kärnten festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 30. November 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften/Kärnten\nM 9/2026/XXVI/99/9\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Kärnten;\n2.\npersönlich: für Personen, die mit der Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften ( [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_340",
+   "app": "BgblAuth",
+   "Kurztitel": "Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Burgenland",
+   "Titel": "Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Burgenland festgesetzt wird",
+   "Ausgabedatum": "2026-12-03",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_340/BGBLA_2026_II_340.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_340",
+   "text_datei": "voll/2026-12-04/BGBLA_2026_II_340.txt",
+   "zeichen": 8765,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 3. Dezember 2026\nTeil II\n340. Verordnung:\nFestsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Burgenland\n340. Verordnung des Bundeseinigungsamtes beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der der Mindestlohntarif für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Burgenland festgesetzt wird\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz ist gemäß § 22 Abs. 1 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 ermächtigt, auf Antrag einer kollektivvertragsfähigen Körperschaft den Mindestlohntarif festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.\nDas Bundeseinigungsamt beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Beschluss vom 26. November 2026 nach Durchführung einer Senatsverhandlung nachstehenden Mindestlohntarif festgesetzt:\nMindestlohntarif\nfür die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften/Burgenland\nM 7/2026/XXVI/99/7\nGeltungsbereich\n§ 1.\nDieser Mindestlohntarif gilt:\n1.\nRäumlich: für das Bundesland Burgenland;\n2.\npersönlich: für Personen, die mit der Betreuung und Bedienung von Anlagen und Einrichtungen auf Lieg [...]"
+  },
+  {
+   "id": "BEGUT_544F0A69_E0EA_42DA_9CBB_D5B89264EFEC",
+   "app": "Begut",
+   "Kurztitel": "Zweite Transparenzdatenbank-Abfrageverordnung 2026",
+   "Titel": "Zweite Verordnung des Bundesministers für Finanzen über die Abfrage von sensiblen Daten 2026 nach dem Transparenzdatenbankgesetz 2012 (Zweite Transparenzdatenbank-Abfrageverordnung 2026)",
+   "Geaendert": "2026-12-03",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_544F0A69_E0EA_42DA_9CBB_D5B89264EFEC/BEGUT_544F0A69_E0EA_42DA_9CBB_D5B89264EFEC.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_544F0A69_E0EA_42DA_9CBB_D5B89264EFEC",
+   "text_datei": "voll/2026-12-04/BEGUT_544F0A69_E0EA_42DA_9CBB_D5B89264EFEC.txt",
+   "zeichen": 1510,
+   "text": "RIS Dokument Zweite Verordnung des Bundesministers für Finanzen über die Abfrage von sensiblen Daten 2026 nach dem Transparenzdatenbankgesetz 2012 (Zweite Transparenzdatenbank-Abfrageverordnung 2026)\nAuf Grund des § 22 Abs. 3 des Bundesgesetzes über eine Transparenzdatenbank (Transparenzdatenbankgesetz 2012 – TDBG 2012), BGBl. I Nr. 99/2012, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 62/2026, wird verordnet:\n§ 1.\nDiese Verordnung regelt die Leseberechtigungen in Leistungsangebote mit besonderen Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35 („sensible Daten“). Erfordert die Gewährung, die Einstellung oder die Rückforderung einer Leistung die Kenntnis über den Erhalt einer Leistung, deren Leistungsangebot als „sensibel“ zu kennzeichnen ist, so sind diese beiden Leistungsangebote zu verknüpfen.\n§ 2.\n(1) Die Anlage 1 listet jene Leistungsangebote auf, deren Gewährung, Einstellung oder Rückforderung die Kenntnis einer Leistung mit „sensiblen Daten“ erfordert.\n(2) Die Anlage 2 listet die Leistungsangebote mit „sensiblen Daten“ auf.\n§ 3.\nMit Inkrafttreten dieser Verordnung tritt die Transparenzdatenbank-Abfrageverordnung 2026, BGBl. II Nr. 179/2026, außer Kraft.\nM [...]"
+  },
+  {
+   "id": "LVWGT_TI_20261127_LVwG_2025_46_2343_6_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-2025/46/2343-6",
+   "Entscheidungsdatum": "2026-11-27",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Tirol",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": "VStG §45 Abs1 Z1",
+   "Schlagworte": "Bewertungskommission<br/>Sachverständige<br/>Gutachten<br/>Trophäe<br/>Hirsch<br/>",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_TI_20261127_LVwG_2025_46_2343_6_00/LVWGT_TI_20261127_LVwG_2025_46_2343_6_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_TI_20261127_LVwG_2025_46_2343_6_00",
+   "text_datei": "voll/2026-12-04/LVWGT_TI_20261127_LVwG_2025_46_2343_6_00.txt",
+   "zeichen": 23487,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Tirol\nEntscheidungsdatum\n27.11.2026\nGeschäftszahl\nLVwG-2025/46/2343-6\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Tirol erkennt durch seine Richterin Mag. a Wieser über die Beschwerde des AA, Adresse 1, **** Z, gegen das Straferkenntnis der Bezirkshauptmannschaft Y vom 01.08.2025, Zl ***, betreffend eine Übertretung nach dem Tiroler Jagdgesetz 2004, nach Durchführung einer öffentlichen mündlichen Verhandlung,\nzu Recht:\n1.\nDer Beschwerde wird Folge gegeben, das angefochtene Straferkenntnis behoben und das Verwaltungsstrafverfahren eingestellt.\n2.\nDie ordentliche Revision ist gemäß Art 133 Abs 4 B-VG nicht zulässig.\nE n t s c h e i d u n g s g r ü n d e\nI.\nVerfahrensgang:\nMit dem angefochtenen Straferkenntnis der Bezirkshauptmannschaft Y vom 01.08.2025, Zl ***, wurde dem Beschwerdeführer nachstehender Sachverhalt zur Last gelegt:\n„1. Datum/Zeit: 08.09.2024\nOrt: **** Z, Genossenschaftsjagd Z\nHerr AA, geb. am XX.XX.XXXX, wohnhaft in HNr. *** Top ***, **** Z, hat am 08.09.2024 in der Genossenschaftsjagd Z einen Hirsch der Klasse II im 8. Kopf mit 174,16 CIC-Punkten erlegt, obwohl in der Klasse II nur schlecht entwickelte Stücke erlegt werden dürfen. Auf Grundlage der verlautbarten Geweihrichtwerte für den Bezirk Y gelten als schlecht entwickelt Hirsche der Klasse II im 8. Kopf, wenn sie einen CIC Punktewert von 155 Punkten nicht überschreiten. Weiters gelten nach § 3 Abs. 4 lit a der 2. DVO zum Tiroler Jagdgesetz 2004 beim  [...]"
+  },
+  {
+   "id": "LVWGT_TI_20261124_LVwG_2026_37_2780_2_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-2026/37/2780-2",
+   "Entscheidungsdatum": "2026-11-24",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Tirol",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AWG 2002 §2 Abs8 Z3",
+    "AWG 2002 §37 Abs1",
+    "AWG 2002 §79 Abs1 Z9",
+    "AWG 2002 §79 Abs2 Z10",
+    "AWG 2002 §81",
+    "VStG §45 Abs1 Z3",
+    "VwGVG 2014 §44",
+    "VwGVG 2014 §50",
+    "VwGVG 2014 §52"
+   ],
+   "Schlagworte": "wesentliche Änderung einer Abfallbehandlungsanlage<br/>Lagerung und Behandlung einer zusätzlichen Abfallart<br/>Tatkonkretisierung<br/>Verfolgungsverjährung<br/>Auswechslung der Tat<br/>Anzeige<br/>",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_TI_20261124_LVwG_2026_37_2780_2_00/LVWGT_TI_20261124_LVwG_2026_37_2780_2_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_TI_20261124_LVwG_2026_37_2780_2_00",
+   "text_datei": "voll/2026-12-04/LVWGT_TI_20261124_LVwG_2026_37_2780_2_00.txt",
+   "zeichen": 35407,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Tirol\nEntscheidungsdatum\n24.11.2026\nGeschäftszahl\nLVwG-2026/37/2780-2\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Tirol erkennt durch seinen Richter Dr. Hirn über die Beschwerde des AA, Adresse 1, **** Z, vertreten durch BB Rechtsanwälte OG, Adresse 2, **** Y, gegen das Straferkenntnis der Bezirkshauptmannschaft X (= belangte Behörde) vom 29.07.2026, Zl ***, betreffend Übertretungen nach dem Abfallwirtschaftsgesetz 2002,\nzu Recht:\n1.\nDer Beschwerde wird Folge gegeben , das angefochtene Straferkenntnis behoben und das Verwaltungsstrafverfahren gemäß § 45 Abs 1 Z 3 VStG eingestellt .\n2.\nDie ordentliche Revision ist gemäß Art 133 Abs 4 B-VG nicht zulässig .\nE n t s c h e i d u n g s g r ü n d e\nI.\nVerfahrensablauf:\nMit Straferkenntnis vom 29.07.2026, Zl ***, legte die Bezirkshauptmannschaft X (= belangte Behörde) dem Beschwerdeführer (= AA, Adresse 1, **** Z) zur Last, es als verantwortlicher Beauftragter gemäß\n9 Abs 2 Verwaltungsstrafgesetz 1991 (VStG) der CC GmbH mit dem Sitz in Adresse 3, **** Z, welche gewerbsmäßig im Bereich der Abfallwirtschaft tätig ist, zu verantworten, dass 1. am 09.07.2025 die ua mit Bescheid des Landeshauptmannes von Tirol vom 27.06.2018, Zl ***, abfallwirtschaftsrechtlich genehmigte Bodenaushubdeponie \"DD\" in **** W, Gst **1, Gst **2, Gst **3, Gst **4, Gst **5, Gst **6, Gst **7, Gst **8, alle KG ***** W, insoweit konsenslos geändert worden sei, als am angeführten Datum ohne behördliche Genehmi [...]"
+  },
+  {
+   "id": "LVWGT_NI_20261124_LVwG_S_1327_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-S-1327/001-2026",
+   "Entscheidungsdatum": "2026-11-24",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": "FPG 2005 §120 Abs1c Z1",
+   "Schlagworte": "Fremden- und Aufenthaltsrecht; Fremdenpolizei; Verwaltungsstrafe; Einreiseverbot; Einreise; Versuch; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261124_LVwG_S_1327_001_2026_00/LVWGT_NI_20261124_LVwG_S_1327_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261124_LVwG_S_1327_001_2026_00",
+   "text_datei": "voll/2026-12-04/LVWGT_NI_20261124_LVwG_S_1327_001_2026_00.txt",
+   "zeichen": 16422,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n24.11.2026\nGeschäftszahl\nLVwG-S-1327/001-2026\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich erkennt durch die Richterin Mag. a Lechner, MA über die Beschwerde des A (auch B), geb.: ***, StA: Georgien, vertreten durch C, Rechtsanwalt in ***, ***, gegen das Straferkenntnis der Landespolizeidirektion Niederösterreich vom 5. Mai 2026, Zl. ***, nach Durchführung einer öffentlichen mündlichen Verhandlung, zu Recht:\n1.\nDie Beschwerde wird mit der Maßgabe als unbegründet abgewiesen, dass die Strafnorm „§ 120 Abs. 1c Z 1 iVm Abs. 20 FPG, BGBl. I Nr. 100/20045 idF BGBl. I Nr. 27/2020“ zu lauten hat.\n2.\nDer Beschwerdeführer hat einen Beitrag zu den Kosten des Beschwerdeverfahrens in der Höhe von 1.000 Euro zu leisten.\n3.\nGegen dieses Erkenntnis ist eine ordentliche Revision nicht zulässig.\nRechtsgrundlagen:\n§§ 50 und 52 Abs. 1 und 2 Verwaltungsgerichtsverfahrensgesetz – VwGVG\n§ 19 Verwaltungsstrafgesetz 1991 – VStG\n§ 25a Verwaltungsgerichtshofgesetz 1985 – VwGG\nZahlungshinweis:\nDer zu zahlende Gesamtbetrag (Strafe/Kosten) beträgt daher 6.500 Euro und ist unter Anrechnung der eingehobenen Sicherheitsleitung der Betrag von 1.500 Euro gemäß § 52 Abs. 6 VwGVG iVm § 54b Abs. 1 VStG binnen zwei Wochen einzuzahlen.\nEntscheidungsgründe:\nI.\nWesentlicher Verfahrensgang\n1. Mit Straferkenntnis der Landespolizeidirektion Niederösterreich (belangten Behörde) vom 5. Mai 2026, Zl. *** wurde dem  [...]"
+  },
+  {
+   "id": "LVWGT_NI_20261118_LVwG_AV_1686_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-1686/001-2026",
+   "Entscheidungsdatum": "2026-11-18",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "SPG 1991 §16",
+    "SPG 1991 §65",
+    "SPG 1991 §77"
+   ],
+   "Schlagworte": "Ordnungsrecht; Sicherheitspolizei; erkennungsdienstliche Behandlung; Aufforderung; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261118_LVwG_AV_1686_001_2026_00/LVWGT_NI_20261118_LVwG_AV_1686_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261118_LVwG_AV_1686_001_2026_00",
+   "text_datei": "voll/2026-12-04/LVWGT_NI_20261118_LVwG_AV_1686_001_2026_00.txt",
+   "zeichen": 28204,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n18.11.2026\nGeschäftszahl\nLVwG-AV-1686/001-2026\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich erkennt durch den Richter Mag. Schnabl über die Beschwerde der Frau A, geb. ***, ***, vertreten durch B, Rechtsanwalt in ***, ***, gegen den Bescheid der Bezirkshauptmannschaft Gmünd vom 02.10.2026, GZ. ***, betreffend Anordnung zur erkennungsdienstlichen Behandlung nach dem Sicherheitspolizeigesetz (SPG),\nzu Recht :\n1.\nDer Beschwerde wird gemäß § 28 Abs. 1 und Abs. 2 Z 2 Verwaltungsgerichtsverfahrensgesetz (VwGVG) Folge gegeben und der angefochtene Bescheid ersatzlos aufgehoben.\n2.\nGegen dieses Erkenntnis ist gemäß § 25a Verwaltungsgerichtshofgesetz 1985 (VwGG) eine ordentliche Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4 Bundes-Verfassungsgesetz (B-VG) nicht zulässig.\nEntscheidungsgründe:\n1.\nZum verwaltungsbehördlichen Verfahren:\nMit dem Bescheid der Bezirkshauptmannschaft Gmünd vom 02.10.2026, GZ. ***, wurde gegenüber der Beschwerdeführerin Folgendes angeordnet:\n„I.\nDie Bezirkshauptmannschaft Gmünd verpflichtet Sie zur Durchführung der erkennungsdienstlichen Behandlung.\nGemäß § 13 Abs. 2 Verwaltungsgerichtsverfahrensgesetz wird die aufschiebende Wirkung einer Beschwerde gegen diesen Ladungsbescheid ausgeschlossen, da die Durchführung der erkennungsdienstlichen Behandlung im öffentlichen Interesse liegt und somit dringend geboten ist.\nRechtsgrundlagen :\n§ 65 Ab [...]"
+  },
+  {
+   "id": "LVWGT_NI_20261110_LVwG_AV_1397_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "LVwG-AV-1397/001-2026",
+    "LVwG-AV-1543/001-2026"
+   ],
+   "Entscheidungsdatum": "2026-11-10",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "TierschutzG 2005 §32",
+    "TierschutzG 2005 §39 Abs1",
+    "TierschutzG 2005 §39 Abs2",
+    "AVG 1991 §68 Abs1"
+   ],
+   "Schlagworte": "Tierrecht; Tierschutz; Haltungsverbot; strafgerichtliche Verurteilung; rituelle Schlachtung; Prognose; Verfahrensrecht; entschiedene Sache; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261110_LVwG_AV_1397_001_2026_00/LVWGT_NI_20261110_LVwG_AV_1397_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261110_LVwG_AV_1397_001_2026_00",
+   "text_datei": "voll/2026-12-04/LVWGT_NI_20261110_LVwG_AV_1397_001_2026_00.txt",
+   "zeichen": 34947,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n10.11.2026\nGeschäftszahl\nLVwG-AV-1397/001-2026; LVwG-AV-1543/001-2026\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich hat durch Mag. Trobollowitsch als Einzelrichter über die Beschwerden des A, vertreten durch B, Rechtsanwalt in ***, ***, gegen die Bescheide der Bezirkshauptmannschaft Baden vom 21. Juli 2026, Zl. ***, und vom 24. Juli 2026, Zl. ***, jeweils betreffend das Verbot der Haltung und Betreuung von Ziegen und Schafen auf Dauer nach dem Tierschutzgesetz, nach mündlicher Verhandlung durch Verkündung zu Recht erkannt:\n1.\nDer Beschwerde gegen den Bescheid der Bezirkshauptmannschaft Baden vom 21. Juli 2026, Zl. ***, wird gemäß § 28 Abs. 1 und 2 VwGVG insofern stattgegeben, als die Dauer des mit diesem Bescheid verhängten Haltungs- und Betreuungsverbotes mit sieben Jahren ab Verkündung dieses Erkenntnisses festgesetzt wird.\nIm Übrigen wird die Beschwerde als unbegründet abgewiesen.\n1.\nDer Beschwerde gegen den Bescheid der Bezirkshauptmannschaft Baden vom 24. Juli 2026, Zl. ***, wird gemäß § 28 Abs. 1 und 2 VwGVG stattgegeben und dieser Bescheid ersatzlos behoben.\n2.\nGegen dieses Erkenntnis ist gemäß § 25a VwGG eine ordentliche Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG nicht zulässig.\nEntscheidungsgründe:\n1.\nZum verwaltungsbehördlichen Verfahren:\nMit Bescheid vom 21. Juli 2026, Zl. ***, verbot die Bezirkshauptmannschaft Baden (im Folgenden: bela [...]"
+  },
+  {
+   "id": "LVWGR_NI_20261110_LVwG_AV_1397_001_2026_02",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "LVwG-AV-1397/001-2026",
+    "LVwG-AV-1543/001-2026"
+   ],
+   "Entscheidungsdatum": "2026-11-10",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "TierschutzG 2005 §32",
+    "TierschutzG 2005 §39 Abs1",
+    "TierschutzG 2005 §39 Abs2",
+    "AVG 1991 §68 Abs1"
+   ],
+   "Schlagworte": "Tierrecht; Tierschutz; Haltungsverbot; strafgerichtliche Verurteilung; rituelle Schlachtung; Prognose; Verfahrensrecht; entschiedene Sache; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_02/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_02.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261110_LVwG_AV_1397_001_2026_02",
+   "text_datei": "voll/2026-12-04/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_02.txt",
+   "zeichen": 419,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n10.11.2026\nGeschäftszahl\nLVwG-AV-1397/001-2026; LVwG-AV-1543/001-2026\nRechtssatz\nBeim Tierhaltungsverbot handelt es sich wesensmäßig um keine Strafe, sondern um eine administrative Sicherungsmaßnahme im öffentlichen Interesse des Tier-schutzes (vgl VwGH 95/02/0311).\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.1397.001.2026"
+  },
+  {
+   "id": "LVWGR_NI_20261110_LVwG_AV_1397_001_2026_06",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "LVwG-AV-1397/001-2026",
+    "LVwG-AV-1543/001-2026"
+   ],
+   "Entscheidungsdatum": "2026-11-10",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "TierschutzG 2005 §32",
+    "TierschutzG 2005 §39 Abs1",
+    "TierschutzG 2005 §39 Abs2",
+    "AVG 1991 §68 Abs1"
+   ],
+   "Schlagworte": "Tierrecht; Tierschutz; Haltungsverbot; strafgerichtliche Verurteilung; rituelle Schlachtung; Prognose; Verfahrensrecht; entschiedene Sache; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_06/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_06.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261110_LVwG_AV_1397_001_2026_06",
+   "text_datei": "voll/2026-12-04/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_06.txt",
+   "zeichen": 686,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n10.11.2026\nGeschäftszahl\nLVwG-AV-1397/001-2026; LVwG-AV-1543/001-2026\nRechtssatz\nWesentlich für die Verfügung des Verbots der Tierhaltung nach § 39 TSchG sind nicht (nur) die Anlasstaten, mithin das geschehene mit Strafe bedrohte Verhalten selbst, sondern die Prognose, dass das Haltungsverbot mit Rücksicht auf das bisherige Verhalten des Betroffenen erforderlich ist, um eine Tierquälerei in Zukunft voraussichtlich zu verhindern (vgl Herbrüggen/Wessely, Österreichisches Tierschutzrecht, Band 1: TSchG – Tierschutzgesetz4, S 440).\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.1397.001.2026"
+  },
+  {
+   "id": "LVWGR_NI_20261110_LVwG_AV_1397_001_2026_03",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "LVwG-AV-1397/001-2026",
+    "LVwG-AV-1543/001-2026"
+   ],
+   "Entscheidungsdatum": "2026-11-10",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "TierschutzG 2005 §32",
+    "TierschutzG 2005 §39 Abs1",
+    "TierschutzG 2005 §39 Abs2",
+    "AVG 1991 §68 Abs1"
+   ],
+   "Schlagworte": "Tierrecht; Tierschutz; Haltungsverbot; strafgerichtliche Verurteilung; rituelle Schlachtung; Prognose; Verfahrensrecht; entschiedene Sache; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_03/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_03.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261110_LVwG_AV_1397_001_2026_03",
+   "text_datei": "voll/2026-12-04/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_03.txt",
+   "zeichen": 622,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n10.11.2026\nGeschäftszahl\nLVwG-AV-1397/001-2026; LVwG-AV-1543/001-2026\nRechtssatz\nFür das Vorliegen einer Anlasstat ist grundsätzlich nicht bloß die Verwirklichung der Delikte ausschlaggebend, sondern das Vorliegen rechtskräftiger Entscheidungen in einem gerichtlichen oder einem Verwaltungsstrafverfahren, denen im Verfahren nach § 39 TSchG Tatbestandswirkung zukommt (vgl Herbrüggen/Wessely, Österreichisches Tierschutzrecht, Band 1: TSchG – Tierschutzgesetz4, S 439).\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.1397.001.2026"
+  },
+  {
+   "id": "LVWGR_NI_20261110_LVwG_AV_1397_001_2026_07",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "LVwG-AV-1397/001-2026",
+    "LVwG-AV-1543/001-2026"
+   ],
+   "Entscheidungsdatum": "2026-11-10",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "TierschutzG 2005 §32",
+    "TierschutzG 2005 §39 Abs1",
+    "TierschutzG 2005 §39 Abs2",
+    "AVG 1991 §68 Abs1"
+   ],
+   "Schlagworte": "Tierrecht; Tierschutz; Haltungsverbot; strafgerichtliche Verurteilung; rituelle Schlachtung; Prognose; Verfahrensrecht; entschiedene Sache; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_07/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_07.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261110_LVwG_AV_1397_001_2026_07",
+   "text_datei": "voll/2026-12-04/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_07.txt",
+   "zeichen": 534,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n10.11.2026\nGeschäftszahl\nLVwG-AV-1397/001-2026; LVwG-AV-1543/001-2026\nRechtssatz\nDas Verbot der Tierhaltung nach § 39 Abs 1 TSchG setzt im Ergebnis an jenen Fällen an, in denen eine Bestrafung des Täters (einschließlich eines allfälligen Verfalls der von der strafbaren Handlung unmittelbar betroffenen Tiere) zur Verhinderung insbesondere künftiger Tierquälereien nicht hinreicht.\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.1397.001.2026"
+  },
+  {
+   "id": "LVWGR_NI_20261110_LVwG_AV_1397_001_2026_01",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "LVwG-AV-1397/001-2026",
+    "LVwG-AV-1543/001-2026"
+   ],
+   "Entscheidungsdatum": "2026-11-10",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "TierschutzG 2005 §32",
+    "TierschutzG 2005 §39 Abs1",
+    "TierschutzG 2005 §39 Abs2",
+    "AVG 1991 §68 Abs1"
+   ],
+   "Schlagworte": "Tierrecht; Tierschutz; Haltungsverbot; strafgerichtliche Verurteilung; rituelle Schlachtung; Prognose; Verfahrensrecht; entschiedene Sache; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_01/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261110_LVwG_AV_1397_001_2026_01",
+   "text_datei": "voll/2026-12-04/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_01.txt",
+   "zeichen": 492,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n10.11.2026\nGeschäftszahl\nLVwG-AV-1397/001-2026; LVwG-AV-1543/001-2026\nRechtssatz\nVoraussetzung für die Verhängung (Androhung) eines Tierhaltungsverbots nach § 39 TSchG ist einerseits eine Anlasstat und andererseits eine negative Prognose (vgl Herbrüggen/Wessely, Österreichisches Tierschutzrecht, Band 1: TSchG – Tierschutzgesetz4, S 439).\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.1397.001.2026"
+  },
+  {
+   "id": "LVWGR_NI_20261110_LVwG_AV_1397_001_2026_05",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "LVwG-AV-1397/001-2026",
+    "LVwG-AV-1543/001-2026"
+   ],
+   "Entscheidungsdatum": "2026-11-10",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "TierschutzG 2005 §32",
+    "TierschutzG 2005 §39 Abs1",
+    "TierschutzG 2005 §39 Abs2",
+    "AVG 1991 §68 Abs1"
+   ],
+   "Schlagworte": "Tierrecht; Tierschutz; Haltungsverbot; strafgerichtliche Verurteilung; rituelle Schlachtung; Prognose; Verfahrensrecht; entschiedene Sache; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_05/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_05.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261110_LVwG_AV_1397_001_2026_05",
+   "text_datei": "voll/2026-12-04/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_05.txt",
+   "zeichen": 686,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n10.11.2026\nGeschäftszahl\nLVwG-AV-1397/001-2026; LVwG-AV-1543/001-2026\nRechtssatz\nDie (ältere) Rechtsprechung des OGH und des VfGH zu Schächtungen (OGH 15 Os 27/96; VfSlg 15.394/1998) vermittelt angesichts der inzwischen geschaffenen gesetzlichen Anforderungen an rituelle Schlachtungen unter Rücksicht auf den grundrechtlichen Schutz religiöser Schlachtungsbräuche keine Berechtigung, rituelle Schlachtungen unter Missachtung der nunmehr geltenden tierschutzrechtlichen Vorschriften (§ 32 Abs 3 bis 5, § 6 Abs 5 TSchG) durchzuführen.\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.1397.001.2026"
+  },
+  {
+   "id": "LVWGR_NI_20261110_LVwG_AV_1397_001_2026_09",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "LVwG-AV-1397/001-2026",
+    "LVwG-AV-1543/001-2026"
+   ],
+   "Entscheidungsdatum": "2026-11-10",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "TierschutzG 2005 §32",
+    "TierschutzG 2005 §39 Abs1",
+    "TierschutzG 2005 §39 Abs2",
+    "AVG 1991 §68 Abs1"
+   ],
+   "Schlagworte": "Tierrecht; Tierschutz; Haltungsverbot; strafgerichtliche Verurteilung; rituelle Schlachtung; Prognose; Verfahrensrecht; entschiedene Sache; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_09/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_09.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261110_LVwG_AV_1397_001_2026_09",
+   "text_datei": "voll/2026-12-04/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_09.txt",
+   "zeichen": 439,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n10.11.2026\nGeschäftszahl\nLVwG-AV-1397/001-2026; LVwG-AV-1543/001-2026\nRechtssatz\nTierhaltungsverbote nach § 39 Abs 1 TSchG können entweder alle Tiere oder bloß bestimmte Arten erfassen (vgl Herbrüggen/Wessely, Österreichisches Tierschutzrecht, Band 1: TSchG – Tierschutzgesetz4, S 442).\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.1397.001.2026"
+  },
+  {
+   "id": "LVWGR_NI_20261110_LVwG_AV_1397_001_2026_04",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "LVwG-AV-1397/001-2026",
+    "LVwG-AV-1543/001-2026"
+   ],
+   "Entscheidungsdatum": "2026-11-10",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "TierschutzG 2005 §32",
+    "TierschutzG 2005 §39 Abs1",
+    "TierschutzG 2005 §39 Abs2",
+    "AVG 1991 §68 Abs1"
+   ],
+   "Schlagworte": "Tierrecht; Tierschutz; Haltungsverbot; strafgerichtliche Verurteilung; rituelle Schlachtung; Prognose; Verfahrensrecht; entschiedene Sache; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_04/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_04.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261110_LVwG_AV_1397_001_2026_04",
+   "text_datei": "voll/2026-12-04/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_04.txt",
+   "zeichen": 505,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n10.11.2026\nGeschäftszahl\nLVwG-AV-1397/001-2026; LVwG-AV-1543/001-2026\nRechtssatz\nDer Tierschutzbehörde (und dem VwG) steht es nicht zu, rechtskräftige strafgerichtliche Entscheidungen im Verfahren nach § 39 TSchG auf ihre Rechtmäßigkeit zu überprüfen (vgl Herbrüggen/Wessely, Österreichisches Tierschutzrecht, Band 1: TSchG – Tierschutzgesetz4, S 439).\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.1397.001.2026"
+  },
+  {
+   "id": "LVWGR_NI_20261110_LVwG_AV_1397_001_2026_08",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "LVwG-AV-1397/001-2026",
+    "LVwG-AV-1543/001-2026"
+   ],
+   "Entscheidungsdatum": "2026-11-10",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "TierschutzG 2005 §32",
+    "TierschutzG 2005 §39 Abs1",
+    "TierschutzG 2005 §39 Abs2",
+    "AVG 1991 §68 Abs1"
+   ],
+   "Schlagworte": "Tierrecht; Tierschutz; Haltungsverbot; strafgerichtliche Verurteilung; rituelle Schlachtung; Prognose; Verfahrensrecht; entschiedene Sache; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_08/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_08.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261110_LVwG_AV_1397_001_2026_08",
+   "text_datei": "voll/2026-12-04/LVWGR_NI_20261110_LVwG_AV_1397_001_2026_08.txt",
+   "zeichen": 553,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n10.11.2026\nGeschäftszahl\nLVwG-AV-1397/001-2026; LVwG-AV-1543/001-2026\nRechtssatz\nDie Rechtfertigungen und Ausführungen des Betroffenen im Zusammenhang mit den Anlasstaten bzw der beabsichtigten Androhung bzw Verhängung eines Tierhaltungsverbots nach § 39 TSchG sind in die Beurteilung einzubeziehen (vgl Herbrüggen/Wessely, Österreichisches Tierschutzrecht, Band 1: TSchG – Tierschutzgesetz4, S 441).\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.1397.001.2026"
+  },
+  {
+   "id": "LVWGT_WI_20261027_VGW_103_100_8563_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "VGW-103/100/8563/2026",
+   "Entscheidungsdatum": "2026-10-27",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Wien",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": "WaffG 1996 §12 Abs1",
+   "Schlagworte": "Eigengefährdung, Gefährdungsprognose, Psychotherapie, Schizophrenie, Sicherung, Suizidgedanken, Waffenverbot",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_WI_20261027_VGW_103_100_8563_2026_00/LVWGT_WI_20261027_VGW_103_100_8563_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20261027_VGW_103_100_8563_2026_00",
+   "text_datei": "voll/2026-12-04/LVWGT_WI_20261027_VGW_103_100_8563_2026_00.txt",
+   "zeichen": 27562,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Wien\nEntscheidungsdatum\n27.10.2026\nGeschäftszahl\nVGW-103/100/8563/2026\nText\nIM NAMEN DER REPUBLIK\nDas Verwaltungsgericht Wien erkennt durch seinen Richter Dr. HUBER über die Beschwerde des A. B., vertreten durch Rechtsanwälte GmbH & Co KG, gegen den Bescheid der Landespolizeidirektion Wien vom 19.03.2026, GZ: ..., mit welchem die Vorstellung gegen ein mit Mandatsbescheid vom 21.07.2025 zur selben Zahl erlassenes Waffenverbot gemäß § 12 Abs. 1 Waffengesetz 1996 (WaffG) abgewiesen wurde, nach Durchführung einer öffentlichen mündlichen Verhandlung am 01.10.2026\nzu Recht:\nI. Gemäß § 28 Abs. 1 VwGVG wird die Beschwerde als unbegründet abgewiesen.\nII. Gegen dieses Erkenntnis ist gemäß § 25a Abs. 1 VwGG eine Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG unzulässig.\nEntscheidungsgründe\nI. Maßgeblicher Verfahrensgang\n1. Mit Mandatsbescheid der Landespolizeidirektion Wien (im Folgenden: belangte Behörde) vom 21.07.2025, GZ: ..., wurde dem Beschwerdeführer gemäß § 12 Abs. 1 Waffengesetz 1996 (WaffG) iVm § 57 Abs. 1 AVG der Besitz von Waffen und Munition verboten.\nBegründend wurde im Bescheid ausgeführt, dass der Beschwerdeführer laut einem Bericht der Polizeiinspektion C.-gasse vom 16.07.2025 „gegenüber anderen Lehrlingen mehrfach Selbstmordabsichten geäußert“ und vom Kauf einer Schusswaffe erzählt habe.\n2. Der Beschwerdeführer brachte am 01.08.2025 eine Vorstellung gegen den Mandatsbescheid vom 21.07.2025 bei der belangte [...]"
+  },
+  {
+   "id": "LVWGT_ST_20260915_LVwG_30_19_2517_2026_13_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG 30.19-2517/2026-13",
+   "Entscheidungsdatum": "2026-09-15",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Steiermark",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "KFG 1967 §106 Abs7",
+    "KFG 1967 §102 Abs10",
+    "KFG 1967 §36 lita",
+    "KFG 1967 §36 litd",
+    "KFG 1967 §23",
+    "FSG 1997 §1 Abs3",
+    "KFG 1967 §2",
+    "KDV 1967 §18a"
+   ],
+   "Schlagworte": "einspuriges Kraftfahrrad, Lenkberechtigung, zum Verkehr auf öffentlichen Straßen zugelassen, Haftpflichtversicherung, E-Scooter, Kraftfahrzeug, Abgrenzung, Kraftfahrgesetz 1967, Führerscheingesetz 1997",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_ST_20260915_LVwG_30_19_2517_2026_13_00/LVWGT_ST_20260915_LVwG_30_19_2517_2026_13_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_ST_20260915_LVwG_30_19_2517_2026_13_00",
+   "text_datei": "voll/2026-12-04/LVWGT_ST_20260915_LVwG_30_19_2517_2026_13_00.txt",
+   "zeichen": 42106,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Steiermark\nEntscheidungsdatum\n15.09.2026\nGeschäftszahl\nLVwG 30.19-2517/2026-13\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Steiermark hat durch den Richter Mag. Paul Plotho über die Beschwerde des Herrn A, geb. am ****, C-Straße, A-Ort, vertreten durch Rechtsanwalt Mag. Werner Purr, Neutorgasse 49, 8010 Graz, gegen das Straferkenntnis der Landespolizeidirektion Steiermark vom 07.04.2026, GZ: VStV/925301570914/2025,\nz u R e c h t e r k a n n t:\nI. Gemäß § 50 Abs 1 iVm § 28 Abs 1 Verwaltungsgerichtsverfahrensgesetz (im Folgenden VwGVG) wird die Beschwerde mit der Maßgabe dem Grunde nach\na b g e w i e s e n ,\nals Spruchpunkte 1. bis 6. bezüglich „Betroffenes Fahrzeug“ zu lauten haben:\n„Betroffenes Fahrzeug: Kraftfahrzeug (Motorfahrrad) der Marke Kukirin, Modell G2, Seriennummer ****“\nII. Hinsichtlich des Strafausmaßes wird der Beschwerde dahingehend\nF o l g e g e g e b e n ,\nals die Geldstrafe gemäß § 19 und § 20 VStG iVm § 38 VwGVG\n●\nzu Spruchpunkt 1. des Straferkenntnis mit EUR 181,50 , für den Fall der Uneinbringlichkeit 3 Tag(e) 11 Stunde(n) Ersatzfreiheitsstrafe, neu festgesetzt wird;\n●\nzu Spruchpunkt 2. des Straferkenntnis mit EUR 35,00 , für den Fall der Uneinbringlichkeit 8 Stunde(n) Ersatzfreiheitsstrafe, neu festgesetzt wird;\n●\nzu Spruchpunkt 3. des Straferkenntnis mit EUR 15,00 , für den Fall der Uneinbringlichkeit 2 Stunde(n) Ersatzfreiheitsstrafe, neu festgesetzt wird;\n●\nzu Spruchpunkt 4. des Straferkenntnis  [...]"
+  },
+  {
+   "id": "LVWGT_WI_20260904_VGW_102_100_5128_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "VGW-102/100/5128/2026",
+   "Entscheidungsdatum": "2026-09-04",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Wien",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": "SPG 1991 §38a Abs1",
+   "Schlagworte": "Sicherheitsdienst, gefährlicher Angriff, Betretungsverbot, Annäherungsverbot, ex-Ante-Betrachtung, ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_WI_20260904_VGW_102_100_5128_2026_00/LVWGT_WI_20260904_VGW_102_100_5128_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20260904_VGW_102_100_5128_2026_00",
+   "text_datei": "voll/2026-12-04/LVWGT_WI_20260904_VGW_102_100_5128_2026_00.txt",
+   "zeichen": 25812,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Wien\nEntscheidungsdatum\n04.09.2026\nGeschäftszahl\nVGW-102/100/5128/2026\nText\nIM NAMEN DER REPUBLIK\nDas Verwaltungsgericht Wien hat durch seinen Richter Dr. HUBER über die Beschwerde gemäß Art. 130 Abs. 1 Z 2 iVm Art. 132 Abs. 2 B-VG des A. B., betreffend ein am 14.03.2026 durch ein Organ der Landespolizeidirektion Wien ausgesprochenes Betretungs- und Annäherungsverbot gemäß § 38a Sicherheitspolizeigesetz (SPG) nach Durchführung einer öffentlichen mündlichen Verhandlung am 01.07.2026 und am 07.08.2026 durch Verkündung\nzu Recht erkannt:\nI. Gemäß § 28 Abs. 1 und 6 VwGVG wird die Beschwerde als unbegründet abgewiesen.\nII. Die beschwerdeführende Partei hat dem Bund als Rechtsträger der belangten Behörde gemäß § 35 VwGVG iVm § 1 Z 3 bis 5 VwG-AufwErsV EUR 57,40 für Vorlageaufwand, EUR 368,80 für Schriftsatzaufwand und EUR 461,00 für Verhandlungsaufwand, insgesamt somit EUR 887,20 an Aufwandersatz, binnen zwei Wochen bei sonstiger Exekution zu leisten.\nIII. Gegen diese Entscheidung ist gemäß § 25a Abs. 1 VwGG eine Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG unzulässig.\nEntscheidungsgründe\nI. Maßgeblicher Verfahrensgang\n1. Am 23.03.2026 langten beim Verwaltungsgericht Wien eine Beschwerde gemäß Art. 130 Abs. 1 Z 2 B-VG des Beschwerdeführers gegen ein nicht näher konkretisiertes Betretungs- und Annäherungsverbot gemäß § 38a SPG sowie eine Ergänzung dieser Beschwerde samt mehrerer Beilagen ein. Im Beschwerdeschriftsatz b [...]"
+  },
+  {
+   "id": "LVWGT_ST_20260511_LVwG_30_38_1061_2026_15_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG 30.38-1061/2026-15",
+   "Entscheidungsdatum": "2026-05-11",
+   "Geaendert": "2026-12-03",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Steiermark",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "KFG 1967 §106 Abs7",
+    "FSG 1997 §1 Abs3",
+    "KFG 1967 §102 Abs10",
+    "KFG 1967 §36 litd",
+    "KFG 1967 §36 lita",
+    "KFG 1967 §23",
+    "KDV 1967 §18a"
+   ],
+   "Schlagworte": "E-Scooter, Fahrzeugbegriff, Kraftfahrzeuge, Bauartgeschwindigkeit, Verkehrsbedürfnis, Sturzhelmpflicht, Lenkberechtigung, zum Verkehr auf öffentlichen Straßen zugelassen, Haftpflichtversicherung, Kraftfahrgesetz 1967, Kraftfahrgesetz-Durchführungsverordnung 1967, Führerscheingesetz",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_ST_20260511_LVwG_30_38_1061_2026_15_00/LVWGT_ST_20260511_LVwG_30_38_1061_2026_15_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_ST_20260511_LVwG_30_38_1061_2026_15_00",
+   "text_datei": "voll/2026-12-04/LVWGT_ST_20260511_LVwG_30_38_1061_2026_15_00.txt",
+   "zeichen": 42612,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Steiermark\nEntscheidungsdatum\n11.05.2026\nGeschäftszahl\nLVwG 30.38-1061/2026-15\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Steiermark hat durch den Richter Mag. Bernhard Peter Lindner über die Beschwerde des Herrn A, geb. am ****, vertreten durch B, gegen das Straferkenntnis der Landespolizeidirektion Steiermark vom 26.01.2026, GZ: VStV/925301783653/2025,\nz u R e c h t e r k a n n t:\nI. Gemäß § 50 Abs. 1 i.V.m. § 28 Abs. 1 Verwaltungsgerichtsverfahrensgesetz (im Folgenden VwGVG) wird die Beschwerde hinsichtlich Spruch 1, 3, 4, 5, 6 und 7 dem Grunde nach als unbegründet\nabgewiesen.\nIV. Gemäß § 50 Abs. 1 iVm § 28 Abs. 1 VwGVG wird der Beschwerde hinsichtlich des Strafausmaßes\nstattgegeben\nund werden die Geldstrafen gemäß § 19 und 20 VStG iVm § 38 VwGVG hinsichtlich der Übertretung 1. mit € 35,00 (Ersatzfreiheitsstrafe von sechzehn Stunden), hinsichtlich der Übertretung 2. mit € 363,00 (Ersatzfreiheitsstrafe von sieben Tagen), hinsichtlich der Übertretung 3. mit € 15,00 (Ersatzfreiheitsstrafe von drei Stunden), hinsichtlich der Übertretung 4. mit € 125,00 (Ersatzfreiheitsstrafe von ein Tag\neine Stunde), hinsichtlich der Übertretung 5. mit € 125,00 (Ersatzfreiheitsstrafe von ein Tag eine Stunde) hinsichtlich der Übertretung 6. mit € 25,00 (Ersatzfreiheitsstrafe von fünf Stunde) und hinsichtlich der Übertretung 7. mit € 30,00 (Ersatzfreiheitsstrafe von sechs Stunden) (Gesamt € 718,00) neu festgesetzt .\nDadurch vermindert si [...]"
+  }
+ ]
+}

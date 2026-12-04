@@ -1,0 +1,17 @@
+RIS Dokument Gericht
+Verfassungsgerichtshof
+Entscheidungsdatum
+21.09.2026
+Geschäftszahl
+V78/2025 ua (V78-79/2025-9)
+Leitsatz
+Verstoß einer GeschwindigkeitsbeschränkungsV der Bezirkshauptmannschaft St. Pölten gegen das Bestimmtheitsgebot mangels hinreichend genauer Umschreibung des örtlichen Geltungsbereiches hinsichtlich der stufenweisen Geschwindigkeitsreduktion
+Rechtssatz
+Gesetzwidrigkeit der GeschwindigkeitsbeschränkungsV der BH St. Pölten vom 10.05.2023, ZPLS1-V-062/213, betreffend die A1.
+Der Annahme des LVwG, dass es die angefochtene Verordnung in den zugrunde liegenden Beschwerdeverfahren anzuwenden hat, ist im Hinblick auf die in den Anträgen angeführten Tatzeitpunkte nicht entgegenzutreten, soweit damit eine Geschwindigkeitsbeschränkung von 80 km/h in Fahrtrichtung Wien verordnet wird. Soweit sich die (zulässigen) Hauptanträge darüber hinaus auf weitere Verkehrsbeschränkungen, -gebote und -verbote beziehen, betreffen sie zwar Bestimmungen, die im Anlassfall offenkundig nicht präjudiziell sind, die aber angesichts der Formulierung des Verordnungstextes und des Verweises auf bereichsübergreifende Pläne eine untrennbare Einheit mit den präjudiziellen Bestimmungen bilden.
+Nach dem Wortlaut der GeschwindigkeitsbeschränkungsV "werden im Bereich Knoten Steinhäusl bis HASt St. Christophen auf der A1 Westautobahn, beide RFB, von km 32,500 bis km 40,700, sowie ASt Altlengbach Rampe 1 bis 5, jene Verkehrsbeschränkungen, Verkehrsgebote und [-]verbote erlassen," welche in den explizit genannten Verkehrsführungsplänen ersichtlich sind, wobei diese Pläne "einen wesentlichen Bestandteil dieser Verordnung" bilden. Dadurch werden die darin enthaltenen Festlegungen (auch) zum Inhalt der angefochtenen Verordnung.
+Die Verordnung ordnet daher zunächst selbst ausdrücklich den örtlichen Geltungsbereich der Verkehrsbeschränkungen, -gebote und -verbote an "von km 32,500 bis km 40,700, sowie ASt Altlengbach Rampe 1 bis 5" und nennt nicht bloß den Baustellenbereich. Die in der Verordnung in Bezug genommenen Verkehrsführungspläne ordnen hingegen ua auf der Richtungsfahrbahn Wien bei Strkm 41,734 den Beginn einer Geschwindigkeitsbeschränkung von 80 km/h mit dem Zusatz "9,6 km" sowie bei Strkm 32,130 den Beginn der Geschwindigkeitsbeschränkung von 100 km/h an. Aus den Plänen ergibt sich sohin eine Geschwindigkeitsbeschränkung von 80 km/h zwischen Strkm 41,734 und Strkm 32,130.
+Da sich sohin aus dem Wortlaut der angefochtenen Verordnung ein anderer örtlicher Geltungsbereich als aus den – einen Bestandteil der Verordnung bildenden – Plänen ergibt, kommt für den Normunterworfenen nicht zweifelsfrei zum Ausdruck, für welchen Bereich mit der angefochtenen Verordnung Verkehrsbeschränkungen, -verbote und -gebote verordnet werden.
+Es kommt damit auch nicht darauf an, dass §43 Abs1a StVO 1960 einer Verordnung von Geschwindigkeitsbeschränkungen bereits vor dem Baustellenbereich – zum Zweck einer stufenweisen Geschwindigkeitsreduktion zur Sicherheit der Verkehrsteilnehmer und der mit den Arbeiten beschäftigten Personen – grundsätzlich nicht entgegensteht. Auch der örtliche Geltungsbereich einer solchen stufenweisen Geschwindigkeitsreduktion muss sich – im Lichte des Art18 Abs1 B‑VG – unmissverständlich aus einer Verordnung ergeben.
+European Case Law Identifier
+ECLI:AT:VFGH:2026:V78.2025
