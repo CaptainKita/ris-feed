@@ -1,0 +1,21 @@
+RIS Dokument Entwurf
+Bundesgesetz, mit das Unternehmensserviceportalgesetz geändert wird
+Der Nationalrat hat beschlossen:
+Das Unternehmensserviceportalgesetz – USPG, BGBl. I Nr. 52/2009, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 142/2021 und die Bundesministeriengesetz-Novelle 2025, BGBl. I Nr. 10/2025, wird wie folgt geändert:
+1. In § 1 Abs. 3 und § 2 Z 5 wird jeweils das Wort „behördenübergreifenden“ durch die Wortfolge „behörden-, ämter- und institutionenübergreifenden“ ersetzt.
+2. § 6 Abs. 2 lautet:
+„(2) Soweit ein behörden-, ämter- bzw. institutionenübergreifender Austausch von bei einer Behörde oder anderen Institution (§ 2 Z 1) vorhandenen Informationen mittels Verwendung der Once-Only-Plattform gesetzlich vorgesehen ist, hat der für die Angelegenheiten der Digitalisierung zuständige Bundesminister diesen Austausch nach Maßgabe der Gesetze zu ermöglichen. Als Informationen im Sinne dieser Bestimmung gelten von Organen des Bundes, der Länder und der Gemeinden, von sonstigen Selbstverwaltungskörpern sowie von sonstigen der Kontrolle des Rechnungshofes oder eines Landesrechnungshofes unterliegenden Rechtsträgern in ihrem Wirkungs- bzw. Geschäftsbereich in strukturierter Form elektronisch verarbeitete Daten und Metadaten. Die Übermittlung von Informationen über die Once-Only-Plattform ist nur soweit zulässig, als dafür eine datenschutzrechtliche Grundlage besteht.“
+3. (Verfassungsbestimmung) In § 6 wird nach Abs. 2 folgender Abs. 2a eingefügt:
+„(2a) (Verfassungsbestimmung) Der für die Angelegenheiten der Digitalisierung zuständige Bundesminister hat jährlich bis zum 30. November durch Verordnung im Einvernehmen mit dem zuständigen Bundesminister und dem Hauptausschuss des Nationalrates festzulegen, welche strukturierten elektronischen Informationen (§ 2 Z 5), die von anderen als den über die Informationen verfügenden Stellen verwendet werden sollen, auf der Once-Only-Plattform bereitzustellen sind. Die Erlassung der Verordnung kann entfallen, wenn im Vergleich zum Vorjahr im Bestand der anzubindenden Informationen keine Änderung eingetreten ist. Im Bedarfsfall können mehrere Verordnungen pro Jahr erlassen werden. Die Bundesminister, die Länder und Träger der Sozialversicherung haben bis spätestens 31. August eines jeden Jahres dem für die Angelegenheiten der Digitalisierung zuständigen Bundesminister eine Liste der in ihrem Wirkungsbereich im Vergleich zum Vorjahr hinzugekommenen und weggefallenen strukturierten elektronischen Informationen (§ 2 Z 5) zu übermitteln.“
+4. Dem § 6 wird folgender Abs. 7 angefügt:
+„(7) Die Bundesregierung hat durch Verordnung die näheren Bestimmungen zur Sicherstellung der individuellen Nachvollziehbarkeit von über die Once-Only-Plattform erfolgten Abfragen zu erlassen.“
+5. Dem § 8 wird folgender Abs. 9 angefügt:
+„(9) § 1 Abs. 3, § 2 Z 5 und § 6 Abs. 2 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. xx/202x treten mit xx. xxx 202x in Kraft. Eine Verordnung gemäß § 6 Abs. 7 ist spätestens bis zum 1. Juli 2029 zu erlassen.“
+6. (Verfassungsbestimmung) Dem § 8 wird nach Abs. 9 (neu) folgender Abs. 10 angefügt:
+„(10) (Verfassungsbestimmung) § 6 Abs. 2a und § 9 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. xx/202x treten mit xx. xxx 202x in Kraft. Damit Verordnungen auf Grund dieses Bundesgesetzes bereits zu diesem Zeitpunkt kundgemacht werden können, können die notwendigen Maßnahmen einschließlich der in diesem Bundesgesetz vorgesehenen Herstellung des Einvernehmens mit dem sachlich zuständigen Bundesminister und dem Hauptausschuss des Nationalrates bereits vor diesem Zeitpunkt getroffen werden. Diese Verordnungen dürfen jedoch frühestens mit dem genannten Zeitpunkt kundgemacht und in Kraft gesetzt werden.“
+7. (Verfassungsbestimmung) In § 9 wird nach der Z 1 folgende Z 2 eingefügt:
+„2.
+(Verfassungsbestimmung) hinsichtlich des § 6 Abs. 2a die Bundesregierung,“
+8. In § 9 wird nach der Z 2 folgende Z 2a eingefügt:
+„2a.
+hinsichtlich des § 6 Abs. 7 die Bundesregierung und“

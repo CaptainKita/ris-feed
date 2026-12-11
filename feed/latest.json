@@ -1,0 +1,256 @@
+{
+ "erzeugt": "2026-12-11T05:30:01+01:00",
+ "fenster": "EinerWoche",
+ "quellen": {
+  "Bundesrecht/BgblAuth": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/Begut": {
+   "neu": 3,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/RegV": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Justiz": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vfgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vwgh": {
+   "neu": 3,
+   "abgeschnitten": false
+  },
+  "Judikatur/Lvwg": {
+   "neu": 6,
+   "abgeschnitten": false
+  }
+ },
+ "fehler": [],
+ "dokumente": [
+  {
+   "id": "BEGUT_8857D7EB_E3B9_42DB_98EF_A6F40F8F75C8",
+   "app": "Begut",
+   "Kurztitel": "Informationsverpflichtungsdatenbank-Verordnung",
+   "Titel": "Verordnung des Bundeskanzlers betreffend die einheitliche Vorgangsweise bei der Verwendung der Informationsverpflichtungsdatenbank (Informationsverpflichtungsdatenbank-Verordnung – IVDBV)",
+   "Geaendert": "2026-12-10",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_8857D7EB_E3B9_42DB_98EF_A6F40F8F75C8/BEGUT_8857D7EB_E3B9_42DB_98EF_A6F40F8F75C8.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_8857D7EB_E3B9_42DB_98EF_A6F40F8F75C8",
+   "text_datei": "voll/2026-12-11/BEGUT_8857D7EB_E3B9_42DB_98EF_A6F40F8F75C8.txt",
+   "zeichen": 4050,
+   "text": "RIS Dokument Entwurf\nVerordnung des Bundeskanzlers betreffend die einheitliche Vorgangsweise bei der Verwendung der Informationsverpflichtungsdatenbank (Informationsverpflichtungsdatenbank-Verordnung – IVDBV)\nAuf Grund des § 6 Abs. 6 des Unternehmensserviceportalgesetzes – USPG, BGBl. I Nr. 52/2009, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 142/2021 und die Bundesministeriengesetz-Novelle 2025, BGBl. I Nr. 10/2025, wird verordnet:\nRegelungsgegenstand\n§ 1.\nIn dieser Verordnung werden die näheren Bestimmungen zur Sicherstellung einer einheitlichen Vorgangsweise und einheitlicher Vorgaben, wie insbesondere eine Frist für Meldungen an die Informationsverpflichtungsdatenbank, gemäß § 6 Abs. 6 USPG festgelegt.\nMelde- und Nacherfassungsfristen\n§ 2.\nDie Bundesministerinnen und Bundesminister sowie die Leiterinnen und Leiter anderer Institutionen (§ 2 Z 1 USPG), in deren Wirkungs- oder Zuständigkeitsbereich Informationsverpflichtungen für Unternehmen bestehen, sind bei neuen rechtsetzenden Maßnahmen verpflichtet, diese nach den einheitlichen Vorgaben des § 3 binnen vier Wochen nach Kundmachung an die Informationsverpflichtungsdatenbank zu melden. Bereits in Gesetzen, Verordnungen oder Maßnahmen grundsätzlicher Art bestehende Informationsverpflichtungen sind spätestens binnen sechs Monaten nachzuerfassen. In von der verpflichteten Stelle zu begründenden Einzelfällen verlängert sich die Nacherfassungsfrist um weitere neun Monate. Informationsverpflichtungen, die weniger als 10 [...]"
+  },
+  {
+   "id": "BEGUT_3D707CFF_D291_4C9C_AC72_DAE29FE1A93D",
+   "app": "Begut",
+   "Kurztitel": "USPG",
+   "Titel": "Bundesgesetz, mit das Unternehmensserviceportalgesetz geändert wird",
+   "Geaendert": "2026-12-10",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_3D707CFF_D291_4C9C_AC72_DAE29FE1A93D/BEGUT_3D707CFF_D291_4C9C_AC72_DAE29FE1A93D.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_3D707CFF_D291_4C9C_AC72_DAE29FE1A93D",
+   "text_datei": "voll/2026-12-11/BEGUT_3D707CFF_D291_4C9C_AC72_DAE29FE1A93D.txt",
+   "zeichen": 3985,
+   "text": "RIS Dokument Entwurf\nBundesgesetz, mit das Unternehmensserviceportalgesetz geändert wird\nDer Nationalrat hat beschlossen:\nDas Unternehmensserviceportalgesetz – USPG, BGBl. I Nr. 52/2009, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 142/2021 und die Bundesministeriengesetz-Novelle 2025, BGBl. I Nr. 10/2025, wird wie folgt geändert:\n1. In § 1 Abs. 3 und § 2 Z 5 wird jeweils das Wort „behördenübergreifenden“ durch die Wortfolge „behörden-, ämter- und institutionenübergreifenden“ ersetzt.\n2. § 6 Abs. 2 lautet:\n„(2) Soweit ein behörden-, ämter- bzw. institutionenübergreifender Austausch von bei einer Behörde oder anderen Institution (§ 2 Z 1) vorhandenen Informationen mittels Verwendung der Once-Only-Plattform gesetzlich vorgesehen ist, hat der für die Angelegenheiten der Digitalisierung zuständige Bundesminister diesen Austausch nach Maßgabe der Gesetze zu ermöglichen. Als Informationen im Sinne dieser Bestimmung gelten von Organen des Bundes, der Länder und der Gemeinden, von sonstigen Selbstverwaltungskörpern sowie von sonstigen der Kontrolle des Rechnungshofes oder eines Landesrechnungshofes unterliegenden Rechtsträgern in ihrem Wirkungs- bzw. Geschäftsbereich in strukturierter Form elektronisch verarbeitete Daten und Metadaten. Die Übermittlung von Informationen über die Once-Only-Plattform ist nur soweit zulässig, als dafür eine datenschutzrechtliche Grundlage besteht.“\n3. (Verfassungsbestimmung) In § 6 wird nach Abs. 2 folgender Abs. 2a eingefügt:\n„(2a) (Verfassungsb [...]"
+  },
+  {
+   "id": "BEGUT_B5BD4EEF_6A7E_4813_B90B_D9F5A7B310F0",
+   "app": "Begut",
+   "Kurztitel": "Plattformarbeitsgesetz",
+   "Titel": "Entwurf eines Bundesgesetzes, mit dem ein Bundesgesetz über die Arbeit für digitale Arbeitsplattformen (Plattformarbeitsgesetz – PlAG) geschaffen und das ArbeitnehmerInnenschutzgesetz geändert wird",
+   "Geaendert": "2026-12-10",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_B5BD4EEF_6A7E_4813_B90B_D9F5A7B310F0/BEGUT_B5BD4EEF_6A7E_4813_B90B_D9F5A7B310F0.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_B5BD4EEF_6A7E_4813_B90B_D9F5A7B310F0",
+   "text_datei": "voll/2026-12-11/BEGUT_B5BD4EEF_6A7E_4813_B90B_D9F5A7B310F0.txt",
+   "zeichen": 65275,
+   "text": "RIS Dokument Entwurf eines Bundesgesetzes, mit dem ein Bundesgesetz über die Arbeit für digitale Arbeitsplattformen (Plattformarbeitsgesetz – PlAG) geschaffen und das ArbeitnehmerInnenschutzgesetz geändert wird\nArtikel 1\nBundesgesetz über die Arbeit für digitale Arbeitsplattformen (Plattformarbeitsgesetz – PlAG)\nInhaltsverzeichnis\n1. Hauptstück\nAllgemeine Bestimmungen\n§ 1.\nZweck des Gesetzes\n§ 2.\nGeltungsbereich\n§ 3.\nBegriffsbestimmungen\n2. Hauptstück\nPlattformarbeit und Arbeitsverhältnis\n§ 4.\nWahrer wirtschaftlicher Gehalt\n§ 5.\nVermutung eines Arbeitsverhältnisses\n3. Hauptstück\nMelde- und Informationsverpflichtungen von Plattformen und Vermittlern\n§ 6.\nMeldung der Plattformarbeit\n§ 7.\nInformation über die Nutzung automatisierter Systeme\n§ 8.\nInformationen über die Bewertung automatisierter Systeme\n4. Hauptstück\nEinsatz algorithmischer Systeme – Beaufsichtigung, Bewertung und Überprüfung\n§ 9.\nGeltung für Plattformen und Vermittler\n§ 10.\nBeaufsichtigung und Bewertung automatisierter Beobachtungs- und Entscheidungssysteme\n§ 11.\nÜberprüfung von automatisiert getroffenen oder unterstützten Entscheidungen durch Menschen\n5. Hauptstück\nDatenschutzrechtliche Bestimmungen\n§ 12.\nVerarbeitung personenbezogener Daten\n§ 13.\nVerantwortliche und Auftragsverarbeiter\n§ 14.\nVerbot der Verarbeitung personenbezogener Daten mittels automatisierter Beobachtungs- oder Entscheidungssysteme\n§ 15.\nDatenschutz-Folgenabschätzung\n§ 16.\nRecht auf Datenübertragbarkeit\n6. Hauptstück\nBenachteiligungsverbote, [...]"
+  },
+  {
+   "id": "JWR_2024220050_20261116L01",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2024/22/0050",
+   "Entscheidungsdatum": "2026-11-16",
+   "Veroeffentlicht": "2026-12-10",
+   "Geaendert": "2026-12-10",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "FPG 2005 §52 Abs5",
+    "NAG 2005 §28 Abs1"
+   ],
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2024220050_20261116L01/JWR_2024220050_20261116L01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2024220050_20261116L01",
+   "text_datei": "voll/2026-12-11/JWR_2024220050_20261116L01.txt",
+   "zeichen": 465,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n16.11.2026\nGeschäftszahl\nRa 2024/22/0050\nHinweis auf Stammrechtssatz\nGRS wie Ra 2017/22/0093 E 2. November 2020 RS 3\nStammrechtssatz\nEine Rückstufung setzt in einem ersten Schritt voraus, dass § 28 Abs. 1 NAG 2005 überhaupt zur Anwendung kommt, was nur dann der Fall ist, wenn die Voraussetzungen des § 52 Abs. 5 FrPolG 2005 erfüllt sind.\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2024220050.L01"
+  },
+  {
+   "id": "JWR_2024220050_20261116L02",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2024/22/0050",
+   "Entscheidungsdatum": "2026-11-16",
+   "Veroeffentlicht": "2026-12-10",
+   "Geaendert": "2026-12-10",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "FPG 2005 §52 Abs5",
+    "FPG 2005 §53 Abs3"
+   ],
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2024220050_20261116L02/JWR_2024220050_20261116L02.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2024220050_20261116L02",
+   "text_datei": "voll/2026-12-11/JWR_2024220050_20261116L02.txt",
+   "zeichen": 1405,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n16.11.2026\nGeschäftszahl\nRa 2024/22/0050\nHinweis auf Stammrechtssatz\nGRS wie Ra 2026/22/0043 B 26. Mai 2026 RS 2\nStammrechtssatz\nDie Tatbestände des § 53 Abs. 3 FPG, die per se nur das Vorliegen eines geringeren Gefährdungsmaßstabs (\"schwerwiegende Gefahr für die öffentliche Ordnung und Sicherheit\") annehmen lassen, können auch eine Gefährdung im Sinn des § 52 Abs. 5 FPG indizieren. Es ist aber in jedem Einzelfall zu prüfen, ob tatsächlich eine \"gegenwärtige, hinreichend schwere Gefahr für die öffentliche Ordnung oder Sicherheit\" vorliegt (VwGH 30.3.2023, Ra 2021/21/0264; VwGH 7.10.2021, Ra 2020/21/0363). Bei der Prüfung, ob die Annahme einer solchen Gefährdung gerechtfertigt ist, ist eine das Gesamtverhalten des Fremden berücksichtigende Prognosebeurteilung vorzunehmen (VwGH 4.3.2024, Ra 2022/22/0007). Dabei ist auf Grund konkreter Feststellungen eine Beurteilung dahin vorzunehmen, ob und im Hinblick auf welche Umstände die jeweils anzuwendende Gefährdungsannahme gerechtfertigt ist (VwGH 2.11.2020, Ra 2017/22/0093). Es ist nicht auf die bloße Tatsache einer Verurteilung oder Bestrafung des Fremden, sondern auf die Art und Schwere der zugrunde liegenden Straftaten und das sich daraus ergebende Persönlichkeitsbild abzustellen (VwGH 6.9.2022, Ra 2022/21/0048).\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2024220050.L02"
+  },
+  {
+   "id": "JWR_2024220050_20261116L03",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2024/22/0050",
+   "Entscheidungsdatum": "2026-11-16",
+   "Veroeffentlicht": "2026-12-10",
+   "Geaendert": "2026-12-10",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": "FPG 2005 §52 Abs5",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2024220050_20261116L03/JWR_2024220050_20261116L03.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2024220050_20261116L03",
+   "text_datei": "voll/2026-12-11/JWR_2024220050_20261116L03.txt",
+   "zeichen": 1299,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n16.11.2026\nGeschäftszahl\nRa 2024/22/0050\nHinweis auf Stammrechtssatz\nGRS wie Ra 2023/20/0094 E 27. Juni 2023 RS 8 (hier ohne den ersten Satz)\nStammrechtssatz\nUngeachtet dessen, dass die Behörde das Fehlverhalten eines Fremden eigenständig aus dem Blickwinkel des Fremdenrechts und unabhängig von gerichtlichen Erwägungen betreffend das Strafausmaß zu beurteilen hat, kann es letztlich doch nicht gänzlich unerheblich sein, dass die Strafgerichte mit einer bedingt nachgesehenen Geldstrafe oder einer bedingt nachgesehenen Freiheitsstrafe das Auslangen gefunden haben (vgl. etwa VwGH 31.3.2008, 2007/21/0547, dort fallbezogen zu einer bedingt nachgesehenen Freiheitsstrafe von zwei Monaten). Zum in § 52 Abs. 5 FrPolG 2005 enthaltenen Gefährdungsmaßstab hat der VwGH ausgeführt, dass aus der Notwendigkeit des Vorliegens einer \"gegenwärtigen, hinreichend schweren Gefahr für die öffentliche Ordnung oder Sicherheit\" zu folgern ist, dass bei einer Verurteilung zu einer zur Gänze bedingt nachgesehenen Freiheitsstrafe eine solche Gefahr im Sinn des § 52 Abs. 5 FrPolG 2005 in der Regel nicht vorliegen werde (vgl. VwGH Ra 2021/21/0264, mit Hinweis auf VwGH Ra 2020/21/0363).\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2024220050.L03"
+  },
+  {
+   "id": "LVWGT_NI_20261130_LVwG_AV_990_001_2025_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-990/001-2025",
+   "Entscheidungsdatum": "2026-11-30",
+   "Geaendert": "2026-12-10",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "RAO 1945 §15 Abs1",
+    "RAO 1945 §16 Abs4",
+    "StPO 1975 §252"
+   ],
+   "Schlagworte": "Freie Berufe; Rechtsanwälte; Verfahrenshelfer; Vergütung; Substitution; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261130_LVwG_AV_990_001_2025_00/LVWGT_NI_20261130_LVwG_AV_990_001_2025_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261130_LVwG_AV_990_001_2025_00",
+   "text_datei": "voll/2026-12-11/LVWGT_NI_20261130_LVwG_AV_990_001_2025_00.txt",
+   "zeichen": 56787,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n30.11.2026\nGeschäftszahl\nLVwG-AV-990/001-2025\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich erkennt durch Mag. Dissauer als Einzelrichterin über die Beschwerde des Herrn A (B), Rechtsanwalt, ***, ***, gegen den Bescheid des Ausschusses der Rechtsanwaltskammer Niederösterreich vom 15.05.2025, Zlen. *** und ***, betreffend Festsetzung einer Vergütung gemäß § 16 Abs 4 Rechtsanwaltsordnung (RAO), nach Durchführung einer öffentlichen mündlichen Verhandlung, zu Recht:\n1.\nDer Beschwerde wird teilweise Folge gegeben und der angefochtene Bescheid dahin abgeändert, dass die dem Beschwerdeführer gemäß § 16 Abs 4 RAO zustehende Vergütung für die im Zeitraum 07.02.2023 bis 07.11.2023 im Strafverfahren GZ *** erbrachten Leistungen mit EUR 29.122,14 brutto festgesetzt wird.\n2.\nUnter Anrechnung des mit Beschluss vom 18.07.2024 gewährten Vorschusses von EUR 20.000,00 besteht zugunsten des Beschwerdeführers ein weiterer Anspruch auf Auszahlung von EUR 9.122,14.\n3.\nDie im angefochtenen Bescheid ausgesprochene Verpflichtung zur Rückerstattung eines Vorschusses entfällt.\n4.\nDas Mehrbegehren wird abgewiesen.\n5.\nGegen dieses Erkenntnis ist die ordentliche Revision gemäß Art 133 Abs 4\nB-VG zulässig.\nEntscheidungsgründe:\n1.\nVerwaltungsbehördliches Verfahren:\n1.1. Herr A (B), Rechtsanwalt, (in der Folge: Beschwerdeführer) wurde mit Bescheiden der Rechtsanwaltskammer Niederösterreich vom 07.11.2 [...]"
+  },
+  {
+   "id": "LVWGR_NI_20261130_LVwG_AV_990_001_2025_03",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-990/001-2025",
+   "Entscheidungsdatum": "2026-11-30",
+   "Geaendert": "2026-12-10",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "RAO 1945 §15 Abs1",
+    "RAO 1945 §16 Abs4",
+    "StPO 1975 §252"
+   ],
+   "Schlagworte": "Freie Berufe; Rechtsanwälte; Verfahrenshelfer; Vergütung; Substitution; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261130_LVwG_AV_990_001_2025_03/LVWGR_NI_20261130_LVwG_AV_990_001_2025_03.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261130_LVwG_AV_990_001_2025_03",
+   "text_datei": "voll/2026-12-11/LVWGR_NI_20261130_LVwG_AV_990_001_2025_03.txt",
+   "zeichen": 399,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n30.11.2026\nGeschäftszahl\nLVwG-AV-990/001-2025\nRechtssatz\nNach der Rechtsprechung des VwGH (Ra 2023/03/0004) ist ein Abschlag von mehr als 25 % ohne Rechtfertigung durch besondere Gründe des konkreten Einzelfalls mit § 16 Abs 4 RAO nicht vereinbar.\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.990.001.2025"
+  },
+  {
+   "id": "LVWGR_NI_20261130_LVwG_AV_990_001_2025_02",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-990/001-2025",
+   "Entscheidungsdatum": "2026-11-30",
+   "Geaendert": "2026-12-10",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "RAO 1945 §15 Abs1",
+    "RAO 1945 §16 Abs4",
+    "StPO 1975 §252"
+   ],
+   "Schlagworte": "Freie Berufe; Rechtsanwälte; Verfahrenshelfer; Vergütung; Substitution; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261130_LVwG_AV_990_001_2025_02/LVWGR_NI_20261130_LVwG_AV_990_001_2025_02.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261130_LVwG_AV_990_001_2025_02",
+   "text_datei": "voll/2026-12-11/LVWGR_NI_20261130_LVwG_AV_990_001_2025_02.txt",
+   "zeichen": 559,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n30.11.2026\nGeschäftszahl\nLVwG-AV-990/001-2025\nRechtssatz\nDer VwGH bestätigte in seiner Entscheidung zu Ra 2023/03/0004 betreffend eine Vergütung nach § 16 Abs 4 RAO, dass ein Erschwerniszuschlag bei außergewöhnlich großem Aktenumfang und Komplexität grundsätzlich in Betracht kommt. Aus der Rechtsprechung lässt sich jedoch kein bestimmter Zuschlagssatz, insbesondere nicht ein Zuschlag von 100 %, ableiten.\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.990.001.2025"
+  },
+  {
+   "id": "LVWGR_NI_20261130_LVwG_AV_990_001_2025_04",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-990/001-2025",
+   "Entscheidungsdatum": "2026-11-30",
+   "Geaendert": "2026-12-10",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "RAO 1945 §15 Abs1",
+    "RAO 1945 §16 Abs4",
+    "StPO 1975 §252"
+   ],
+   "Schlagworte": "Freie Berufe; Rechtsanwälte; Verfahrenshelfer; Vergütung; Substitution; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261130_LVwG_AV_990_001_2025_04/LVWGR_NI_20261130_LVwG_AV_990_001_2025_04.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261130_LVwG_AV_990_001_2025_04",
+   "text_datei": "voll/2026-12-11/LVWGR_NI_20261130_LVwG_AV_990_001_2025_04.txt",
+   "zeichen": 282,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n30.11.2026\nGeschäftszahl\nLVwG-AV-990/001-2025\nRechtssatz\nZweckentsprechende Schriftsätze sind nach § 16 Abs 4 RAO vergütungsfähig.\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.990.001.2025"
+  },
+  {
+   "id": "LVWGR_NI_20261130_LVwG_AV_990_001_2025_01",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-990/001-2025",
+   "Entscheidungsdatum": "2026-11-30",
+   "Geaendert": "2026-12-10",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "RAO 1945 §15 Abs1",
+    "RAO 1945 §16 Abs4",
+    "StPO 1975 §252"
+   ],
+   "Schlagworte": "Freie Berufe; Rechtsanwälte; Verfahrenshelfer; Vergütung; Substitution; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261130_LVwG_AV_990_001_2025_01/LVWGR_NI_20261130_LVwG_AV_990_001_2025_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261130_LVwG_AV_990_001_2025_01",
+   "text_datei": "voll/2026-12-11/LVWGR_NI_20261130_LVwG_AV_990_001_2025_01.txt",
+   "zeichen": 412,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n30.11.2026\nGeschäftszahl\nLVwG-AV-990/001-2025\nRechtssatz\nEine kanzleiinterne Substitution durch einen Rechtsanwaltsanwärter gem § 15 Abs 1 RAO ist bei der Schwellenwertberechnung und bei der Bemessung der Vergütung nach § 16 Abs 4 RAO nicht zu berücksichtigen.\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.990.001.2025"
+  },
+  {
+   "id": "LVWGR_NI_20261130_LVwG_AV_990_001_2025_05",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-990/001-2025",
+   "Entscheidungsdatum": "2026-11-30",
+   "Geaendert": "2026-12-10",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "RAO 1945 §15 Abs1",
+    "RAO 1945 §16 Abs4",
+    "StPO 1975 §252"
+   ],
+   "Schlagworte": "Freie Berufe; Rechtsanwälte; Verfahrenshelfer; Vergütung; Substitution; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261130_LVwG_AV_990_001_2025_05/LVWGR_NI_20261130_LVwG_AV_990_001_2025_05.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261130_LVwG_AV_990_001_2025_05",
+   "text_datei": "voll/2026-12-11/LVWGR_NI_20261130_LVwG_AV_990_001_2025_05.txt",
+   "zeichen": 458,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n30.11.2026\nGeschäftszahl\nLVwG-AV-990/001-2025\nRechtssatz\nAus § 252 StPO folgt, dass Verlesungen kein bloß vergütungsrechtlich irrelevantes „passives Zuhören“ darstellen. Die Verteidigung hat den Vorgang aufmerksam zu begleiten, auf Vollständigkeit und Richtigkeit zu achten und gegebenenfalls zu reagieren.\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.990.001.2025"
+  }
+ ]
+}

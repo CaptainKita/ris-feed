@@ -1,0 +1,43 @@
+RIS Dokument Entwurf
+Verordnung des Bundeskanzlers betreffend die einheitliche Vorgangsweise bei der Verwendung der Informationsverpflichtungsdatenbank (Informationsverpflichtungsdatenbank-Verordnung – IVDBV)
+Auf Grund des § 6 Abs. 6 des Unternehmensserviceportalgesetzes – USPG, BGBl. I Nr. 52/2009, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 142/2021 und die Bundesministeriengesetz-Novelle 2025, BGBl. I Nr. 10/2025, wird verordnet:
+Regelungsgegenstand
+§ 1.
+In dieser Verordnung werden die näheren Bestimmungen zur Sicherstellung einer einheitlichen Vorgangsweise und einheitlicher Vorgaben, wie insbesondere eine Frist für Meldungen an die Informationsverpflichtungsdatenbank, gemäß § 6 Abs. 6 USPG festgelegt.
+Melde- und Nacherfassungsfristen
+§ 2.
+Die Bundesministerinnen und Bundesminister sowie die Leiterinnen und Leiter anderer Institutionen (§ 2 Z 1 USPG), in deren Wirkungs- oder Zuständigkeitsbereich Informationsverpflichtungen für Unternehmen bestehen, sind bei neuen rechtsetzenden Maßnahmen verpflichtet, diese nach den einheitlichen Vorgaben des § 3 binnen vier Wochen nach Kundmachung an die Informationsverpflichtungsdatenbank zu melden. Bereits in Gesetzen, Verordnungen oder Maßnahmen grundsätzlicher Art bestehende Informationsverpflichtungen sind spätestens binnen sechs Monaten nachzuerfassen. In von der verpflichteten Stelle zu begründenden Einzelfällen verlängert sich die Nacherfassungsfrist um weitere neun Monate. Informationsverpflichtungen, die weniger als 100 Unternehmen pro Jahr betreffen, unterliegen keinen Melde- bzw. Nacherfassungsfristen.
+Inhalt der Informationsverpflichtungsdatenbank
+§ 3.
+(1) In der Informationsverpflichtungsdatenbank sind insbesondere folgende Daten zu erfassen:
+1.
+Titel und verbale Beschreibung der Informationsverpflichtung,
+2.
+Bezeichnung des Bundesministeriums oder der anderen Institution (§ 2 Z 1 USPG), in dessen bzw. deren Wirkungs- oder Zuständigkeitsbereich die Informationsverpflichtung besteht,
+3.
+Fundstelle der Rechtsvorschriften, auf welchen die Informationsverpflichtung beruht,
+4.
+Periodizität, in welcher der Informationsverpflichtung nachgekommen werden muss,
+5.
+Form der Einbringung der Informationen im Sinne des § 2 Z 1 USPG,
+6.
+Datenkategorie, Datenerfordernis, Datenart und verbale Beschreibung der zu meldenden Datenfelder, unterteilt insbesondere nach Bezeichnung oder Name, Ortsinformation sowie Datums- und Zeitangabe und
+7.
+Abschätzung der Zahl der von der Informationsverpflichtung jährlich betroffenen Unternehmen.
+(2) Nach Maßgabe der technischen Möglichkeiten kann die Übernahme von zu erfassenden Daten in automatisierter Weise erfolgen.
+Koordinatorin bzw. Koordinator
+§ 4.
+(1) Zur Sicherstellung einer einheitlichen Vorgehensweise haben die Bundesministerinnen und Bundesminister sowie Leiterinnen und Leiter anderer Institutionen, in deren Wirkungs- oder Zuständigkeitsbereich Informationsverpflichtungen für Unternehmen bestehen, jeweils eine Koordinatorin bzw. einen Koordinator der Bundeskanzlerin bzw. dem Bundeskanzler bekanntzugeben.
+(2) Zur Sicherstellung der einheitlichen Vorgehensweise und Vorgaben gemäß § 1 hat die Bundeskanzlerin bzw. der Bundeskanzler folgende Aufgaben wahrzunehmen:
+1.
+Bereitstellung einer Zentralen Ansprechstelle für und Koordinierungsstelle von Bundesministerien und anderer Institutionen bei der Erfassung von Informationsverpflichtungen und Meldungen;
+2.
+Beantwortung allgemeiner Anfragen der Koordinatorinnen und Koordinatoren sowie der Anwenderinnen und Anwender zur Informationsverpflichtungsdatenbank;
+3.
+Durchführung von Schulungsmaßnahmen für Koordinatorinnen und Koordinatoren sowie Anwenderinnen und Anwender,
+4.
+jährliche Auswertung der Daten der Informationsverpflichtungsdatenbank, insbesondere nach der Zahl der betroffenen Unternehmen und der zu erstattenden Meldungen, und Veröffentlichung der Ergebnisse.
+Inkrafttreten
+§ 5.
+(1) Die Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(2) Abweichend von Abs. 1 tritt § 2 neun Monate nach Ablauf des Tages der Kundmachung in Kraft.

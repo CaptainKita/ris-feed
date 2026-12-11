@@ -1,0 +1,647 @@
+RIS Dokument Entwurf eines Bundesgesetzes, mit dem ein Bundesgesetz über die Arbeit für digitale Arbeitsplattformen (Plattformarbeitsgesetz – PlAG) geschaffen und das ArbeitnehmerInnenschutzgesetz geändert wird
+Artikel 1
+Bundesgesetz über die Arbeit für digitale Arbeitsplattformen (Plattformarbeitsgesetz – PlAG)
+Inhaltsverzeichnis
+1. Hauptstück
+Allgemeine Bestimmungen
+§ 1.
+Zweck des Gesetzes
+§ 2.
+Geltungsbereich
+§ 3.
+Begriffsbestimmungen
+2. Hauptstück
+Plattformarbeit und Arbeitsverhältnis
+§ 4.
+Wahrer wirtschaftlicher Gehalt
+§ 5.
+Vermutung eines Arbeitsverhältnisses
+3. Hauptstück
+Melde- und Informationsverpflichtungen von Plattformen und Vermittlern
+§ 6.
+Meldung der Plattformarbeit
+§ 7.
+Information über die Nutzung automatisierter Systeme
+§ 8.
+Informationen über die Bewertung automatisierter Systeme
+4. Hauptstück
+Einsatz algorithmischer Systeme – Beaufsichtigung, Bewertung und Überprüfung
+§ 9.
+Geltung für Plattformen und Vermittler
+§ 10.
+Beaufsichtigung und Bewertung automatisierter Beobachtungs- und Entscheidungssysteme
+§ 11.
+Überprüfung von automatisiert getroffenen oder unterstützten Entscheidungen durch Menschen
+5. Hauptstück
+Datenschutzrechtliche Bestimmungen
+§ 12.
+Verarbeitung personenbezogener Daten
+§ 13.
+Verantwortliche und Auftragsverarbeiter
+§ 14.
+Verbot der Verarbeitung personenbezogener Daten mittels automatisierter Beobachtungs- oder Entscheidungssysteme
+§ 15.
+Datenschutz-Folgenabschätzung
+§ 16.
+Recht auf Datenübertragbarkeit
+6. Hauptstück
+Benachteiligungsverbote, Kündigungsschutz und sonstige Rechtsdurchsetzung
+§ 17.
+Benachteiligungsverbot
+§ 18.
+Schutz vor rechtswidriger Beendigung des Vertrags mit einer Plattformarbeit leistenden Person
+§ 19.
+Geltendmachung von Ansprüchen
+§ 20.
+Offenlegung von Beweismitteln
+§ 21.
+Kommunikationskanal für Plattformarbeit leistende Personen
+7. Hauptstück
+Vertretung Plattformarbeit leistender Personen
+§ 22.
+Klagslegitimation und Vertretung
+§ 23.
+Wahrnehmung der Vertretung durch freiwillige Berufsvereinigungen
+§ 24.
+Einbeziehung der Vertretung
+§ 25.
+Zurverfügungstellung von Informationen
+§ 26.
+Beistellung von Sacherfordernissen, Kostentragung
+8. Hauptstück
+Informationen für die Öffentlichkeit, Leitlinien und Schulungen
+§ 27.
+Informationen über Vorschriften zur Plattformarbeit
+§ 28.
+Leitlinien für Behörden und Stellen
+§ 29.
+Vermittlung von Fachkenntnissen in Behörden und Stellen
+9. Hauptstück
+Behörden – Zuständigkeit und Zusammenarbeit
+1. Abschnitt
+Allgemeine Bestimmungen
+§ 30.
+Behörden und Stellen und deren Zuständigkeiten
+§ 31.
+Amtswegigkeit
+§ 32.
+Zusammenarbeit der Behörden und Stellen im Inland
+§ 33.
+Zusammenarbeit mit Behörden im Ausland
+2. Abschnitt
+Besondere Bestimmungen über die Datenschutzbehörde
+§ 34.
+Zuständigkeit, Aufgaben und Befugnisse der Datenschutzbehörde
+§ 35.
+Zusammenarbeit mit anderen Behörden und Stellen
+§ 36.
+Verfahren über Beschwerden
+10. Hauptstück
+Schlussbestimmungen
+§ 37.
+Strafbestimmungen
+§ 38.
+Verweise auf andere Bundesgesetze und auf Unionsrecht
+§ 39.
+Sprachliche Gleichbehandlung
+§ 40.
+Umsetzung von Unionsrecht
+§ 41.
+Vollziehung
+§ 42.
+Inkrafttreten
+1. Hauptstück
+Allgemeine Bestimmungen
+Zweck des Gesetzes
+§ 1.
+Zweck dieses Bundesgesetz ist es, die Arbeitsbedingungen und den Schutz personenbezogener Daten im Zusammenhang mit der Dienstleistungserbringung durch eine digitale Arbeitsplattform zu verbessern. Die Bestimmungen dieses Bundesgesetzes haben insbesondere zum Zweck,
+1.
+die Bestimmung des zutreffenden Beschäftigungsstatus von Personen, die Plattformarbeit leisten, zu erleichtern;
+2.
+den angemessenen Umgang mit algorithmischen Systemen in der Plattformarbeit durch Transparenz, Sicherheit und durch die Zuständigkeit und Verantwortung von Menschen zu fördern;
+3.
+den Schutz bei der Verarbeitung personenbezogener Daten im Rahmen des Einsatzes algorithmischer Systeme und
+4.
+die Transparenz bei Plattformarbeit, auch in grenzüberschreitenden Situationen, zu verbessern.
+Geltungsbereich
+§ 2.
+(1) Dieses Bundesgesetz gilt für Plattformarbeit (§ 3 Z 2), die über eine digitale Arbeitsplattform (§ 3 Z 1) organisiert ist, die
+1.
+im Inland niedergelassen ist oder
+2.
+im Inland eine Dienstleistung erbringt.
+(2) Dieses Bundesgesetz gilt für das Vertragsverhältnis zwischen einer Plattformarbeit leistenden Person (§ 3 Z 3) und einer digitalen Arbeitsplattform (§ 3 Z 1) oder einem Vermittler (§ 3 Z 5) unbeschadet des auf das Vertragsverhältnis sonst anzuwendenden Rechts.
+(3) Nicht unter dieses Bundesgesetz fällt eine elektronische Online-Plattform, die
+1.
+Anbieterin einer Dienstleistung ist, deren Hauptzweck in der Nutzung oder im Angebot von Gütern besteht oder über die Einzelpersonen privat Waren weiterverkaufen können,
+2.
+lediglich die Mittel bereitstellt, mit denen Nutzerinnen und Nutzer mit Dienstleistungsanbieterinnen und -anbietern in Kontakt treten können, wie durch das bloße Auflisten verfügbarer Dienstleistungsanbieterinnen und -anbieter,
+3.
+lediglich Freiwilligenarbeit organisiert,
+4.
+eine Dienstleistung anbietet, für die die Organisation der von Einzelpersonen entgeltlich geleisteten Arbeit im Umfang und in ihrer Bedeutung für die Erbringung der Dienstleistung nachrangig oder nebensächlich ist, oder
+5.
+als Unternehmer Verträge erfüllt, die auch Dienstleistungen umfassen, wie insbesondere die Zustellung von Waren, wenn diese Dienstleistungen von einem oder mehreren Dritten durchgeführt werden und allein diese in ihrem Interesse automatisierte Systeme im Sinne des § 3 Z 9 einsetzen.
+Begriffsbestimmungen
+§ 3.
+Im Sinne dieses Bundesgesetzes bedeutet:
+1.
+„Plattform“: im Folgenden abgekürzt für „digitale Arbeitsplattform“ eine natürliche oder juristische Person, die eine Dienstleistung mit allen folgenden Merkmalen erbringt:
+a)
+Sie wird zumindest teilweise elektronisch, wie beispielsweise über eine Website oder eine mobile Anwendung, aus der Ferne bereitgestellt;
+b)
+sie wird auf Verlangen einer Empfängerin oder eines Empfängers der Dienstleistung erbracht;
+c)
+sie umfasst als notwendigen und wesentlichen Bestandteil die Organisation der von Einzelpersonen entgeltlich geleisteten Arbeit, die von der Plattform, vom Vermittler oder von beiden organisiert wird und unabhängig davon, ob diese Arbeit elektronisch oder an einem bestimmten Ort ausgeführt wird;
+d)
+sie geht mit dem Einsatz automatisierter Beobachtungssysteme oder automatisierter Entscheidungssysteme einher;
+2.
+„Plattformarbeit“: eine Tätigkeit, die über eine Plattform organisiert und von einer Einzelperson auf der Grundlage eines Vertragsverhältnisses zwischen der Plattform oder einem Vermittler und der Einzelperson ausgeführt wird, unabhängig davon, ob ein Vertragsverhältnis zwischen der Einzelperson oder einem Vermittler und der Empfängerin oder dem Empfänger der Dienstleistung besteht;
+3.
+„Person, die Plattformarbeit leistet“ oder „Plattformarbeit leistende Person“: eine Einzelperson, die Plattformarbeit leistet, unabhängig davon, welcher Art das Vertragsverhältnis ist oder wie die beteiligten Parteien dieses Verhältnis bezeichnen;
+4.
+„Plattformbeschäftigte“, „Plattformbeschäftigter“: jede Person, die Plattformarbeit leistet und einen Arbeitsvertrag abgeschlossen hat oder als in einem Arbeitsverhältnis stehend gilt;
+5.
+„Vermittler“: eine natürliche oder juristische Person, die – für die Zwecke der Bereitstellung von Plattformarbeit für oder über eine Plattform -
+a)
+ein Vertragsverhältnis mit dieser Plattform und ein Vertragsverhältnis mit der Plattformarbeit leistenden Person begründet, oder
+b)
+sich in einer Unterauftragskette zwischen dieser Plattform und der Plattformarbeit leistenden Person befindet;
+6.
+„Vertretung“:
+a)
+entweder die zuständige Interessenvertretung der selbstständig oder freiberuflich Erwerbstätigen oder
+b)
+sowohl der Betriebsrat als auch die zuständige freiwillige Berufsvereinigung der Arbeitnehmerinnen und Arbeitnehmer als auch die zuständige gesetzliche Interessenvertretung der Arbeitnehmerinnen und Arbeitnehmer;
+7.
+„automatisierte Beobachtungssysteme“: Systeme, die zur Kontrolle, Beobachtung oder Bewertung durch elektronische Hilfsmittel der Arbeitsleistung von Personen, die Plattformarbeit leisten, oder der Tätigkeiten, die innerhalb der Arbeitsumgebung ausgeführt werden, einschließlich durch Erhebung personenbezogener Daten, eingesetzt werden oder diese unterstützen;
+8.
+„automatisierte Entscheidungssysteme“: Systeme, die eingesetzt werden, um durch elektronische Hilfsmittel Entscheidungen zu treffen oder zu unterstützen, die sich erheblich auf Personen, die Plattformarbeit leisten, einschließlich der Arbeitsbedingungen von Plattformbeschäftigten, auswirken, insbesondere Entscheidungen, die sich auf ihre Einstellung, ihren Zugang zu den Arbeitsaufträgen und deren Organisation, ihr Entgelt, einschließlich der Preisgestaltung einzelner Aufträge, ihre Sicherheit und ihre Gesundheit, ihre Arbeitszeit, ihren Zugang zu Fortbildung, ihre Beförderung oder Maßnahmen gleicher Wirkung und ihren vertraglichen Status, einschließlich der Beschränkung, Aussetzung oder Beendigung ihres Kontos, auswirken;
+9.
+„automatisierte Systeme“: beide in Z 7 und 8 bestimmten Systeme;
+10.
+„DSGVO“: Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35;
+11.
+„Plattformarbeitsrichtlinie“: Richtlinie (EU) 2024/2831 zur Verbesserung der Arbeitsbedingungen in der Plattformarbeit, ABl. L, 2024/2831, vom 11.11.2024.
+2. Hauptstück
+Plattformarbeit und Arbeitsverhältnis
+Wahrer wirtschaftlicher Gehalt
+§ 4.
+(1) Hat eine Verwaltungsbehörde oder ein Gericht rechtlich zu beurteilen, ob das Vertragsverhältnis einer Plattformarbeit leistenden Person zu einer Plattform oder zu einem Vermittler ein Arbeitsverhältnis ist (Bestimmung des Beschäftigungsstatus), ist dieser Beurteilung der wahre wirtschaftliche Gehalt zugrunde zu legen. Die tatsächlichen Umstände der Leistungserbringung einschließlich des Einsatzes automatisierter Systeme bei der Organisation der Plattformarbeit sind für die Bestimmung des Beschäftigungsstatus maßgebend und nicht, wie die Vertragsparteien das Vertragsverhältnis bezeichnen.
+(2) Wird das Bestehen eines Arbeitsverhältnisses festgestellt, ist auch zu bestimmen, ob die Plattform oder der Vermittler Arbeitgeberin oder Arbeitgeber ist.
+Vermutung eines Arbeitsverhältnisses
+§ 5.
+(1) Insoweit sich die betroffene Person oder Behörde auf das Vorliegen eines Arbeitsverhältnisses beruft oder dies eine Vorfrage darstellt, gilt, dass wenn Tatsachen vorliegen, die auf Steuerung und Kontrolle hindeuten, zu vermuten ist, dass die Plattformarbeit im Rahmen eines Arbeitsverhältnisses zur Plattform erbracht wird. § 4 ist anzuwenden.
+(2) Die Vermutung nach Abs. 1 ist eine Verfahrenserleichterung. Sie gilt in jedem verwaltungsbehördlichen und gerichtlichen Verfahren, für dessen Fortgang oder Abschluss die Frage wesentlich ist, ob die Plattformarbeit leistende Person die Plattformarbeit als Arbeitnehmer bzw. Arbeitnehmerin oder als Selbständiger bzw. Selbständige erbringt, einschließlich in Erhebungen und Kontrollen durch dafür zuständige Organe. In diesen Verfahren ist Gelegenheit zur Widerlegung der Vermutung im Sinne des Abs. 3 zu geben.
+(3) Die Plattform und der Vermittler können die Vermutung nach Abs. 1 widerlegen, indem die Plattform oder der Vermittler beweist, dass das Vertragsverhältnis kein Arbeitsverhältnis ist. Die Beweislast dafür, dass das betreffende Vertragsverhältnis kein Arbeitsverhältnis im Sinne der maßgeblichen Rechtsvorschriften ist, trägt die Plattform oder der Vermittler, die oder der die Vermutung widerlegen möchte. Dabei sind sämtliche Umstände der tatsächlichen Leistungserbringung zu berücksichtigen. § 4 ist anzuwenden.
+(4) Die materiell-rechtlichen Voraussetzungen für das Vorliegen der Eigenschaft als Arbeitnehmer oder Arbeitnehmerin und als freier Dienstnehmer oder als freie Dienstnehmerin nach § 4 Abs. 4 ASVG sowie für die abgabenrechtliche Beurteilung bleiben unberührt. Eine Widerlegung der Vermutung nach Abs. 1 kann insbesondere durch den Beweis der Voraussetzungen des § 4 Abs 4 ASVG erfolgen.
+(5) Die Vermutung nach Abs. 1 gilt nicht im gerichtlichen Strafverfahren.
+3. Hauptstück
+Melde- und Informationsverpflichtungen von Plattformen und Vermittlern
+Meldung der Plattformarbeit
+§ 6.
+(1) Plattformen und Vermittler haben Plattformarbeit, die im Inland über eine Plattform allein oder über einen Vermittler geleistet wird, der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz im Wege der Buchhaltungsagentur des Bundes zu melden. Die Meldung ist der Buchhaltungsagentur des Bundes elektronisch in einem leicht verarbeitbaren Format zu übermitteln. Die Meldung einer Plattform hat die Angaben nach Z 1 und 3 bis 7, die Meldung eines Vermittlers die Angaben nach Z 2 und 3 bis 7 zu enthalten. Angaben nach Z 5 und 6 müssen nur auf Anfrage gemeldet werden:
+1.
+Name und Anschrift der Plattform und des Vermittlers, mit dem die Plattform in einem Vertragsverhältnis steht;
+2.
+Name und Anschrift des Vermittlers und der Plattform, mit der der Vermittler in einem Vertragsverhältnis steht;
+3.
+Anzahl der Personen, die Plattformarbeit leisten, aufgeschlüsselt nach dem Umfang ihrer Tätigkeit sowie ihrem Vertrags- oder Beschäftigungsstatus;
+4.
+zu verrichtende Tätigkeit und Beschäftigungsstatus;
+5.
+durchschnittliche Dauer der Tätigkeit und durchschnittliche wöchentliche Zahl der geleisteten Stunden pro Person;
+6.
+durchschnittliches Entgelt pro Stunde der geleisteten Tätigkeit;
+7.
+für die Vertragsverhältnisse geltende allgemeine Bedingungen.
+(2) Die Erstmeldung ist von Plattformen und Vermittlern innerhalb von sechs Monaten ab Aufnahme der Erwerbstätigkeit oder ab Inkrafttreten dieses Bundesgesetzes zu erstatten.
+(3) In Folgemeldungen sind die Angaben in Abs. 1 zu aktualisieren, indem
+1.
+eine inhaltliche Änderung zur Angabe nach Abs. 1 Z 7 unmittelbar nach der Änderung und
+2.
+eine Änderung zu einer der Angaben nach Abs. 1 Z 1 bis 6 spätestens nach Ablauf von sechs Monaten nach der vorangegangenen Meldung
+zu melden ist.
+(4) Abweichend von Abs. 3 können Plattformen und Vermittler mit weniger als 250 Arbeitnehmerinnen und Arbeitnehmern Folgemeldungen für einen Zeitraum von einem Jahr ab der vorangegangenen Meldung abgeben.
+(5) Plattformen und Vermittler haben die in § 3 Z 6 bestimmte Vertretung über die Angaben in Abs. 1 Z 1 bis 4 und 7, über die Angaben in Abs. 1 Z 5 und 6 verpflichtend nur auf Anfrage, spätestens 14 Tage nach den in den Abs. 2 bis 4 bestimmten Zeitpunkten zu informieren. Eine jeweilige Übermittlung der nach Abs. 1 bis 4 abgegebenen Meldungen an die Vertretung gilt als Erfüllung der Informationsverpflichtung nach diesem Absatz. Die Vertretung gemäß § 3 Z 6 kann die Plattform oder den Vermittler um zusätzliche Klarstellungen und Einzelheiten zu den Angaben einer Erst- oder Folgemeldung, einschließlich um Einzelheiten zum Arbeitsvertrag, ersuchen. Die Plattform oder der Vermittler hat ein solches Ersuchen unverzüglich begründet zu beantworten.
+(6) Die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz und die in § 3 Z 6 bestimmte Vertretung sind berechtigt, die meldende Plattform oder den meldenden Vermittler um zusätzliche Klarstellungen und Einzelheiten zu den gemeldeten Angaben zu ersuchen, einschließlich um Einzelheiten zum Arbeitsvertrag. Die ersuchte Plattform oder der ersuchte Vermittler hat ein solches Ersuchen unverzüglich begründet zu beantworten.
+(7) Die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat Meldungen nach den Abs. 2 bis 4 zur Unterstützung bei der Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes an die in § 30 Z 1 bis 5 und 7 genannten Behörden und Stellen weiterzuleiten. Diese sind berechtigt, ein Ersuchen um zusätzliche Klarstellungen und Einzelheiten zu den gemeldeten Angaben im Weg der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz an die meldende Plattform oder an den meldenden Vermittler zu stellen. Abs. 6 zweiter Satz ist anzuwenden. Die Antwort ist von der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz an die ersuchende Behörde oder Stelle zu übermitteln.
+(8) Zur Entgegennahme und weiteren Verarbeitung der Meldungen nach Abs. 1 bis 4 sowie zur Durchführung der nach den Abs. 6 und 7 wahrzunehmenden Aufgaben hat die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz die Buchhaltungsagentur des Bundes zu beauftragen. Zur Festlegung der Aufgabendurchführung im Einzelnen ist ein Vertrag abzuschließen. § 4 Abs. 1 und 2 sowie § 24 des Buchhaltungsagenturgesetzes, BGBl. I Nr. 37/2004, sind anzuwenden.
+Information über die Nutzung automatisierter Systeme
+§ 7.
+(1) Unbeschadet des Art. 13 Abs. 2 lit. f und Art. 14 Abs. 2 lit. g DSGVO haben Plattformen und Vermittler über die folgenden Merkmale der Nutzung automatisierter Systeme Informationen in transparenter, verständlicher und leicht zugänglicher Form und in klarer und einfacher Sprache in einem schriftlichen, gegebenenfalls elektronischen Dokument zur Verfügung zu stellen:
+1.
+im Fall der Nutzung automatisierter Beobachtungssysteme:
+a)
+über die Tatsache, dass solche Systeme in Betrieb sind oder gerade eingeführt werden,
+b)
+über die Kategorien von Daten und Tätigkeiten, die von solchen Systemen kontrolliert, beobachtet oder bewertet werden, einschließlich der Bewertung durch den Dienstleistungsempfänger,
+c)
+über das Ziel der Beobachtung und die Art und Weise, wie das System diese Beobachtung durchführen soll,
+d)
+über die Empfänger oder Kategorien von Empfängern der durch solche Systeme verarbeiteten personenbezogenen Daten und jede Übermittlung oder Übertragung solcher personenbezogener Daten, auch innerhalb einer Unternehmensgruppe;
+2.
+im Fall der Nutzung automatisierter Entscheidungssysteme:
+a)
+über die Tatsache, dass solche Systeme in Betrieb sind oder gerade eingeführt werden,
+b)
+über die Kategorien von Entscheidungen, die von solchen Systemen getroffen oder unterstützt werden, einschließlich der Entscheidungen, die sich in irgendeiner Weise auf Personen, die Plattformarbeit leisten, auswirken,
+c)
+über die Kategorien von Daten und die wichtigsten Parameter, die diese Systeme berücksichtigen, und die relative Bedeutung dieser Parameter bei der automatisierten Entscheidungsfindung, einschließlich der Art und Weise, wie die personenbezogenen Daten oder das Verhalten der Person, die Plattformarbeit leistet, die Entscheidungen beeinflussen,
+d)
+über die Gründe für Entscheidungen in Bezug auf die Beschränkung, Aussetzung oder Beendigung des Kontos einer Person, die Plattformarbeit leistet, die Verweigerung der Bezahlung für von ihr geleistete Arbeit sowie für Entscheidungen in Bezug auf ihren vertraglichen Status oder für jede Entscheidung mit gleichwertiger oder nachteiliger Wirkung.
+(2) Die Informationen gemäß Abs. 1 sind zur Verfügung zu stellen:
+1.
+den Personen, die Plattformarbeit leisten, über automatisierte Systeme und Merkmale, die sich direkt auf sie und gegebenenfalls auf ihre Arbeitsbedingungen auswirken,
+a)
+rechtzeitig zur vorherigen Einstellung auf ihre Arbeitsbedingungen, spätestens jedoch am ersten Arbeitstag,
+b)
+vor der Einführung von Änderungen, die sich auf die Arbeitsbedingungen, die Arbeitsorganisation oder die Beobachtung der Arbeitsleistung auswirken, und
+c)
+jederzeit auf Anfrage;
+2.
+den Plattformarbeit leistenden Personen auf Anfrage in umfassender und detaillierter Form auch in Bezug auf alle relevanten Systeme und ihre Merkmale;
+3.
+den Personen, die sich in einem Einstellungs- oder Auswahlverfahren befinden, zur vorherigen Einstellung auf ihre Arbeitsbedingungen rechtzeitig vor Beginn dieses Verfahrens, verpflichtend jedoch nur Informationen über die automatisierten Beobachtungs- oder Entscheidungssysteme, die in diesem Verfahren zur Anwendung kommen;
+4.
+der Vertretung gemäß § 3 Z 6 lit. b in umfassender und detaillierter Form über alle relevanten Systeme und ihre Merkmale
+a)
+vor der Anwendung dieser Systeme und
+b)
+aus den in Z 1 lit. b und c genannten Anlässen;
+5.
+der Vertretung gemäß § 3 Z 6 lit. a aus den in Z 1 lit. a und b genannten Anlässen, verpflichtend jedoch nur Informationen mit Bezug zur Verarbeitung personenbezogener Daten;
+6.
+der Datenschutzbehörde;
+7.
+einer der in § 30 Z 1 bis 6 und 8 genannten Behörden und Stellen auf deren Ersuchen.
+Informationen über die Bewertung automatisierter Systeme
+§ 8.
+Informationen über die Bewertung automatisierter Systeme gemäß § 10 Abs. 5 sind von Plattformen und Vermittlern zur Verfügung zu stellen:
+1.
+den Personen, die Plattformarbeit leisten;
+2.
+der Vertretung gemäß § 3 Z 6 lit. b;
+3.
+der Vertretung gemäß § 3 Z 6 lit. a, verpflichtend jedoch nur Informationen mit Bezug zur Verarbeitung personenbezogener Daten;
+4.
+der Datenschutzbehörde;
+5.
+einer der in § 30 Z 1 bis 6 und 8 genannten Behörden und Stellen auf deren Ersuchen.
+4. Hauptstück
+Einsatz algorithmischer Systeme – Beaufsichtigung, Bewertung und Überprüfung
+Geltung für Plattformen und Vermittler
+§ 9.
+Die in diesem Hauptstück Plattformen auferlegten Verpflichtungen gelten auch für Vermittler, die automatisierte Systeme einsetzen.
+Beaufsichtigung und Bewertung automatisierter Beobachtungs- und Entscheidungssysteme
+§ 10.
+(1) Automatisierte Systeme sind von Plattformen einer Beaufsichtigung und regelmäßigen Bewertung zu unterziehen. Durch die Beaufsichtigung und Bewertung ist zu ermitteln und festzustellen, wie sich die von automatisierten Systemen getroffenen oder unterstützten Entscheidungen auf Plattformarbeit leistende Personen, auf ihre Arbeitsbedingungen und auf ihre Gleichbehandlung am Arbeitsplatz auswirken. Die Bewertung ist regelmäßig, mindestens jedoch alle zwei Jahre, durchzuführen.
+(2) In die regelmäßige Bewertung ist die Vertretung gemäß § 3 Z 6 lit. b einzubeziehen.
+(3) Plattformen haben zur wirksamen Beaufsichtigung und Bewertung nach Abs. 1 für eine ausreichende personelle Ausstattung und dafür zu sorgen, dass Personen, die mit der Beaufsichtigung oder Bewertung betraut werden, über die erforderliche Befähigung, über Schulungen und Befugnisse verfügen, einschließlich über die Befugnis zur Aufhebung automatisierter Entscheidungen.
+(4) Wird bei der Beaufsichtigung und Bewertung nach Abs. 1
+1.
+ein hohes Risiko der Diskriminierung am Arbeitsplatz ermittelt oder
+2.
+festgestellt, dass einzelne von automatisierten Systemen getroffene oder unterstützte Entscheidungen die Rechte einer Plattformarbeit leistenden Person verletzt haben,
+so hat die Plattform die erforderlichen Maßnahmen zur Abhilfe zu treffen, einschließlich der Änderung des automatisierten Systems oder der Einstellung seiner Nutzung, um solche Entscheidungen in Zukunft zu vermeiden.
+(5) Die Ergebnisse der Beaufsichtigung und der Bewertung nach Abs. 1 und die Maßnahmen zur Abhilfe nach Abs. 4 sind in Informationen zusammen zu führen.
+Überprüfung von automatisiert getroffenen oder unterstützten Entscheidungen durch Menschen
+§ 11.
+(1) Jede Entscheidung über die Beschränkung, Aussetzung oder Beendigung des Vertragsverhältnisses oder des Kontos einer Plattformarbeit leistenden Person oder mit gleichwertigen nachteiligen Auswirkungen ist von einem Menschen zu treffen.
+(2) Plattformen und Vermittler sind verpflichtet, Plattformarbeit leistenden Personen auf deren Verlangen jede von einem automatisierten Entscheidungssystem getroffene oder unterstützte Entscheidung unverzüglich mündlich oder schriftlich zu erklären. Die Erklärung ist in transparenter und verständlicher Form und in klarer und einfacher Sprache bereitzustellen.
+(3) Plattformen haben innerhalb von drei Monaten ab Inkrafttreten dieses Bundesgesetzes eine Kontaktperson zu benennen, die Plattformarbeit leistenden Personen bekannt und zugänglich ist und mit der sie die Tatsachen, Umstände und Gründe, die zu einer von einem automatisierten Entscheidungssystem getroffenen oder unterstützten Entscheidung geführt haben, erörtern und klären können. Die Plattform hat dafür zu sorgen, dass die Kontaktperson über die für die Ausübung dieser Funktion erforderliche Befähigung, Schulung und Befugnis verfügt. Nach ihrer Benennung ist die Kontaktperson allen Plattformarbeit leistenden Personen unverzüglich bekannt zu geben.
+(4) Plattformen haben Plattformarbeit leistenden Personen unverzüglich, spätestens jedoch an dem Tag, an dem die Entscheidung wirksam wird, eine schriftliche Begründung zu übermitteln für jede von einem automatisierten Entscheidungssystem getroffene oder unterstützte Entscheidung über die Beschränkung, Aussetzung oder Beendigung des Kontos der Plattformarbeit leistenden Person, über die Verweigerung der Bezahlung für die von dieser Person geleistete Arbeit, den vertraglichen Status dieser Person, für jede Entscheidung mit ähnlicher Wirkung oder eine sonstige Entscheidung, die sich auf wesentliche Aspekte des Arbeits- oder sonstigen Vertragsverhältnisses auswirkt.
+(5) Eine von einer Entscheidung nach Abs. 4 betroffene Plattformarbeit leistende Person und mit ihrer Zustimmung ihre Vertretung gemäß § 3 Z 6 können von der Plattform eine Überprüfung der Entscheidung verlangen. Ein Ersuchen um Überprüfung ist unverzüglich, spätestens jedoch innerhalb von zwei Wochen nach Eingang zu beantworten. Die Antwort muss hinreichend genau und angemessen begründet sein und ist in einem schriftlichen Dokument, das auch elektronisch sein kann, zu übermitteln. Der Vertretung gemäß § 3 Z 6 lit. a ist die Antwort nur dann verpflichtend zu übermitteln, wenn die Entscheidung auch einen Bezug zur Verarbeitung personenbezogener Daten aufweist.
+(6) Verstößt eine von einem automatisierten Entscheidungssystem getroffene oder unterstützte Entscheidung gegen die Rechte einer Plattformarbeit leistenden Person, hat die Plattform diese Entscheidung unverzüglich, spätestens jedoch innerhalb von zwei Wochen nach Annahme der Entscheidung, zu berichtigen. Ist eine solche Berichtigung nicht möglich, hat die Plattform die Plattformarbeit leistende Person für den entstandenen Schaden angemessen zu entschädigen. Die Plattform hat die erforderlichen Maßnahmen zu treffen, einschließlich der Änderung des automatisierten Systems oder der Einstellung seiner Nutzung, um solche Entscheidungen in Zukunft zu vermeiden.
+(7) Die Aussetzung oder Beendigung eines Kontos kann ausnahmsweise automatisiert und ohne Einhaltung der Bestimmungen der Absätze 2 und 4 erfolgen, wenn der alleinige Grund für die Aussetzung oder Beendigung der Ablauf der Geltungsdauer einer behördlichen Bewilligung, Berechtigung oder Bescheinigung einer Befähigung ist, ohne die die Plattformarbeit nicht rechtmäßig fortgeführt werden kann, und wenn die Plattform oder der Vermittler vor dem Ablauf der Geltungsdauer auf diesen Umstand und die Möglichkeiten seiner Behebung nachhaltig aufmerksam machte.
+(8) Die Abs. 1 bis 6 gelten nicht für Personen, die Plattformarbeit leisten und auch gewerbliche Nutzer im Sinne des Art. 2 Z 1 der Verordnung (EU) 2019/1150 zur Förderung von Fairness und Transparenz für gewerbliche Nutzer von Online-Vermittlungsdiensten, ABl. L 186 vom 11.07.2019 S. 57, sind.
+5. Hauptstück
+Datenschutzrechtliche Bestimmungen
+Verarbeitung personenbezogener Daten
+§ 12.
+(1) Plattformen sind unbeschadet rechtmäßiger Verarbeitung personenbezogener Daten aufgrund der DSGVO oder anderer bundesgesetzlicher Vorschriften berechtigt,
+1.
+personenbezogene Daten mittels automatisierter Beobachtungs- oder Entscheidungssysteme zu verarbeiten, soweit die Einhaltung der Bestimmungen der §§ 10 und 11 gewährleistet ist und personenbezogene Daten nicht in eine der in § 14 Abs. 1 genannten Kategorien fallen;
+2.
+zur Erfüllung der Meldepflicht gemäß § 6 Abs. 1 Z 2 und der Informationspflicht gemäß § 6 Abs. 5 personenbezogene Daten von Vermittlern, mit denen sie in einem Vertragsverhältnis stehen, zu verarbeiten.
+(2) Vermittler sind unbeschadet rechtmäßiger Verarbeitung personenbezogener Daten aufgrund der DSGVO oder anderer bundesgesetzlicher Vorschriften berechtigt, zur Erfüllung der Meldepflicht gemäß § 6 Abs. 1 Z 1 und der Informationspflicht gemäß § 6 Abs. 5 personenbezogene Daten von Plattformen, mit denen sie in einem Vertragsverhältnis stehen, zu verarbeiten. Für Vermittler, die automatisierte Systeme einsetzen, gilt Abs. 1 Z 1.
+(3) Die in § 30 genannten Behörden und Stellen sind für die Zwecke dieses Bundesgesetzes (§ 1), insbesondere zur Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes, zur Verarbeitung der Meldungen nach § 6 Abs. 1 bis 4, 6 und 7, zur Erfüllung der in den §§ 30 und 31 aufgezählten Aufgaben und zur Zusammenarbeit mit anderen Behörden und Stellen im Sinne der §§ 32 und 33 ermächtigt, personenbezogene Daten zu verarbeiten. Für die Verarbeitung personenbezogener Daten durch die Datenschutzbehörde gelten darüber hinaus die §§ 34 bis 36. Zu diesen Zwecken dürfen Behörden und Stellen die Daten insbesondere folgender Datenarten verarbeiten:
+1.
+Vor- und Familiennamen einer natürlichen Person und Name des Unternehmens;
+2.
+Geburtsdatum;
+3.
+Geschlecht;
+4.
+Sozialversicherungsnummer;
+5.
+Anschrift des (Wohn)Sitzes;
+6.
+Telefonnummer;
+7.
+E-Mail-Adresse.
+(4) Die in § 3 Z 6 genannten Vertretungen sind zur Wahrnehmung der Rechte der Vertretung nach dem siebten Hauptstück und unbeschadet rechtmäßiger Verarbeitung personenbezogener Daten aufgrund der DSGVO oder anderer bundesgesetzlicher Vorschriften ermächtigt, personenbezogene Daten, die ihnen im Zusammenhang mit Meldungen nach § 6 Abs. 1 bis 4 und 5 übermittelt wurden, zu verarbeiten. Zur Wahrnehmung der Rechte der Vertretung dürfen die in § 3 Z 6 genannten Vertretungen Daten einer zu vertretenden Person insbesondere folgender Datenarten verarbeiten:
+1.
+Vor- und Familiennamen einer natürlichen Person und Name des Unternehmens, mit dem die Person in Vertragsbeziehung steht
+2.
+Geburtsdatum;
+3.
+Geschlecht;
+4.
+Sozialversicherungsnummer;
+5.
+Anschrift des (Wohn)Sitzes;
+6.
+Telefonnummer;
+7.
+E-Mail-Adresse.
+(5) Die in § 23 Abs. 2 genannten Vertretungen sind unbeschadet rechtmäßiger Verarbeitung personenbezogener Daten aufgrund der DSGVO oder anderer bundesgesetzlicher Vorschriften zur Verarbeitung personenbezogener Daten einzelner oder mehrerer Plattformarbeit leistender Personen insoweit ermächtigt, als sie die personenbezogenen Daten einzelner oder mehrerer Plattformarbeit leistender Personen zur Wahrnehmung der Rechte der Vertretung nach dem siebten Hauptstück benötigen. Zu diesem Zweck dürfen die in § 23 Abs. 2 genannten Vertretungen Daten insbesondere folgender Datenarten verarbeiten:
+1.
+Vor- und Familiennamen einer natürlichen Person und Name des Unternehmens, mit dem die Person in Vertragsbeziehung steht;
+2.
+Geburtsdatum;
+3.
+Geschlecht;
+4.
+Sozialversicherungsnummer;
+5.
+Anschrift des (Wohn)Sitzes;
+6.
+Telefonnummer;
+7.
+E-Mail-Adresse.
+(6) Personenbezogene Daten sind von einer oder einem Verantwortlichen drei Jahre ab der Beendigung des Vertragsverhältnisses mit der Person, die Plattformarbeit leistet, aufzubewahren. Über drei Jahre hinaus sind personenbezogene Daten für einen Zeitraum aufzubewahren,
+1.
+in dem sie zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen in einem bereits eingeleiteten oder bevorstehenden verwaltungsbehördlichen oder gerichtlichen Verfahren benötigt werden oder
+2.
+soweit in anderen Bundesgesetzen vorgesehene Aufbewahrungsfristen länger sind.
+Nach Entfall der Aufbewahrungspflicht sind personenbezogene Daten zu löschen.
+Verantwortliche und Auftragsverarbeiter
+§ 13.
+(1) Für die Datenverarbeitung Verantwortliche im Sinne des Art. 4 Z 7 DSGVO sind
+1.
+die Plattform hinsichtlich der personenbezogenen Daten, die sie entsprechend § 12 Abs. 1 verarbeitet;
+2.
+der Vermittler hinsichtlich der personenbezogenen Daten, die er entsprechend § 12 Abs. 2 verarbeitet;
+3.
+die in § 30 genannten Behörden und Stellen hinsichtlich der personenbezogenen Daten, die sie im Rahmen der Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes verarbeiten (§ 12 Abs. 3);
+4.
+die Interessenvertretung der selbstständig oder freiberuflich Erwerbstätigen, die gesetzliche Interessenvertretung der Arbeitnehmerinnen und Arbeitnehmer, die freiwillige Berufsvereinigung der Arbeitnehmer und der im Betrieb der Plattform oder des Vermittlers eingerichtete Betriebsrat hinsichtlich der personenbezogenen Daten der jeweils von ihnen zu vertretenden Plattformarbeit leistenden Personen (§ 3 Z 6 in Verbindung mit § 12 Abs. 4 und 5).
+(2) Im Rahmen der Durchführung der Aufgaben entsprechend § 6 Abs. 8 ist die Buchhaltungsagentur des Bundes hinsichtlich der von ihr verarbeiteten Daten gesetzliche Auftragsverarbeiterin im Sinne des Art. 4 Z 8 DSGVO. Sie ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
+Verbot der Verarbeitung personenbezogener Daten mittels automatisierter Beobachtungs- oder Entscheidungssysteme
+§ 14.
+(1) Unbeschadet der Regelungen des Art. 9 DSGVO ist es Plattformen und Vermittlern verboten, mittels automatisierter Beobachtungs- oder Entscheidungssysteme
+1.
+personenbezogene Daten über den emotionalen oder psychischen Zustand einer Plattformarbeit leistenden Person zu verarbeiten;
+2.
+personenbezogene Daten über private Gespräche zu verarbeiten, einschließlich des Austauschs mit anderen Personen, die Plattformarbeit leisten, und den Vertreterinnen und Vertretern der Personen, die Plattformarbeit leisten;
+3.
+personenbezogene Daten einer Plattformarbeit leistenden Person zu erheben, während diese Person die Plattformarbeit nicht ausführt oder nicht anbietet;
+4.
+personenbezogene Daten zur Vorhersage der Ausübung von Grundrechten gemäß der Charta der Grundrechte der Europäischen Union, einschließlich der Vereinigungsfreiheit, dem Recht auf Kollektivverhandlungen und Kollektivmaßnahmen oder dem Recht auf Unterrichtung und Anhörung zu verarbeiten;
+5.
+personenbezogene Daten zu verarbeiten, um Schlüsse zu ziehen in Bezug auf ethnische Zugehörigkeit oder Herkunft, Migrationsstatus, politische Ansichten, religiöse oder weltanschauliche Überzeugungen, auf eine Behinderung, den Gesundheitszustand, einschließlich chronischer Krankheiten oder einer Infektion mit HIV, auf den emotionalen oder psychischen Zustand, die Mitgliedschaft in einer Gewerkschaft, das Sexualleben oder die sexuelle Orientierung;
+6.
+biometrische Daten im Sinne des Art. 4 Z 14 DSGVO einer Plattformarbeit leistenden Person zu verarbeiten, um die Identität dieser Person festzustellen, indem diese Daten mit den in einer Datenbank gespeicherten biometrischen Daten von natürlichen Personen abgeglichen werden.
+(2) Abs. 1 gilt für die Verarbeitung personenbezogener Daten aller Plattformarbeit leistender Personen ab Beginn des Einstellungs- oder Auswahlverfahrens.
+(3) Abs. 1 und 2 gilt für die Verarbeitung personenbezogener Daten durch jegliches, über § 3 Z 9 hinausgehende automatisierte System auch dann, wenn sich die vom automatisierten System unterstützte oder getroffene Entscheidung in irgendeiner Weise auf eine Plattformarbeit leistende Person auswirkt.
+Datenschutz-Folgenabschätzung
+§ 15.
+Plattformen und Vermittler haben im Fall der Verarbeitung personenbezogener Daten mittels eines automatisierten Beobachtungs- oder Entscheidungssystems vor dessen Einsatz eine Datenschutz-Folgenabschätzung durchzuführen. Eine solche Verarbeitung gilt als Verfahren, das voraussichtlich ein hohes Risiko für die Rechte und Freiheiten natürlicher Personen im Sinne des Art. 35 Abs. 1 DSGVO zur Folge hat. Bei der Durchführung der Datenschutz-Folgenabschätzung ist der Standpunkt der Plattformarbeit leistenden Personen und der Vertretung gemäß § 3 Z 6 einzuholen. Die Datenschutz-Folgenabschätzung ist der Vertretung gemäß § 3 Z 6 zur Verfügung zu stellen. Sonstige Verpflichtungen zur Durchführung einer Datenschutz-Folgenabschätzung nach der DSGVO und anderer bundesgesetzlicher Vorschriften bleiben unberührt.
+Recht auf Datenübertragbarkeit
+§ 16.
+(1) Personen, die Plattformarbeit leisten, haben das Recht auf Übertragung der personenbezogenen Daten, die durch ihre Arbeit im Rahmen eines automatisierten Beobachtungs- oder Entscheidungssystems einer Plattform oder eines Vermittlers generiert werden. Das Recht auf Datenübertragung schließt Bewertungen und Beurteilungen ein. Es besteht insoweit nicht, als seine Ausübung die Rechte Dritter, insbesondere der Empfängerin oder des Empfängers der Dienstleistung, beeinträchtigen würde.
+(2) Die Plattform oder der Vermittler haben Plattformarbeit leistenden Personen unentgeltlich die wirksame Ausübung des in Abs. 1 und Art. 20 DSGVO bestimmten Rechts auf Datenübertragung zu erleichtern. Auf Verlangen der Plattformarbeit leistenden Person hat die Plattform oder der Vermittler die von diesem Recht umfassten personenbezogenen Daten direkt an einen Dritten zu übermitteln.
+6. Hauptstück
+Benachteiligungsverbote, Kündigungsschutz und sonstige Rechtsdurchsetzung
+Benachteiligungsverbot
+§ 17.
+(1) Plattformarbeit leistende Personen sowie Arbeitnehmerinnen und Arbeitnehmer, Funktionäre und Funktionärinnen der in § 3 Z 6 bestimmten Vertretung dürfen wegen einer Beschwerde bei der Plattform oder dem Vermittler oder weil sie ein Verfahren zur Einhaltung der sich aus diesem Bundesgesetz ergebenden Rechte veranlasst haben, nicht benachteiligt oder nachteiligen Folgen ausgesetzt werden.
+(2) Personen, die gemäß § 10 Abs. 3 mit den Aufgaben der Beaufsichtigung und Bewertung betraut sind, dürfen von der Plattform oder dem Vermittler wegen der Wahrnehmung dieser Aufgaben nicht gekündigt oder entlassen und nicht Maßnahmen gleicher Wirkung, Disziplinarmaßnahmen oder anderen Benachteiligungen ausgesetzt werden.
+Schutz vor rechtswidriger Beendigung des Vertrags mit einer Plattformarbeit leistenden Person
+§ 18.
+(1) Die Kündigung oder sonstige Beendigung des Vertrags mit einer Plattformarbeit leistenden Person sowie vergleichbare Maßnahmen wegen der Geltendmachung von Ansprüchen aufgrund dieses Bundesgesetzes können innerhalb einer Frist von zwei Wochen bei Gericht angefochten werden. Vorbereitungen zur Kündigung oder einer sonstigen Vertragsbeendigung wegen der Geltendmachung von Ansprüchen aufgrund dieses Bundesgesetzes sind unzulässig. Auf Verlangen der Plattformarbeit leistenden Person hat die Plattform oder der Vermittler unverzüglich schriftlich hinreichend genau bezeichnete Gründe für die Beendigung, vergleichbare Maßnahmen oder Vorbereitungen hierzu anzuführen.
+(2) Eine der in § 17 genannten Personen, die sich in einem gerichtlichen Verfahren darauf beruft, dass die Plattform oder der Vermittler aus einem der in § 17 angeführten Gründe das Vertragsverhältnis beendete oder eine vergleichbare Maßnahme setzte, hat diesen Zusammenhang glaubhaft zu machen. Der Zusammenhang ist nicht anzunehmen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, dass die Kündigung, Beendigung des Vertrags oder vergleichbare Maßnahme aus einem anderen als den in § 17 angeführten Gründen erfolgt ist. Dieser Grund ist von der Plattform oder dem Vermittler glaubhaft zu machen.
+Geltendmachung von Ansprüchen
+§ 19.
+Plattformarbeit leistende Personen können die ihnen aufgrund der Bestimmungen des § 7 Abs. 2 Z 1 und 2, § 17 Abs. 1 und § 21 zustehenden Ansprüche sowohl gegen die Plattform als auch gegen den Vermittler geltend machen.
+Offenlegung von Beweismitteln
+§ 20.
+(1) Die Gerichte und Verwaltungsbehörden sind in Verfahren zur Durchsetzung einer der Bestimmungen dieses Bundesgesetzes berechtigt, der Plattform oder dem Vermittler die Offenlegung aller relevanten Beweismittel aufzutragen, die sich in ihrer oder seiner Verfügungsgewalt befinden, einschließlich solcher Beweismittel, die vertrauliche Informationen enthalten, wenn die Offenlegung unter Berücksichtigung der berechtigten Interessen aller Parteien und der betroffenen Dritten verhältnismäßig ist.
+(2) Beinhaltet die Offenlegung von Beweismitteln nach Abs. 1 vertrauliche Informationen, sind wirksame Maßnahmen zu deren Schutz anzuordnen, insbesondere
+1.
+die Anordnung der Vorlage eines von vertraulichen Informationen bereinigten Auszugs eines Dokuments,
+2.
+der Ausschluss der Öffentlichkeit von der Verhandlung,
+3.
+bis auf die Parteien und ihre Vertreterinnen und Vertreter die Beschränkung des an der mündlichen Verhandlung teilnehmenden Personenkreises, der von den Beweismitteln Kenntnis erlangen darf, soweit dadurch nicht die Parteienrechte ungebührlich eingeschränkt werden, oder
+4.
+die Anweisung, dass eine Sachverständige oder ein Sachverständiger eine Zusammenfassung vorlegt, die keine vertraulichen Informationen enthält.
+Kommunikationskanal für Plattformarbeit leistende Personen
+§ 21.
+Plattformen und Vermittler haben über ihre digitale Infrastruktur oder über ähnlich wirksame Mittel den Plattformarbeit leistenden Personen zu ermöglichen, privat und sicher miteinander in Kontakt zu treten, miteinander zu kommunizieren, die Vertretung gemäß § 3 Z 6 zu kontaktieren und von dieser kontaktiert zu werden. Durch technische Vorkehrungen ist sicherzustellen, dass die Plattform und der Vermittler auf den Kommunikationskanal nicht zugreifen und die Kommunikation nicht beobachten können. Zugriff und Beobachtung sind Plattformen und Vermittlern verboten.
+7. Hauptstück
+Vertretung Plattformarbeit leistender Personen
+Klagslegitimation und Vertretung
+§ 22.
+(1) Sowohl Personen, die Plattformarbeit leisten, als auch mit jeweiliger Bevollmächtigung ihre Vertretung (§ 3 Z 6) sind berechtigt, Klage auf Feststellung des Bestehens eines Arbeitsverhältnisses mit der Plattform oder mit dem Vermittler zu erheben. Die Rechtsstreitigkeit über die Feststellungsklage ist Arbeitsrechtssache im Sinne des § 50 Abs. 1 Z 1 des Bundesgesetzes über die Arbeits- und Sozialgerichtsbarkeit (Arbeits- und Sozialgerichtsgesetz – ASGG), BGBl. Nr. 104/1985. Insbesondere ist § 58 ASGG anzuwenden.
+(2) Zur Durchsetzung der Ansprüche nach diesem Bundesgesetz ist die Vertretung (§ 3 Z 6) berechtigt, im Namen von Personen, die Plattformarbeit leisten, in gerichtlichen und verwaltungsbehördlichen Verfahren Verfahrenshandlungen vorzunehmen und diese Personen zu unterstützen. § 40 ASGG bleibt unberührt. Für die Durchsetzung von Ansprüchen nach dem fünften Hauptstück und sonstiger datenschutzrechtlicher Bestimmungen im Rahmen von Plattformarbeit gilt Art. 80 Abs. 1 DSGVO.
+Wahrnehmung der Vertretung durch freiwillige Berufsvereinigungen
+§ 23.
+(1) Sehen Bestimmungen dieses Bundesgesetzes die Einbeziehung einer in § 3 Z 6 bestimmten Vertretung oder die Übermittlung von Informationen an eine in § 3 Z 6 bestimmte Vertretung vor, sind die Plattform und der Vermittler zur Einbeziehung der zuständigen freiwilligen Berufsvereinigung oder zur Zurverfügungstellung von Informationen an diese nur hinsichtlich jener Plattformarbeit leistenden Personen verpflichtet, die ihre Mitgliedschaft zu dieser freiwilligen Berufsvereinigung gegenüber der Plattform oder dem Vermittler bekannt gegeben haben.
+(2) Um auch einer Vertretung im Sinne des § 3 Z 6, die der Plattform oder dem Vermittler nicht bekannt war oder bekannt sein musste, die Wahrnehmung der Vertretungsrechte zu ermöglichen, gilt Folgendes:
+1.
+Die freiwillige Berufsvereinigung, deren Mitglied die Plattformarbeit leistende Person ist, kann anhand der Anmeldung der Mitgliedschaft und aufgrund sonstiger ihr bekannt gewordener Tatsachen diejenigen Mitglieder ermitteln, die Plattformarbeit leisten.
+2.
+Die freiwillige Berufsvereinigung, deren Mitglied die Plattformarbeit leistende Person ist, kann der gesetzlichen Interessenvertretung den Namen und das Geburtsdatum der Plattformarbeit leistenden Person sowie den Namen und die Anschrift der Plattform und des Vermittlers bekannt geben.
+3.
+Die gesetzliche Interessenvertretung kann die freiwillige Berufsvereinigung von jeder Tatsache benachrichtigen, aufgrund derer die Wahrnehmung der Vertretung einer gemäß Z 2 bekannt gegebenen Person in den in § 24 und § 25 angeführten Angelegenheiten in Betracht kommt.
+Einbeziehung der Vertretung
+§ 24.
+In den folgenden Angelegenheiten haben die Plattform und der Vermittler die Vertretung gemäß § 3 Z 6 einzubeziehen, die Vertretung gemäß § 3 Z 6 lit. a hinsichtlich der Informationen in Z 2 und 3 verpflichtend jedoch nur, soweit sich die Information auf die Verarbeitung personenbezogener Daten bezieht:
+1.
+gemäß § 10 Abs. 2 bei der regelmäßigen Bewertung der Auswirkungen automatisierter Systeme;
+2.
+gemäß § 11 Abs. 5 beim Ersuchen um Überprüfung einer von einem automatisierten Entscheidungssystem getroffenen oder unterstützten Entscheidung;
+3.
+gemäß § 15 dritter Satz bei der Durchführung einer Datenschutz-Folgenabschätzung;
+4.
+gemäß § 21 erster Satz durch die Ermöglichung einer Kommunikation zwischen der Plattformarbeit leistenden Person und der Vertretung.
+Zurverfügungstellung von Informationen
+§ 25.
+Die Plattform und der Vermittler haben die Vertretung gemäß § 3 Z 6 über Folgendes zu informieren, die Vertretung gemäß § 3 Z 6 lit. a hinsichtlich der Informationen in Z 2 und 3 verpflichtend jedoch nur, soweit sich die Information auf die Verarbeitung personenbezogener Daten bezieht:
+1.
+die Inhalte der Meldung (§ 6 Abs. 5)
+2.
+die Information über verwendete automatisierte Systeme (§ 7 Abs. 2 Z 4 und 5),
+3.
+die Bewertung der Auswirkungen automatisierter Systeme (§ 8 Z 2 und 3) und
+4.
+die Datenschutz-Folgenabschätzung (§ 15).
+Beistellung von Sacherfordernissen, Kostentragung
+§ 26.
+(1) Die Plattform und der Vermittler sind verpflichtet, dem Betriebsrat gemäß § 72 Arbeitsverfassungsgesetz (ArbVG), BGBl. Nr. 22/1974, Sacherfordernisse unentgeltlich zur Verfügung zu stellen.
+(2) Die Vertretung gemäß § 3 Z 6 lit. b kann sich in Fragen der Einführung, Nutzung oder wesentlichen Änderung der Nutzung automatisierter Beobachtungs- oder Entscheidungssysteme von einer oder einem Sachverständigen ihrer Wahl unterstützen lassen, sofern dies zur ordnungsgemäßen Erfüllung ihrer Aufgaben erforderlich ist. Plattformen und Vermittler, die mehr als 250 Arbeitnehmerinnen und Arbeitnehmer im Inland beschäftigen, haben die Kosten für eine Sachverständige oder einen Sachverständigen, sofern sie verhältnismäßig sind, zu tragen.
+8. Hauptstück
+Informationen für die Öffentlichkeit, Leitlinien und Schulungen
+Informationen über Vorschriften zur Plattformarbeit
+§ 27.
+Die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat in Zusammenarbeit mit dem Bundesminister für Finanzen
+1.
+der Öffentlichkeit klare und verständliche Informationen, die auch Menschen mit Behinderungen leicht zugänglich sind, über die Bestimmungen dieses Bundesgesetzes und sonstige mit diesen Bestimmungen in inhaltlichem Zusammenhang stehende Vorschriften und
+2.
+Plattformen, Vermittlern, Personen, die Plattformarbeit leisten, den gesetzlichen Interessenvertretungen und freiwilligen kollektivvertragsfähigen Berufsvereinigungen über Z 1 hinaus Leitlinien einschließlich Empfehlungen zur Anwendung der Vermutung und zu ihrer Widerlegung (§ 5)
+zur Verfügung zu stellen. Vor Erstellung der Leitlinien nach Z 2 sind die in § 3 Z 6 genannten Vertretungen anzuhören.
+Leitlinien für Behörden und Stellen
+§ 28.
+Die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat in Zusammenarbeit mit dem Bundesminister für Finanzen unter Bedachtnahme auf die Unabhängigkeit der Datenschutzbehörde Leitlinien und geeignete Verfahren zur Zusammenarbeit zwischen den in § 30 Z 1 bis 8 angeführten Behörden und Stellen zu entwickeln, insbesondere mit dem Ziel der proaktiven Ermittlung, Erfassung und Durchsetzung des zutreffenden Beschäftigungsstatus entsprechend § 4.
+Vermittlung von Fachkenntnissen in Behörden und Stellen
+§ 29.
+Die in § 30 Z 1 bis 8 angeführten Behörden und Stellen haben für geeignete Schulungen der mit der Überwachung der Einhaltung dieses Bundesgesetzes betrauten Bediensteten zu sorgen und sicherzustellen, dass Bedienstete über Fachkenntnisse im Bereich des algorithmischen Managements verfügen.
+9. Hauptstück
+Behörden – Zuständigkeit und Zusammenarbeit
+1. Abschnitt
+Allgemeine Bestimmungen
+Behörden und Stellen und deren Zuständigkeiten
+§ 30.
+Die folgenden Behörden und Stellen haben im Rahmen ihrer Zuständigkeit die Einhaltung dieses Bundesgesetzes zu überwachen:
+1.
+die Arbeitsinspektion bei Wahrnehmung ihrer Aufgaben nach dem Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27/1993;
+2.
+die Österreichische Gesundheitskasse und die Sozialversicherungsanstalt der Selbständigen durch die Versicherungszuordnung aufgrund der Anmeldung zur Pflichtversicherung gemäß § 412d des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955;
+3.
+der Prüfdienst für Lohnabgaben und Beiträge durch die Durchführung der Sozialversicherungsprüfung gemäß § 41a ASVG in Verbindung mit § 4 des Bundesgesetzes über die Prüfung lohnabhängiger Abgaben und Beiträge (PLABG), BGBl. I Nr. 98/2018;
+4.
+die Österreichische Gesundheitskasse durch die Durchführung der Sozialversicherungsprüfung gemäß § 41a ASVG und die Kontrolle des zustehenden Entgelts gemäß den Bestimmungen des Lohn- und Sozialdumping-Bekämpfungsgesetzes, BGBl. I Nr. 44/2016;
+5.
+das Amt für Betrugsbekämpfung im Zuge von Amtshandlungen gemäß § 3 Z 2 lit i des Bundesgesetzes über die Schaffung eines Amtes für Betrugsbekämpfung (ABBG), BGBl. I Nr. 104/2019;
+6.
+die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz durch die Entgegennahme und weitere Verarbeitung der Meldungen nach § 6;
+7.
+die Datenschutzbehörde nach den Bestimmungen des zweiten Abschnittes;
+8.
+die örtliche zuständige Bezirksverwaltungsbehörde als Verwaltungsstrafbehörde für Übertretungen dieses Bundesgesetzes entsprechend § 37 Abs. 1.
+Amtswegigkeit
+§ 31.
+(1) Die in § 30 Z 1 bis 8 angeführten Behörden und Stellen haben im Rahmen ihrer Zuständigkeit Erhebungen und Kontrollen zu Plattformarbeit durchzuführen, insbesondere zu Plattformarbeit, zu der eine behördliche oder gerichtliche Feststellung eines Arbeitsverhältnisses bereits vorliegt.
+(2) Die in § 30 Z 1 bis 8 angeführten Behörden und Stellen haben Anzeichen, dass die ihnen bekanntgegebene Information über ein Vertragsverhältnis einer Plattformarbeit leistenden Person zu einer Plattform oder einem Vermittler dem tatsächlichen Beschäftigungsstatus dieser Person nicht entspricht, aus eigenem nachzugehen und von Amts wegen den Beschäftigungsstatus entsprechend den §§ 4 und 5 zu bestimmen.
+(3) Ein Gericht, dessen rechtskräftige Entscheidung Feststellungen zum Beschäftigungsstatus einer Plattformarbeit leistenden Person trifft, hat Angaben zum Beschäftigungsstatus zusammen mit dem Namen und der Anschrift der Plattform oder des Vermittlers und mit dem Namen und Geburtsdatum der Plattformarbeit leistenden Person den in § 30 genannten Behörden und Stellen zu übermitteln.
+(4) Erlangt eine der in § 30 Z. 1 bis 7 angeführten Behörden und Stellen Kenntnis davon, dass die Plattform oder der Vermittler zuungunsten einer Plattformarbeit leistenden Person Feststellungen zum Beschäftigungsstatus gemäß Abs. 3 nicht beachtet, hat sie der zuständigen Bezirksverwaltungsbehörde Anzeige zu erstatten. Die örtliche zuständige Bezirksverwaltungsbehörde, die selbst Kenntnis davon erlangt, hat ein Verwaltungsstrafverfahren einzuleiten.
+Zusammenarbeit der Behörden und Stellen im Inland
+§ 32.
+Unbeschadet sonstiger bundesgesetzlicher Vorschriften über die Zusammenarbeit und gegenseitige Amtshilfe und unbeschadet des § 31 haben die in § 30 Z 1 bis 8 angeführten Behörden und Stellen zur Wahrnehmung der Aufgaben nach diesem Bundesgesetz einander Auskünfte zu erteilen, Amtshilfe und sonstige Unterstützung zu leisten. Wenn einer Behörde für die Anwendung dieses Bundesgesetzes relevante Tatsachen bekannt werden, die insbesondere den Schutz personenbezogener Daten, den rechtmäßigen Einsatz automatisierter Systeme oder das Vertragsverhältnis Plattformarbeit leistender Personen betreffen, hat sie eine andere dafür zuständige Behörde aus eigenem über diese Tatsachen zu informieren.
+Zusammenarbeit mit Behörden im Ausland
+§ 33.
+(1) Die in § 30 Z 1 bis 8 genannten Behörden und Stellen sind berechtigt, mit zuständigen Behörden anderer Staaten für die Zwecke dieses Bundesgesetzes zusammenzuarbeiten. Für die Zwecke dieses Bundesgesetzes sind sie berechtigt, zuständigen Behörden anderer Staaten Auskünfte zu erteilen, Informationen zur Verfügung zu stellen und Erfahrungen insbesondere mit der Anwendung der Vermutung nach § 5 und mit Auswirkungen automatisierter Systeme mitzuteilen. Die in § 30 Z 1 bis 8 genannten Behörden und Stellen sind zu einer ebensolchen Zusammenarbeit auf Initiative der Behörde eines anderen Staates verpflichtet.
+(2) Steht ein Sachverhalt im Geltungsbereich dieses Bundesgesetzes in Beziehung zu einem anderen Staat, sind die in § 30 Z 1 bis 8 genannten Behörden und Stellen berechtigt und verpflichtet, um Erhebungen, Kontrollen und sonstige Rechtshilfe zu ersuchen und Rechtshilfeersuchen zu entsprechen.
+2. Abschnitt
+Besondere Bestimmungen über die Datenschutzbehörde
+Zuständigkeit, Aufgaben und Befugnisse der Datenschutzbehörde
+§ 34.
+(1) Die Datenschutzbehörde ist zuständig für die Aufsicht über die Einhaltung und die Durchsetzung der Bestimmungen dieses Bundesgesetzes, soweit sie sich auf den Schutz bei der Verarbeitung personenbezogener Daten beziehen, insbesondere des vierten und fünften Hauptstücks, sowie als Verwaltungsstrafbehörde für Übertretungen dieses Bundesgesetzes entsprechend § 37 Abs. 3.
+(2) Die Datenschutzbehörde ist zuständig für die Entscheidung über die Beschwerde einer Person, die durch die Übertretung einer Bestimmung dieses Bundesgesetzes, insbesondere des vierten oder fünften Hauptstücks, im Schutz der diese Person betreffenden personenbezogenen Daten verletzt zu sein behauptet.
+(3) Für die von der Datenschutzbehörde wahrzunehmenden Aufgaben gilt Art. 57 DSGVO, für die Ausübung der Befugnisse der Datenschutzbehörde gelten Art. 58 DSGVO und § 22 des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999. Die Bestimmung des § 22 Abs. 3 DSG über die Beschränkung der Verwendung von Informationen und die Pflicht zur Geheimhaltung ist insoweit nicht anzuwenden, als die Geheimhaltung der Zusammenarbeit der Datenschutzbehörde mit den in § 30 Z 1 bis 6 und 8 genannten Behörden entgegensteht. Im Übrigen sind die Bestimmungen des Kapitels VI DSGVO anzuwenden.
+Zusammenarbeit mit anderen Behörden und Stellen
+§ 35.
+(1) Unbeschadet der Bestimmung des § 32 arbeiten die Datenschutzbehörde und die in § 30 Z 1 bis 6 und 8 genannten Behörden und Stellen im Rahmen ihrer jeweiligen Zuständigkeiten insbesondere zu Fragen der Auswirkungen automatisierter Systeme auf Personen, die Plattformarbeit leisten, zusammen. Zu diesem Zweck haben die Behörden und Stellen auf Ersuchen oder aus eigenem sachdienliche Informationen auszutauschen, einschließlich Informationen, die sie durch Erhebungen oder Kontrollen erhalten haben.
+(2) Für die Zusammenarbeit der Datenschutzbehörde mit der Aufsichtsbehörde eines anderen Staates in den in § 34 angeführten Angelegenheiten gilt Kapitel VII DSGVO. Im Übrigen gilt § 33.
+Verfahren über Beschwerden
+§ 36.
+(1) Für Beschwerden gemäß § 34 Abs. 2 gelten die §§ 24, 25 Abs. 1 bis 3 sowie § 28 DSG.
+(2) Über Beschwerden gegen Bescheide der Datenschutzbehörde in Angelegenheiten dieses Bundesgesetzes und über Beschwerden wegen Verletzung der Entscheidungspflicht in solchen Angelegenheiten entscheidet das Bundesverwaltungsgericht. § 27 Abs. 1 bis 4 DSG ist mit der Maßgabe anzuwenden, dass das Bundesverwaltungsgericht durch Senat nur dann entscheidet, wenn die gemäß § 37 Abs. 3 verhängte Geldbuße den Betrag von 600 Euro übersteigt. In allen anderen Fällen entscheidet das Bundesverwaltungsgericht durch einen Einzelrichter.
+10. Hauptstück
+Schlussbestimmungen
+Strafbestimmungen
+§ 37.
+(1) Wer
+1.
+entgegen § 6 Abs. 1 bis 4 die Meldung nicht rechtzeitig erstattet,
+2.
+entgegen § 6 Abs. 1 bis 4 die Meldung nicht vollständig oder mit unrichtigen Angaben erstattet;
+3.
+entgegen § 6 Abs. 5 die in § 3 Z 6 bestimmte Vertretung nicht, nicht vollständig oder unrichtig informiert;
+4.
+entgegen § 6 Abs. 6 oder 7 zweiter und dritter Satz das Ersuchen der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, einer in § 30 Z 1 bis 5 und 7 genannten Behörde oder Stelle oder der in § 3 Z 6 bestimmten Vertretung nicht, nicht vollständig oder mit unrichtigen Angaben beantwortet;
+5.
+entgegen § 21 die Einrichtung eines Kommunikationskanals unterlässt,
+6.
+entgegen § 21 die Verwendung eines Kommunikationskanals unmöglich macht oder erschwert oder auf Kontakte oder Kommunikation im Kommunikationskanal zugreift, sich hierzu auf andere Weise Zugang verschafft oder diese beobachtet oder
+7.
+im Sinne des § 31 Abs. 4 eine rechtskräftige gerichtliche Feststellung des Beschäftigungsstatus einer Plattformarbeit leistenden Person nicht beachtet,
+begeht eine Verwaltungsübertretung und ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall bis zu 40 000 Euro zu bestrafen.
+(2) Stellt eine in § 30 Z 2 bis 8 genannte Behörde eine Übertretung gem. Abs. 1 Z 2 bis 5 fest, so hat die Behörde die Plattform oder den Vermittler formlos schriftlich unter Angabe des festgestellten Sachverhaltes aufzufordern, innerhalb einer angemessenen Frist den den Rechtsvorschriften entsprechenden Zustand herzustellen, damit von der Erstattung einer Strafanzeige oder Einleitung eines Strafverfahrens abgesehen werden kann. Wird dieser Aufforderung nicht entsprochen, so ist Strafanzeige zu erstatten oder das Strafverfahren einzuleiten. Eine in § 30 Z 2 bis 7 genannte Behörde hat auch ohne vorausgehende Aufforderung Strafanzeige wegen Übertretung einer Rechtsvorschrift zu erstatten, wenn es sich um eine schwerwiegende Übertretung handelt. Die in § 30 Z 8 genannte Behörde hat auch ohne vorausgehende Aufforderung ein Strafverfahren einzuleiten, wenn es sich um eine schwerwiegende Übertretung handelt. Für die Behörde nach § 30 Z 1 kommt das Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27/1993 zur Anwendung.
+(3) Der Datenschutzbehörde obliegt die Verhängung einer Geldbuße gegenüber einer natürlichen oder juristischen Person, die
+1.
+entgegen § 7 Abs. 2 oder entgegen § 8 eine Information nicht, nicht vollständig oder mit unrichtigen Angaben zur Verfügung stellt;
+2.
+entgegen § 10 Abs. 2 die in § 3 Z 6 bestimmte Vertretung nicht in die regelmäßige Bewertung automatisierter Beobachtungs- oder Entscheidungssysteme einbezieht;
+3.
+entgegen § 10 Abs. 4 es unterlässt, Maßnahmen zur Beseitigung von Rechtsverletzungen durch ein automatisiertes System zu treffen;
+4.
+entgegen § 11 Abs. 2 die Erklärung einer von einem automatisierten Entscheidungssystem getroffenen oder unterstützten Entscheidung verweigert;
+5.
+entgegen § 11 Abs. 3 die Benennung einer geeigneten Kontaktperson oder deren Bekanntgabe an eine der Plattformarbeit leistenden Personen unterlässt;
+6.
+entgegen § 11 Abs. 4 oder Abs. 5 es unterlässt, die schriftliche Begründung für eine von einem automatisierten Entscheidungssystem getroffene oder unterstützte Entscheidung zu übermitteln oder dem Ersuchen um Überprüfung einer solchen Entscheidung zu entsprechen;
+7.
+entgegen § 11 Abs. 6 erster Satz die Berichtigung einer von einem automatisierten Entscheidungssystem getroffenen oder unterstützten Entscheidung unterlässt;
+8.
+entgegen § 14 Abs. 1 Z 1 oder 2 personenbezogene oder entgegen § 14 Abs. 1 Z 4 bis 6 personenbezogene oder biometrische Daten verarbeitet;
+9.
+entgegen § 14 Abs. 1 Z 3 personenbezogene Daten einer Plattformarbeit leistenden Person mit Bezug zu einem Zeitraum verarbeitet, in dem diese Person die Plattformarbeit nicht ausführt oder nicht anbietet und er oder sie weiß oder wissen musste, dass die Plattformarbeit leistende Person in diesem Zeitraum die Plattformarbeit nicht ausführt oder nicht anbietet;
+10.
+entgegen § 15 die Durchführung einer Datenschutz-Folgenabschätzung unterlässt oder
+11.
+entgegen § 16 einer Plattformarbeit leistenden Person die Ausübung des Rechts auf Datenübertragbarkeit erschwert.
+Als Obergrenze für eine aufgrund der Z 1 bis 10 zu verhängende Geldbuße gilt Art. 83 Abs. 5 DSGVO.
+(4) Bei der Verhängung von Geldbußen durch die Datenschutzbehörde gemäß Abs. 3 ist § 30 Abs. 4 DSG mit der Maßgabe anzuwenden, dass anstelle des Verweises auf § 22 Abs. 5 DSG der Verweis auf § 37 Abs. 3 dieses Bundesgesetzes tritt.
+(5) In Verwaltungsstrafverfahren wegen einer der in Abs. 1 angeführten Übertretungen hat eine in § 30 Z 2 bis 6 genannte Behörde Parteistellung, wenn sie die Übertretung festgestellt und angezeigt hat. Die Parteistellung berechtigt die Behörde, Beschwerde gegen den Bescheid einer Verwaltungsbehörde beim Verwaltungsgericht, Einsprüche gegen Strafverfügungen sowie Revision gegen die Entscheidung des Verwaltungsgerichts oder des Bundesverwaltungsgerichts beim Verwaltungsgerichtshof zu erheben. Für die Behörde nach § 30 Z 1 kommt das Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27/1993 zur Anwendung.
+Verweise auf andere Bundesgesetze und auf Unionsrecht
+§ 38.
+Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweis auf die jeweils geltende Fassung. Verweise auf unionsrechtliche Vorschriften beziehen sich auf die Fassung der jeweiligen Vorschrift zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes.
+Sprachliche Gleichbehandlung
+§ 39.
+Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für alle Geschlechter.
+Umsetzung von Unionsrecht
+§ 40.
+Durch dieses Bundesgesetz wird die Plattformarbeitsrichtlinie (§ 3 Z 11) umgesetzt.
+Vollziehung
+§ 41.
+Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+1.
+hinsichtlich der Bestimmungen des § 4, § 5 Abs. 2, § 7 Abs. 2 Z 5, § 8 Z 4, § 12 Abs. 1, § 19, § 20, § 22 Abs. 2, § 29, § 31 Abs. 1, 2 und 4, § 32 und § 33 die Bundesregierung;
+2.
+hinsichtlich der Bestimmungen des § 18 erster Satz, § 22 Abs. 1, des § 31 Abs. 3 und der §§ 34 bis 36 die Bundesministerin für Justiz;
+3.
+hinsichtlich des § 30 Z 3 und 5 der Bundesminister für Finanzen;
+4.
+hinsichtlich der §§ 27 und 28 die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen;
+5.
+im Übrigen die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz.
+Inkrafttreten
+§ 42.
+(1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Auf Vertragsverhältnisse, die vor Inkrafttreten dieses Bundesgesetzes eingegangen wurden und an diesem Tag noch bestehen, gilt § 5 nur für den Zeitraum ab dem Inkrafttreten.
+Artikel 2
+Änderung des ArbeitnehmerInnenschutzgesetzes
+Das ArbeitnehmerInnenschutzgesetz, BGBl. I Nr. 450/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 56/2024, wird wie folgt geändert:
+1. In § 2 wird nach Abs. 1 folgender Abs. 1a eingefügt:
+„(1a) Plattformbeschäftigte im Sinne dieses Bundesgesetzes sind alle Arbeitnehmerinnen und Arbeitnehmer, die Plattformarbeit gemäß § 3 Ziffer 2 Plattformarbeitsgesetz (PlAG), BGBl. Nr. xxx/xxxx, leisten und einen Arbeitsvertrag abgeschlossen haben oder als in einem Arbeitsverhältnis stehend gelten. § 5 PlAG gilt. “
+2. Dem § 3 wird folgender Abs. 8 angefügt:
+„(8) Arbeitgeberinnen und Arbeitgeber dürfen automatisierte Beobachtungssysteme gemäß § 3 Z 7 PlAG und automatisierte Entscheidungssysteme gemäß § 3 Z 8 PlAG nicht in einer Weise einsetzen, durch die übermäßiger Druck auf Plattformbeschäftigte im Sinne des § 2 Abs. 1a ausgeübt oder deren Sicherheit und Gesundheit auf eine andere Weise gefährdet wird. Dies gilt auch für darüber hinausgehende automatisierte Systeme, die Arbeitgeberinnen und Arbeitgeber nutzen, um Entscheidungen zu treffen oder zu unterstützen, die sich in irgendeiner Weise auf Plattformbeschäftigte auswirken.“
+3. In § 4 wird nach Abs. 2 folgender Abs. 2a eingefügt:
+„(2a) Für Plattformbeschäftigte im Sinne des § 2 Abs. 1a sind außerdem die Gefahren
+1.
+automatisierter Beobachtungssysteme gemäß § 3 Z 7 PlAG,
+2.
+automatisierter Entscheidungssysteme gemäß § 3 Z 8 PlAG sowie
+3.
+automatisierter Systeme, die Arbeitgeberinnen und Arbeitgeber nutzen, um Entscheidungen zu treffen oder zu unterstützen, die sich in irgendeiner Weise auf Plattformbeschäftigte auswirken,
+zu ermitteln und zu beurteilen. Dabei sind insbesondere die Gefahren für mögliche Arbeitsunfälle und psychische und ergonomische Belastungen zu berücksichtigen. Weiters ist zu bewerten, ob die Schutzvorkehrungen dieser Systeme angesichts der besonderen Merkmale der Arbeitsumgebung den ermittelten Gefahren angemessen sind.“
+4. In § 4 wird nach Abs. 3 folgender Abs. 3a eingefügt:
+„(3a) Um die Sicherheit und Gesundheit von Plattformbeschäftigten im Sinne des § 2 Abs. 1a, einschließlich des Schutzes vor Gewalt und Belästigung, zu gewährleisten, sind geeignete Maßnahmen, wie insbesondere die Einrichtung wirksamer Meldekanäle, festzulegen. “
+5. In § 130 Abs. 1 wird nach Z 3 folgende Z 3a eingefügt:
+„3a.
+die Verpflichtungen gemäß § 3 Abs. 8 verletzt,“
+6. In § 131 wird folgender Abs. 22 angefügt:
+„(22) § 2 Abs. 1a, § 3 Abs. 8, § 4 Abs. 2a und 3a sowie § 130 Abs. 1 Z 3a in der Fassung BGBl. I Nr. xx/xxxx treten mit xx.xx.xxxx in Kraft.“

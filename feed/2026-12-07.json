@@ -1,0 +1,185 @@
+{
+ "erzeugt": "2026-12-07T05:30:01+01:00",
+ "fenster": "EinerWoche",
+ "quellen": {
+  "Bundesrecht/BgblAuth": {
+   "neu": 2,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/Begut": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/RegV": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Justiz": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vfgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vwgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Lvwg": {
+   "neu": 6,
+   "abgeschnitten": false
+  }
+ },
+ "fehler": [],
+ "dokumente": [
+  {
+   "id": "BGBLA_2026_II_360",
+   "app": "BgblAuth",
+   "Kurztitel": "Feststellung der Ausgleichstaxe nach dem Behinderteneinstellungsgesetz für das Kalenderjahr 2027",
+   "Titel": "Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz über die Feststellung der Ausgleichstaxe nach dem Behinderteneinstellungsgesetz für das Kalenderjahr 2027",
+   "Ausgabedatum": "2026-12-04",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_360/BGBLA_2026_II_360.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_360",
+   "text_datei": "voll/2026-12-07/BGBLA_2026_II_360.txt",
+   "zeichen": 1015,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 4. Dezember 2026\nTeil II\n360. Verordnung:\nFeststellung der Ausgleichstaxe nach dem Behinderteneinstellungsgesetz für das Kalenderjahr 2027\n360. Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz über die Feststellung der Ausgleichstaxe nach dem Behinderteneinstellungsgesetz für das Kalenderjahr 2027\nAuf Grund des § 9 Abs. 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 85/2026 wird verordnet:\nDie Höhe der gemäß § 9 Abs. 2 des Behinderteneinstellungsgesetzes zu entrichtenden Ausgleichstaxe beträgt für das Kalenderjahr 2027 für jede einzelne Person, die zu beschäftigen wäre, für Dienstgeber:innen mit 25 bis 99 Dienstnehmer:innen monatlich 356 Euro, für Dienstgeber:innen mit 100 bis 399 Dienstnehmer:innen monatlich 501 Euro und für Dienstgeber:innen mit 400 oder mehr Dienstnehmer:innen monatlich 529 Euro.\nSchumann"
+  },
+  {
+   "id": "BGBLA_2026_II_359",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der Verordnung über das Versehen der Genehmigungsdaten oder Typendaten bestimmter Fahrzeuge oder Fahrzeugkategorien mit einer Zulassungssperre in der Genehmigungsdatenbank",
+   "Titel": "Verordnung des Bundesministers für Finanzen, mit der die Verordnung über das Versehen der Genehmigungsdaten oder Typendaten bestimmter Fahrzeuge oder Fahrzeugkategorien mit einer Zulassungssperre in der Genehmigungsdatenbank geändert wird",
+   "Ausgabedatum": "2026-12-04",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_359/BGBLA_2026_II_359.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_359",
+   "text_datei": "voll/2026-12-07/BGBLA_2026_II_359.txt",
+   "zeichen": 2733,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 4. Dezember 2026\nTeil II\n359. Verordnung:\nÄnderung der Verordnung über das Versehen der Genehmigungsdaten oder Typendaten bestimmter Fahrzeuge oder Fahrzeugkategorien mit einer Zulassungssperre in der Genehmigungsdatenbank\n359. Verordnung des Bundesministers für Finanzen, mit der die Verordnung über das Versehen der Genehmigungsdaten oder Typendaten bestimmter Fahrzeuge oder Fahrzeugkategorien mit einer Zulassungssperre in der Genehmigungsdatenbank geändert wird\nAuf Grund des § 30a Abs. 9a des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 79/2026, wird verordnet:\nDie Verordnung des Bundesministers für Finanzen über das Versehen der Genehmigungsdaten oder Typendaten bestimmter Fahrzeuge oder Fahrzeugkategorien mit einer Zulassungssperre in der Genehmigungsdatenbank, BGBl. II Nr. 406/2008, zuletzt geändert durch die Verordnung BGBl. II Nr. 37/2026, wird wie folgt geändert:\n1. § 4 wird wie folgt geändert:\na) In Z 2 wird die Wortfolge „wenn die Befreiung gemäß § 3 Abs. 2 Z 2 lit. a NoVAG 1991 für Kraftfahrzeuge, die von Menschen mit Behinderung zur persönlichen Fortbewegung verwendet werden, in Anspruch genommen wurde,“ durch die Wortfolge „wenn eine Befreiung gemäß § 3 Abs. 2 Z 2 oder 3 NoVAG 1991 in Anspruch genommen und die erforderliche Bescheinigung innerhalb der Frist gemäß § 3 Abs. 2 Z 4 NoVAG 1991 vorgelegt wurde,“ ersetzt.\nb) Z 3 lautet [...]"
+  },
+  {
+   "id": "LVWGT_NI_20261128_LVwG_S_583_004_2025_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-S-583/004-2025",
+   "Entscheidungsdatum": "2026-11-28",
+   "Geaendert": "2026-12-04",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": "StVO 1960 §52 lita Z10a",
+   "Schlagworte": "Verkehrsrecht; Straßenverkehr; Verwaltungsstrafe; Fahrbahn; Nässe; Höchstgeschwindigkeit; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261128_LVwG_S_583_004_2025_00/LVWGT_NI_20261128_LVwG_S_583_004_2025_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261128_LVwG_S_583_004_2025_00",
+   "text_datei": "voll/2026-12-07/LVWGT_NI_20261128_LVwG_S_583_004_2025_00.txt",
+   "zeichen": 32130,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n28.11.2026\nGeschäftszahl\nLVwG-S-583/004-2025\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich erkennt durch seinen Richter Mag. Viktor Falschlehner über die Beschwerde des A gegen das Straferkenntnis der Bezirkshauptmannschaft Neunkirchen vom 10.02.2025, Zl. ***, betreffend Bestrafung wegen einer Übertretung nach der Straßenverkehrsordnung 1960 (StVO 1960), nach Durchführung einer öffentlichen mündlichen Verhandlung, zu Recht:\nI.\nDie Beschwerde wird als unbegründet abgewiesen.\nII.\nDer Beschwerdeführer hat einen Beitrag zu den Kosten des Beschwerdeverfahrens in der Höhe von 10 Euro zu leisten.\nIII.\nGegen dieses Erkenntnis ist eine Revision iSd. Art 133 Abs. 4 Bundes-Verfassungsgesetz (B-VG) nicht zulässig.\nRechtsgrundlagen:\n§§ 50 und 52 Abs. 1 und 2 Verwaltungsgerichtsverfahrensgesetz – VwGVG\n§ 25a Verwaltungsgerichtshofgesetz 1985 – VwGG\nZahlungshinweis:\nDer zu zahlende Gesamtbetrag (Strafe/Kosten) beträgt daher 70 Euro und ist gemäß § 52 Abs. 6 VwGVG iVm § 54b Abs. 1 VStG binnen zwei Wochen einzuzahlen.\nEntscheidungsgründe:\n1.\nZum verwaltungsbehördlichen Verfahren:\n1.1. Das gegenständliche Verwaltungsstrafverfahren basiert auf einer Anzeige der Niederösterreichischen Landesverkehrsabteilung, wonach das Fahrzeug mit dem Kennzeichen *** am 26.11.2023 um 11:25 auf der Autobahn *** zwischen Kilometer *** und *** in Fahrtrichtung *** die erlaubte Fahrgeschwindigkeit um 11 km/ [...]"
+  },
+  {
+   "id": "LVWGT_TI_20261126_LVwG_2026_15_3407_2_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-2026/15/3407-2",
+   "Entscheidungsdatum": "2026-11-26",
+   "Geaendert": "2026-12-04",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Tirol",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": "VStG §44a Z1",
+   "Schlagworte": "Spruchkonkretisierung<br/>Deponierung<br/>Bodenaushubdeponie<br/>",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_TI_20261126_LVwG_2026_15_3407_2_00/LVWGT_TI_20261126_LVwG_2026_15_3407_2_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_TI_20261126_LVwG_2026_15_3407_2_00",
+   "text_datei": "voll/2026-12-07/LVWGT_TI_20261126_LVwG_2026_15_3407_2_00.txt",
+   "zeichen": 12431,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Tirol\nEntscheidungsdatum\n26.11.2026\nGeschäftszahl\nLVwG-2026/15/3407-2\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Tirol erkennt durch seinen Vizepräsidenten Mag. Dünser über die Beschwerde von Herrn AA, vertreten durch BB, Adresse 1, **** Z, gegen das Straferkenntnis der Bezirkshauptmannschaft Y vom 01.10.2026, Zl ***, betreffend eine Übertretung nach dem AWG 2002,\nzu Recht:\n1. Der Beschwerde wird Folge gegeben, das angefochtene Straferkenntnis behoben und das Verwaltungsstrafverfahren gemäß § 45 Abs 1 Z 1 VStG eingestellt.\n2. Die ordentliche Revision ist gemäß Art 133 Abs 4 B-VG nicht zulässig.\nE n t s c h e i d u n g s g r ü n d e\nI. Verfahrensgang:\nMit dem angefochtenen Straferkenntnis wurde dem Beschwerdeführer spruchgemäß Folgendes zur Last gelegt:\n„1. Datum: 23.06.2026\nOrt: im Bereich der Grundstücke GST-NR. **1 und GST-NR. **2, je KG ***** X\nSie haben als verantwortlicher Beauftragter gemäß 8 9 Abs. 2 Verwaltungsstrafgesetz 1991 (VStG BGBl. Nr. 52/1991 in der geltenden Fassung, der CC mit dem Sitz in **** X, Adresse 2, welche gewerbsmäßig im Bereich der Abfallwirtschaft tätig ist, zu verantworten, dass die mit Bescheiden der Bezirkshauptmannschaft Y vom 08.06.2010, Zahl ***, vom 11.11.2013, Zahl ***, und vom 05.05.2015, Zahl ***, abfallrechtlich genehmigte Bodenaushubdeponie „DD“ in **** X, am 23.06.2026 von einem LKW (amtliches Kennzeichen: ***) mit einem Container angefahren und dabei eine mit Feststoffen vers [...]"
+  },
+  {
+   "id": "LVWGT_TI_20261125_LVwG_2026_13_1394_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-2026/13/1394",
+   "Entscheidungsdatum": "2026-11-25",
+   "Geaendert": "2026-12-04",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Tirol",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "FSG 1997 §4 Abs1",
+    "StVO 1960 §4 Abs1 lita",
+    "FSG 1997 §4 Abs3",
+    "FSG 1997 §4 Abs6 Z1 lita"
+   ],
+   "Schlagworte": "Anordnung einer Nachschulung<br/>Fahrerflucht<br/>Strafhöhe<br/>",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_TI_20261125_LVwG_2026_13_1394_00/LVWGT_TI_20261125_LVwG_2026_13_1394_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_TI_20261125_LVwG_2026_13_1394_00",
+   "text_datei": "voll/2026-12-07/LVWGT_TI_20261125_LVwG_2026_13_1394_00.txt",
+   "zeichen": 10477,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Tirol\nEntscheidungsdatum\n25.11.2026\nGeschäftszahl\nLVwG-2026/13/1394\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Tirol erkennt durch seine Richterin Mag. a Dr. in Strele über die Beschwerde des AA, wohnhaft in **** Z, Adresse 1, gegen den Bescheid der Bezirkshauptmannschaft Z vom 14.04.2026, GZ ***, betreffend die Anordnung einer Nachschulung,\nzu Recht:\n1. Die Beschwerde wird als unbegründet abgewiesen .\n2. Die ordentliche Revision ist gemäß Art 133 Abs 4 B-VG nicht zulässig.\nE n t s c h e i d u n g s g r ü n d e\nI. Angefochtener Bescheid, Beschwerdevorbringen und Beweisaufnahme:\nMit dem angefochtenen Bescheid der Bezirkshauptmannschaft Z vom 14.04.2026, GZ ***, wurde dem Beschwerdeführer die Absolvierung einer Nachschulung angeordnet, die innerhalb von vier Monaten ab Zustellung (Übernahme) des Bescheides (dies war der 15.04.2026) zu absolvieren ist.\nWeiters wurde der Beschwerdeführer darauf aufmerksam gemacht, dass, wenn er die Anordnung der Nachschulung nicht fristgerecht befolgt oder die Mitarbeit bei dieser unterlässt, ihm gemäß § 24 Abs 3 FSG die Lenkberechtigung bis zur Befolgung der Anordnung entzogen werden muss.\nSchließlich wurde der Beschwerdeführer dazu angehalten seinen Führerschein binnen zwei Wochen ab Zustellung dieses Bescheides bei der Bezirkshauptmannschaft Z zwecks Eintragung der Probezeitverlängerung abzuliefern.\nIn seiner fristgerecht dagegen erhobenen Beschwerde brachte der Beschwerdeführer vor:\n„ [...]"
+  },
+  {
+   "id": "LVWGT_TI_20261125_LVwG_2026_13_2450_1_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-2026/13/2450-1",
+   "Entscheidungsdatum": "2026-11-25",
+   "Geaendert": "2026-12-04",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Tirol",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "FSG 1997 §4 Abs8 ",
+    "FSG 1997 §24 Abs3",
+    "FSG 1997 §24 Abs3 Z1"
+   ],
+   "Schlagworte": "Entziehung der Lenkerberechtigung<br/>Nichtabsolvierung der Nachschlug<br/>",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_TI_20261125_LVwG_2026_13_2450_1_00/LVWGT_TI_20261125_LVwG_2026_13_2450_1_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_TI_20261125_LVwG_2026_13_2450_1_00",
+   "text_datei": "voll/2026-12-07/LVWGT_TI_20261125_LVwG_2026_13_2450_1_00.txt",
+   "zeichen": 11157,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Tirol\nEntscheidungsdatum\n25.11.2026\nGeschäftszahl\nLVwG-2026/13/2450-1\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Tirol erkennt durch seine Richterin Mag. a Dr. in Strele über die Beschwerde des AA, wohnhaft in **** Z, Adresse 1, gegen den Bescheid der Bezirkshauptmannschaft Z vom 26.08.2026, GZ ***, betreffend eine Entziehung der Lenkberechtigung wegen Nichtabsolvierung der Nachschulung nach dem Führerscheingesetz,\nzu Recht:\n1. Die Beschwerde wird als unbegründet abgewiesen .\n2. Die ordentliche Revision ist gemäß Art 133 Abs 4 B-VG nicht zulässig.\nE n t s c h e i d u n g s g r ü n d e\nI. Angefochtener Bescheid, Beschwerdevorbringen und Beweisaufnahme:\nMit dem angefochtenen Bescheid der Bezirkshauptmannschaft Z vom 26.08.2026, GZ ***, wurde dem Beschwerdeführer, gerechnet ab Rechtskraft dieses Bescheid, gemäß den §§ 24 Abs 3, 28, 29, 30 Abs 1 und 2 und 32 Abs 1 des Führerscheingesetzes (FSG), die Lenkberechtigung (bestätigt in dem von der Bezirkshauptmannschaft Z ausgestellten Führerschein vom 08.06.2026, Zl: ***) für alle Klassen wegen Nichtabsolvierung der mit rechtskräftigen Bescheid angeordneten Nachschulung bis zur Befolgung der Anordnung entzogen.\nSofern der Beschwerdeführer Besitzer (weiterer) Nicht-EWR-Lenkberechtigungen oder ausländischer EWR-Führerscheine ist, wurde(n) ihm auch diese Lenkberechtigung(en) entzogen.\nFerner wurde der Beschwerdeführer in diesem Bescheid aufgefordert, den über diese Lenkberechtigu [...]"
+  },
+  {
+   "id": "LVWGT_TI_20261124_LVwG_2026_33_2730_1_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-2026/33/2730-1",
+   "Entscheidungsdatum": "2026-11-24",
+   "Geaendert": "2026-12-04",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Tirol",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "VStG §54b",
+    "VwGVG 2014 §8a"
+   ],
+   "Schlagworte": "Ratenzahlung<br/>Uneinbringlichkeit<br/>Abweisung<br/>",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_TI_20261124_LVwG_2026_33_2730_1_00/LVWGT_TI_20261124_LVwG_2026_33_2730_1_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_TI_20261124_LVwG_2026_33_2730_1_00",
+   "text_datei": "voll/2026-12-07/LVWGT_TI_20261124_LVwG_2026_33_2730_1_00.txt",
+   "zeichen": 25736,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Tirol\nEntscheidungsdatum\n24.11.2026\nGeschäftszahl\nLVwG-2026/33/2730-1\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Tirol fasst (I)/erkennt (II) durch seine Richterin Dr. in Moser über den Antrag auf Bewilligung der Verfahrenshilfe und die Beschwerde des Herrn AA, wohnhaft in **** Z, Adresse 1, gegen den Bescheid des Bürgermeisters der Stadt Z vom 19.08.2026, Zl ***, betreffend die Abweisung eines Ratenzahlungsantrages nach dem Verwaltungsstrafgesetz 1991 (VStG),\nI.\nden Beschluss:\n1. Der Antrag auf Bewilligung der Verfahrenshilfe wird abgewiesen .\n2. Die ordentliche Revision ist gemäß Art 133 Abs 4 B-VG nicht zulässig .\nII.\nzu Recht:\n3. Die Beschwerde wird als unbegründet abgewiesen.\n4. Die ordentliche Revision ist gemäß Art 133 Abs 4 B-VG nicht zulässig .\nE n t s c h e i d u n g s g r ü n d e\nI. Verfahrensgang\nAufgrund des rechtskräftigen Straferkenntnisses des Bürgermeisters der Stadt Z (in der Folge: belangte Behörde) vom 27.08.2025, Zl ***, bestehen gegen Herrn AA (in der Folge: Beschwerdeführer) wegen einer Übertretung nach der Tiroler Bauordnung 2022 (TBO) und dem Tiroler Raumordnungsgesetz 2022 (TROG) offene Forderungen in der Höhe von insgesamt Euro 8.889,30 (davon ein offener Strafbetrag in der Höhe von Euro 6.700,- und offene Kosten in der Höhe von Euro 2.189,30).\nMit Bescheid der belangten Behörde vom 19.08.2026, Zl ***, wurde der Antrag des Beschwerdeführers auf Gewährung von Teilzahlungen vom 18.08.2026 gemä [...]"
+  },
+  {
+   "id": "LVWGT_WI_20261120_VGW_103_034_8832_2026_3_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "VGW-103/034/8832/2026-3",
+   "Entscheidungsdatum": "2026-11-20",
+   "Geaendert": "2026-12-04",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Wien",
+   "Entscheidungsart": "Beschluss",
+   "Normen": [
+    "B-VG Art7",
+    "B-VG Art18",
+    "EMRK Art8",
+    "IdentAV §1",
+    "IdentAV §2",
+    "SPG §35a",
+    "StGG Art2"
+   ],
+   "Schlagworte": "divers, Geschlecht, Geschlechtsidentität, Gleichheitssatz, Identitätsausweis, Legalitätsprinzip, Muster, Privat- und Familienleben, Verordnungsermächtigung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_WI_20261120_VGW_103_034_8832_2026_3_00/LVWGT_WI_20261120_VGW_103_034_8832_2026_3_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20261120_VGW_103_034_8832_2026_3_00",
+   "text_datei": "voll/2026-12-07/LVWGT_WI_20261120_VGW_103_034_8832_2026_3_00.txt",
+   "zeichen": 43613,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Wien\nEntscheidungsdatum\n20.11.2026\nGeschäftszahl\nVGW-103/034/8832/2026-3\nText\nDas Verwaltungsgericht Wien stellt durch seine Richterin Mag. a HUTTERER im Verfahren über die Beschwerde der Person A. B. gegen den Bescheid der Landespolizeidirektion Wien, Polizeikommissariat Brigittenau, vom 03.04.2026, Zl. ..., mit welchem der Antrag vom 01.04.2026 auf Ausstellung eines Identitätsausweises mit dem Eintrag \"Geschlecht: divers\" gemäß § 35a Abs. 1 SPG iVm § 1 IdentAV abgewiesen wurde, gemäß Art. 139 Abs. 1 Z 1 B-VG iVm § 57 VfGG iVm Art. 135 Abs. 4 B-VG und Art. 89 Abs. 2 B-VG den\nANTRAG,\nder Verfassungsgerichtshof möge\n-\ndie Wortfolge \" nach dem Muster der Anlage \" in § 1 der Verordnung des Bundesministers für Inneres, mit der die Identitätsausweis-Verordnung erlassen wird (IdentAV), BGBl. II Nr. 379/2000, sowie die Anlage zu dieser Verordnung zur Gänze\nin eventu\n-\n§ 1 der Verordnung des Bundesministers für Inneres, mit der die Identitätsausweis-Verordnung erlassen wird (IdentAV), BGBl. II Nr. 379/2000, sowie die Anlage zu dieser Verordnung jeweils zur Gänze\nin eventu\n-\ndie Anlage zur Verordnung des Bundesministers für Inneres, mit der die Identitätsausweis-Verordnung erlassen wird (IdentAV), BGBl. II Nr. 379/2000, zur Gänze\nals gesetzwidrig aufheben.\nBegründung\nI. Anlassfall\n1. Die beschwerdeführende Partei A. B. wurde am ... in Wien geboren. Sie besitzt die österreichische Staatsbürgerschaft und hat ihren Wohnsitz in Wien. Am 22.03. [...]"
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "erzeugt": "2026-12-08T05:30:01+01:00",
+ "fenster": "EinerWoche",
+ "quellen": {
+  "Bundesrecht/BgblAuth": {
+   "neu": 20,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/Begut": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/RegV": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Justiz": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vfgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vwgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Lvwg": {
+   "neu": 1,
+   "abgeschnitten": false
+  }
+ },
+ "fehler": [],
+ "dokumente": [
+  {
+   "id": "BGBLA_2026_II_361",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der Versicherungsunternehmen-Höchstzinssatzverordnung",
+   "Titel": "Verordnung der Finanzmarktaufsichtsbehörde (FMA), mit der die Versicherungsunternehmen-Höchstzinssatzverordnung geändert wird",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_361/BGBLA_2026_II_361.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_361",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_II_361.txt",
+   "zeichen": 1002,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil II\n361. Verordnung:\nÄnderung der Versicherungsunternehmen-Höchstzinssatzverordnung\n361. Verordnung der Finanzmarktaufsichtsbehörde (FMA), mit der die Versicherungsunternehmen-Höchstzinssatzverordnung geändert wird\nAuf Grund des § 139 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 6/2026, wird mit Zustimmung des Bundesministers für Finanzen verordnet:\nDie Versicherungsunternehmen-Höchstzinssatzverordnung – VU-HZV, BGBl. II Nr. 299/2015, zuletzt geändert durch die Verordnung BGBl. II Nr. 429/2023, wird wie folgt geändert:\n1. § 3 Abs. 2 erster Satz lautet:\n„Die Zinszusatzrückstellung (ZZR) ist mindestens in folgender Höhe zu bilden:\n“\n2. Dem § 5 wird folgender Abs. 7 angefügt:\n„(7) § 3 Abs. 2 erster Satz in der Fassung der Verordnung BGBl. II Nr. 361/2026 tritt mit 15. Dezember 2026 in Kraft.“\nKühnel Schütz"
+  },
+  {
+   "id": "BGBLA_2026_III_185",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Internationalen Übereinkommens zur Bekämpfung nuklearterroristischer Handlungen",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Internationalen Übereinkommens zur Bekämpfung nuklearterroristischer Handlungen",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_185/BGBLA_2026_III_185.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_185",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_185.txt",
+   "zeichen": 1074,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n185. Kundmachung:\nGeltungsbereich des Internationalen Übereinkommens zur Bekämpfung nuklearterroristischer Handlungen\n185. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Internationalen Übereinkommens zur Bekämpfung nuklearterroristischer Handlungen\nNach Mitteilung des Generalsekretärs der Vereinten Nationen hat Bolivien am 10. November 2026 seine Beitrittsurkunde zum Internationalen Übereinkommen zur Bekämpfung nuklearterroristischer Handlungen (BGBl. III Nr. 77/2007, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 34/2025) hinterlegt und dabei einen Vorbehalt zu Art. 23 Abs. 1 angebracht sowie eine Erklärung zu Art. 4 Abs. 2 und zu Art. 9 Abs. 1 und Abs. 2 lit. e des Übereinkommens abgegeben. 1\nStocker\n1 Vorbehalte und Erklärungen anderer Staaten sowie Einsprüche und Einwendungen sind in englischer und französischer Sprache auf der Website der Vereinten Nationen unter https://treaties.un.org/ abrufbar [CHAPTER XVIII.15]."
+  },
+  {
+   "id": "BGBLA_2026_III_184",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Übereinkommens über nukleare Sicherheit",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens über nukleare Sicherheit",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_184/BGBLA_2026_III_184.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_184",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_184.txt",
+   "zeichen": 723,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n184. Kundmachung:\nGeltungsbereich des Übereinkommens über nukleare Sicherheit\n184. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens über nukleare Sicherheit\nNach Mitteilungen des Generaldirektors der Internationalen Atomenergie-Organisation (IAEO) haben folgende weitere Staaten ihre Beitrittsurkunden zum Übereinkommen über nukleare Sicherheit (BGBl. III Nr. 39/1998, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 166/2024) hinterlegt:\nStaaten:\nDatum der Hinterlegung\nder Beitrittsurkunde:\nMongolei\n25. April 2025\nTogo\n2. November 2026\nUsbekistan\n14. April 2025\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_III_183",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Übereinkommens über Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens über Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_183/BGBLA_2026_III_183.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_183",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_183.txt",
+   "zeichen": 745,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n183. Kundmachung:\nGeltungsbereich des Übereinkommens über Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen\n183. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens über Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen\nNach Mitteilung des Generaldirektors der Internationalen Atomenergie-Organisation (IAEO) hat Togo am 2. November 2026 seine Beitrittsurkunde zum Übereinkommen über Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen (BGBl. Nr. 87/1990, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 175/2025) hinterlegt.\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_III_182",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Übereinkommens über die frühzeitige Benachrichtigung bei nuklearen Unfällen",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens über die frühzeitige Benachrichtigung bei nuklearen Unfällen",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_182/BGBLA_2026_III_182.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_182",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_182.txt",
+   "zeichen": 698,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n182. Kundmachung:\nGeltungsbereich des Übereinkommens über die frühzeitige Benachrichtigung bei nuklearen Unfällen\n182. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens über die frühzeitige Benachrichtigung bei nuklearen Unfällen\nNach Mitteilung des Generaldirektors der Internationalen Atomenergie-Organisation (IAEO) hat Togo am 2. November 2026 seine Beitrittsurkunde zum Übereinkommen über die frühzeitige Benachrichtigung bei nuklearen Unfällen (BGBl. Nr. 186/1988, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 174/2025) hinterlegt.\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_III_181",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Gemeinsamen Übereinkommens über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Gemeinsamen Übereinkommens über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_181/BGBLA_2026_III_181.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_181",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_181.txt",
+   "zeichen": 920,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n181. Kundmachung:\nGeltungsbereich des Gemeinsamen Übereinkommens über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle\n181. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Gemeinsamen Übereinkommens über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle\nNach Mitteilung des Generaldirektors der Internationalen Atomenergie-Organisation (IAEO) hat Togo am 2. November 2026 seine Beitrittsurkunde zum Gemeinsamen Übereinkommen über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle (BGBl. III Nr. 169/2001, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 52/2026) hinterlegt.\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_III_180",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich der Änderung des Übereinkommens über den physischen Schutz von Kernmaterial",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich der Änderung des Übereinkommens über den physischen Schutz von Kernmaterial",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_180/BGBLA_2026_III_180.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_180",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_180.txt",
+   "zeichen": 699,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n180. Kundmachung:\nGeltungsbereich der Änderung des Übereinkommens über den physischen Schutz von Kernmaterial\n180. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich der Änderung des Übereinkommens über den physischen Schutz von Kernmaterial\nNach Mitteilung des Generaldirektors der Internationalen Atomenergie-Organisation (IAEO) hat die Mongolei am 25. April 2025 ihre Ratifikationsurkunde zur Änderung des Übereinkommens über den physischen Schutz von Kernmaterial (BGBl. III Nr. 74/2016, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 170/2024) hinterlegt.\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_III_179",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich der Satzung der Internationalen Organisation für erneuerbare Energien (IRENA)",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich der Satzung der Internationalen Organisation für erneuerbare Energien (IRENA)",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_179/BGBLA_2026_III_179.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_179",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_179.txt",
+   "zeichen": 1021,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n179. Kundmachung:\nGeltungsbereich der Satzung der Internationalen Organisation für erneuerbare Energien (IRENA)\n179. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich der Satzung der Internationalen Organisation für erneuerbare Energien (IRENA)\nLaut Mitteilung der Regierung der Bundesrepublik Deutschland ist die Satzung der Internationalen Organisation für erneuerbare Energien (IRENA) (BGBl. III Nr. 67/2021, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 88/2026) gemäß ihrem Artikel XIX Absatz E für die Arabische Republik Syrien am 31. Juli 2026 in Kraft getreten.\nFerner hat Argentinien am 27. August 2026 gegenüber der Regierung der Bundesrepublik Deutschland den Austritt aus der Internationalen Organisation für erneuerbare Energien (IRENA) gemäß Artikel XV Absatz C der Satzung erklärt. Der Austritt wird gemäß Artikel XV Absatz D der Satzung mit 1. Jänner 2027 wirksam.\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_III_178",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Internationalen Übereinkommens von 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Internationalen Übereinkommens von 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_178/BGBLA_2026_III_178.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_178",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_178.txt",
+   "zeichen": 804,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n178. Kundmachung:\nGeltungsbereich des Internationalen Übereinkommens von 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden\n178. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Internationalen Übereinkommens von 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden\nNach Mitteilung des Generalsekretärs der Internationalen Seeschifffahrtsorganisation (IMO) hat Kirgisistan am 15. Oktober 2026 seine Beitrittsurkunde zum Internationalen Übereinkommen von 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden (BGBl. III Nr. 118/2013, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 157/2026) hinterlegt.\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_III_177",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich der in Kigali beschlossenen Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich der in Kigali beschlossenen Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_177/BGBLA_2026_III_177.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_177",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_177.txt",
+   "zeichen": 804,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n177. Kundmachung:\nGeltungsbereich der in Kigali beschlossenen Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen\n177. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich der in Kigali beschlossenen Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen\nNach Mitteilung des Generalsekretärs der Vereinten Nationen hat der Südsudan am 23. Oktober 2026 seine Ratifikationsurkunde zu der in Kigali beschlossenen Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen (BGBl. III Nr. 201/2018, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 148/2026), hinterlegt.\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_III_176",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Übereinkommens über die Rechtsstellung der Staatenlosen",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens über die Rechtsstellung der Staatenlosen",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_176/BGBLA_2026_III_176.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_176",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_176.txt",
+   "zeichen": 916,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n176. Kundmachung:\nGeltungsbereich des Übereinkommens über die Rechtsstellung der Staatenlosen\n176. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens über die Rechtsstellung der Staatenlosen\nNach Mitteilung des Generalsekretärs der Vereinten Nationen hat Naoero am 18. November 2026 seine Beitrittsurkunde zum Übereinkommen über die Rechtsstellung der Staatenlosen (BGBl. III Nr. 81/2008, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 179/2024) hinterlegt und dabei Vorbehalte zu Art. 21, 23, 24, 26 und 32 des Übereinkommens angebracht. 1\nStocker\n1 Vorbehalte und Erklärungen anderer Staaten sowie Einsprüche und Einwendungen sind in englischer und französischer Sprache auf der Website der Vereinten Nationen unter https://treaties.un.org/ abrufbar [CHAPTER V.3]."
+  },
+  {
+   "id": "BGBLA_2026_III_175",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Übereinkommens zur Verminderung der Staatenlosigkeit",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens zur Verminderung der Staatenlosigkeit",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_175/BGBLA_2026_III_175.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_175",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_175.txt",
+   "zeichen": 909,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n175. Kundmachung:\nGeltungsbereich des Übereinkommens zur Verminderung der Staatenlosigkeit\n175. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens zur Verminderung der Staatenlosigkeit\nNach Mitteilung des Generalsekretärs der Vereinten Nationen hat Naoero am 18. November 2026 seine Beitrittsurkunde zum Übereinkommen zur Verminderung der Staatenlosigkeit (BGBl. Nr. 538/1974, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 50/2025) hinterlegt und dabei eine Erklärung gemäß Art. 8 Abs. 3 lit. a und b des Übereinkommens abgegeben. 1\nStocker\n1 Vorbehalte und Erklärungen anderer Staaten sowie Einsprüche und Einwendungen sind in englischer und französischer Sprache auf der Website der Vereinten Nationen unter https://treaties.un.org/ abrufbar [CHAPTER V.4]."
+  },
+  {
+   "id": "BGBLA_2026_III_174",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Zweiten Fakultativprotokolls zu dem Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Zweiten Fakultativprotokolls zu dem Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_174/BGBLA_2026_III_174.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_174",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_174.txt",
+   "zeichen": 833,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n174. Kundmachung:\nGeltungsbereich des Zweiten Fakultativprotokolls zu dem Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe\n174. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Zweiten Fakultativprotokolls zu dem Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe\nNach Mitteilung des Generalsekretärs der Vereinten Nationen hat Sierra Leone am 24. November 2026 seine Beitrittsurkunde zum Zweiten Fakultativprotokoll zu dem Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe (BGBl. Nr. 333/1993, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 13/2025) hinterlegt.\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_III_173",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Internationalen Paktes über bürgerliche und politische Rechte",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Internationalen Paktes über bürgerliche und politische Rechte",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_173/BGBLA_2026_III_173.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_173",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_173.txt",
+   "zeichen": 1200,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n173. Kundmachung:\nGeltungsbereich des Internationalen Paktes über bürgerliche und politische Rechte\n173. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Internationalen Paktes über bürgerliche und politische Rechte\nNach Mitteilung des Generalsekretärs der Vereinten Nationen hat Oman am 10. November 2025 seine Beitrittsurkunde zum Internationalen Pakt über bürgerliche und politische Rechte (BGBl. Nr. 591/1978, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 159/2024) hinterlegt und dabei einen Vorbehalt zu Art. 23 Abs. 2, 3 und 4 angebracht sowie interpretative Erklärungen zu Art. 3, 18, 22 und 27 des Paktes abgegeben. 1\nÖsterreich hat am 16. November 2026 gegen den von Oman angebrachten Vorbehalt und gegen die als Vorbehalt zu qualifizierenden Erklärungen, mit Ausnahme der Erklärung zu Art. 3 des Paktes, Einspruch 1 erhoben.\nStocker\n1 Vorbehalte und Erklärungen anderer Staaten sowie Einsprüche und Einwendungen sind in englischer und französischer Sprache auf der Website der Vereinten Nationen unter https://treaties.un.org/ abrufbar [CHAPTER IV.4]."
+  },
+  {
+   "id": "BGBLA_2026_III_172",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Europäischen Übereinkommens über die Übermittlung von Anträgen auf Verfahrenshilfe",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Europäischen Übereinkommens über die Übermittlung von Anträgen auf Verfahrenshilfe",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_172/BGBLA_2026_III_172.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_172",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_172.txt",
+   "zeichen": 886,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n172. Kundmachung:\nGeltungsbereich des Europäischen Übereinkommens über die Übermittlung von Anträgen auf Verfahrenshilfe\n172. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Europäischen Übereinkommens über die Übermittlung von Anträgen auf Verfahrenshilfe\nNach Mitteilung des Generalsekretärs des Europarats hat Belgien am 21. Oktober 2026 gemäß Art. 8 des Europäischen Übereinkommens über die Übermittlung von Anträgen auf Verfahrenshilfe (BGBl. Nr. 190/1982, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 123/2024) die Kontaktdaten seiner Übermittlungs- und zentralen Empfangsstelle wie folgt aktualisiert:\nService public fédéral Justice\nService de coopération internationale civile\nPlace Victor Horta 40 boîte 10\n1060 BRUXELLES\nBelgium\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_III_171",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich der Europäischen Sozialcharta (revidiert)",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich der Europäischen Sozialcharta (revidiert)",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_171/BGBLA_2026_III_171.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_171",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_171.txt",
+   "zeichen": 4125,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n171. Kundmachung:\nGeltungsbereich der Europäischen Sozialcharta (revidiert)\n171. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich der Europäischen Sozialcharta (revidiert)\nNach Mitteilungen des Generalsekretärs des Europarats haben folgende weitere Staaten ihre Ratifikationsurkunden zur Europäischen Sozialcharta (revidiert) (BGBl. III Nr. 112/2011, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 116/2025) hinterlegt:\nStaaten:\nDatum der Hinterlegung\nder Ratifikationsurkunde:\nDeutschland 1\n29. März 2021\nGriechenland 1\n18. März 2016\nIsland 1\n4. Juli 2024\nLettland 1\n26. März 2013\nNordmazedonien 1\n6. Jänner 2012\nSpanien 1\n17. Mai 2021\nSpanien hat bei Hinterlegung seiner Ratifikationsurkunde neben einer Erklärung nach Art. D Abs. 2 eine Erklärung für den Fall abgegeben, dass die revidierte Charta vom Vereinigten Königreich ratifiziert und von diesem auf Gibraltar angewendet wird. 1\nWeiteren Mitteilungen zufolge haben nachstehende Staaten ihre anlässlich der Hinterlegung der Ratifikationsurkunde abgegebenen Erklärungen (BGBl. III Nr. 112/2011) dahingehend ergänzt, dass sich diese Staaten auch an folgende Artikel beziehungsweise Absätze der revidierten Charta gebunden betrachten:\nAlbanien (mit Wirkung vom 1. Juni 2026):\nArt. 17.\nAndorra:\nArt. 22 (mit Wirkung vom 1. September 2024) sowie Art. 28 (mit Wirkung vom 1. Mai 2026).\nBelgien (jeweils mit Wirkung  [...]"
+  },
+  {
+   "id": "BGBLA_2026_III_170",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Übereinkommens im Rahmen des Seerechtsübereinkommens der Vereinten Nationen über die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt der Meere von Gebieten außerhalb nationaler Hoheitsbefugnisse",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens im Rahmen des Seerechtsübereinkommens der Vereinten Nationen über die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt der Meere von Gebieten außerhalb nationaler Hoheitsbefugnisse",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_170/BGBLA_2026_III_170.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_170",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_170.txt",
+   "zeichen": 1540,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n170. Kundmachung:\nGeltungsbereich des Übereinkommens im Rahmen des Seerechtsübereinkommens der Vereinten Nationen über die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt der Meere von Gebieten außerhalb nationaler Hoheitsbefugnisse\n170. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens im Rahmen des Seerechtsübereinkommens der Vereinten Nationen über die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt der Meere von Gebieten außerhalb nationaler Hoheitsbefugnisse\nNach Mitteilungen des Generalsekretärs der Vereinten Nationen haben folgende weitere Staaten ihre Ratifikations- bzw. Beitrittsurkunden zum Übereinkommen im Rahmen des Seerechtsübereinkommens der Vereinten Nationen über die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt der Meere von Gebieten außerhalb nationaler Hoheitsbefugnisse (BGBl. III Nr. 41/2026, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 164/2026) hinterlegt:\nStaaten:\nDatum der Hinterlegung\nder Ratifikations- bzw. Beitrittsurkunde:\nEstland 1\n23. November 2026\nGuyana\n23. November 2026\nNaoero 1\n27. November 2026\nNigeria\n24. November 2026\nNiue\n24. November 2026\nThailand\n25. November 2026\nStocker\n1 Vorbehalte und Erklärungen anderer Staaten sowie Einsprüche und Einwendungen sind in englischer und französischer Sprache auf der Website der Vereinten Nationen unter https://tre [...]"
+  },
+  {
+   "id": "BGBLA_2026_III_169",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich der Änderung der Artikel 25 und 26 des Übereinkommens zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich der Änderung der Artikel 25 und 26 des Übereinkommens zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_169/BGBLA_2026_III_169.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_169",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_169.txt",
+   "zeichen": 865,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n169. Kundmachung:\nGeltungsbereich der Änderung der Artikel 25 und 26 des Übereinkommens zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen\n169. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich der Änderung der Artikel 25 und 26 des Übereinkommens zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen\nNach Mitteilung des Generalsekretärs der Vereinten Nationen hat Lesotho am 13. November 2026 seine Annahmeurkunde in Bezug auf die Änderung der Art. 25 und 26 des Übereinkommens zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen (BGBl. III Nr. 51/2013, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 166/2026) hinterlegt.\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_III_168",
+   "app": "BgblAuth",
+   "Kurztitel": "Geltungsbereich des Übereinkommens zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen",
+   "Titel": "Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Kundmachung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_168/BGBLA_2026_III_168.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_168",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_168.txt",
+   "zeichen": 748,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n168. Kundmachung:\nGeltungsbereich des Übereinkommens zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen\n168. Kundmachung des Bundeskanzlers betreffend den Geltungsbereich des Übereinkommens zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen\nNach Mitteilung des Generalsekretärs der Vereinten Nationen hat Lesotho am 13. November 2026 seine Beitrittsurkunde zum Übereinkommen zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen (BGBl. Nr. 578/1996, letzte Kundmachung des Geltungsbereichs BGBl. III Nr. 165/2026) hinterlegt.\nStocker"
+  },
+  {
+   "id": "BGBLA_2026_III_167",
+   "app": "BgblAuth",
+   "Kurztitel": "Abkommen zwischen der Republik Österreich und dem Fürstentum Andorra zur Beseitigung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen und zur Verhinderung der Steuerverkürzung und -umgehung samt Protokoll",
+   "Titel": "Abkommen zwischen der Republik Österreich und dem Fürstentum Andorra zur Beseitigung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen und zur Verhinderung der Steuerverkürzung und -umgehung samt Protokoll",
+   "Ausgabedatum": "2026-12-07",
+   "Typ": "Sonstiges",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_167/BGBLA_2026_III_167.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_III_167",
+   "text_datei": "voll/2026-12-08/BGBLA_2026_III_167.txt",
+   "zeichen": 1142,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 7. Dezember 2026\nTeil III\n167. Abkommen zwischen der Republik Österreich und dem Fürstentum Andorra zur Beseitigung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen und zur Verhinderung der Steuerverkürzung und -umgehung samt Protokoll\n(NR: GP XXVII RV 616 AB 633 S. 101. BR: AB 11889 S. 997.)\n167.\nDer Nationalrat hat beschlossen:\nDer Abschluss des gegenständlichen Staatsvertrages samt Protokoll wird gemäß Art. 50 Abs. 1 Z 1 B-VG genehmigt.\nAbkommen zwischen der Republik Österreich und dem Fürstentum Andorra zur Beseitigung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen und zur Verhinderung der Steuerverkürzung und -umgehung samt Protokoll\n[Vertragstext in deutscher Sprache, siehe Anlagen]\n[Vertragstext in englischer Sprache, siehe Anlagen]\n[Vertragstext in katalanischer Sprache, siehe Anlagen]\nDie Mitteilungen gemäß Art. 28 Abs. 1 des Abkommens erfolgten am 19. bzw. 26. November 2026; das Abkommen tritt daher gemäß seinem Art. 28 Abs. 2 am 26. Dezember 2026 in Kraft.\nStocker"
+  },
+  {
+   "id": "LVWGT_VO_20261119_LVwG_318_28_2026_R11_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-318-28/2026-R11",
+   "Entscheidungsdatum": "2026-11-19",
+   "Geaendert": "2026-12-07",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Vorarlberg",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AVG §13 Abs3",
+    "BauG Vlbg 2001 §40 Abs2"
+   ],
+   "Schlagworte": "Baurecht, Wiederherstellungsauftrag",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_VO_20261119_LVwG_318_28_2026_R11_00/LVWGT_VO_20261119_LVwG_318_28_2026_R11_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_VO_20261119_LVwG_318_28_2026_R11_00",
+   "text_datei": "voll/2026-12-08/LVWGT_VO_20261119_LVwG_318_28_2026_R11_00.txt",
+   "zeichen": 68974,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Vorarlberg\nEntscheidungsdatum\n19.11.2026\nGeschäftszahl\nLVwG-318-28/2026-R11\nText\nIm Namen der Republik!\nErkenntni s\nDas Landesverwaltungsgericht Vorarlberg hat durch den Richter Mag. Pathy über die Beschwerde des R M, FL-T, und des W N, E, beide vertreten durch die Sutterlüty Klagian Brändle Gisinger Lingenhöle Rechtsanwälte GmbH, Dornbirn, gegen den Bescheid des Bürgermeisters der Gemeinde S vom x.xx.2026, Zahl: sg. , betreffend Zurückweisung eines Bauantrages und Herstellung des rechtmäßigen Zustandes (Baugesetz), zu Recht erkannt:\nGemäß § 28 Abs 1 und 2 Verwaltungsgerichtsverfahrensgesetz (VwGVG) wird der Beschwerde keine Folge gegeben und der angefochtene Bescheid bestätigt.\nGegen dieses Erkenntnis ist gemäß § 25a Verwaltungsgerichtshofgesetz 1985 (VwGG) eine Revision an den Verwaltungsgerichtshof unzulässig.\nBegründung\nVerfahrensverlauf\nAngefochtener Bescheid\n1. Im angefochtenen Bescheid hat die Baubehörde einen Bauantrag zurückgewiesen und den vollständigen Abbruch eines Alpgebäudes angeordnet. Der Spruch des angefochtenen Bescheides lautet wie folgt:\n„I.\nGemäß § 13 Abs. 3 AVG, wird der Antrag um nachträgliche Bewilligung vom xx.xx.2025, eingelangt bei der Behörde am 02.05.2025 nach Maßgabe des oben festgestellten Sachverhalts als unvollständig und damit mangelhaft zurückgewiesen .\nII.\nGemäß § 40 Abs. 2 Baugesetz, LGBl.Nr. 52/2001, i.d.g.F., wird die Wiederherstellung des rechtmäßigen Zustandes und somit der vollständige Abb [...]"
+  }
+ ]
+}
