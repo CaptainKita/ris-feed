@@ -1,0 +1,402 @@
+RIS Dokument Entwurf
+Bundesgesetz, mit dem das Bundesgesetz BGBl. I Nr. 82/2023 und das Gesundheitstelematikgesetz 2012 geändert werden
+Der Nationalrat hat beschlossen:
+Inhaltsverzeichnis
+Artikel 1
+Änderung des Bundesgesetzes BGBl. I Nr. 82/2023
+Artikel 2
+Änderung des Gesundheitstelematikgesetzes 2012
+Artikel 1
+Änderung des Bundesgesetzes BGBl. I Nr. 82/2023
+Das Bundesgesetz BGBl. I Nr. 82/2023 wird wie folgt geändert:
+1. In Art. 2 Z 5 entfällt die Wendung „und § 28 Abs. 2 Z 3 lit. a sublit. bb“.
+2. Art. 2 Z 7 entfällt.
+Artikel 2
+Änderung des Gesundheitstelematikgesetzes 2012
+Das Gesundheitstelematikgesetz 2012, BGBl. I Nr. 111/2012, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 67/2026, wird wie folgt geändert:
+1. Im Inhaltsverzeichnis wird nach dem Eintrag zu § 10 folgender Eintrag eingefügt:
+„10a
+Verzeichnisdienst für die gerichtete ad-hoc-Kommunikation (PGK-VD)“
+2. § 2 Z 5 lautet:
+„5.
+„Rolle“: Klassifizierung von
+a)
+Gesundheitsdiensteanbietern und den ihnen im Sinne des Art. 29 DSGVO unterstellten Personen, die in den in § 9 Abs. 3 Z 1 genannten Berufsregistern geführt werden, nach der Art ihres Aufgabengebietes, ihrer Erwerbstätigkeit, ihres Betriebszweckes oder ihres Dienstleistungsangebotes;
+b)
+den die Gesundheitsdiensteanbieter im Sinne des Art. 29 DSGVO unterstellten Personen, die diese in medizinischen und mit der medizinischen Leistung in Zusammenhang stehenden administrativen Aufgaben unterstützen, nach der Art ihrer Tätigkeit und
+c)
+die Organisationen, die gegenüber Gesundheitsdiensteanbietern gesetzlich vorgesehene Träger-, Steuerungs- oder Verwaltungsaufgaben wahrnehmen, nach der Art ihrer Träger-, Steuerungs- oder Verwaltungsaufgaben.“
+3. In § 2 Z 9 lit. a wird in sublit. dd das Wort „sowie“ durch einen Beistrich ersetzt und es werden folgende sublit. ff und sublit. gg angefügt:
+„ff)
+Befunde von Vorsorge(Gesunden)untersuchungen gemäß § 132b des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, § 89 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, § 82 des Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, und § 61a des Beamten-Kranken- und Unfallversicherungsgesetz (B-KUVG), BGBl. Nr. 200/1967, sowie
+gg)
+Hebammendokumentationen gemäß § 9 Hebammengesetz (HebG), BGBl. Nr. 310/1994,“
+4. In § 2 Z 9 lit. e wird das Wort „sowie“ durch einen Beistrich ersetzt.
+5. Dem § 2 Z 9 wird folgende lit. h angefügt:
+„h)
+Patientenkurzakten („Austrian Patient Summary“), das sind Zusammenfassungen der wichtigsten Gesundheitsinformationen, die für eine sichere und effiziente Gesundheitsversorgung der ELGA-Teilnehmer/innen notwendig sind.“
+6. In § 2 Z 10 lit. b wird im Einleitungsteil der Klammerausdruck „(§ 5 des Zahnärztegesetzes [ZÄG], BGBl. I Nr. 126/2005),“ durch die Wendung „gemäß Zahnärztegesetz (ZÄG), BGBl. I Nr. 126/2005,“ ersetzt.
+7. In § 2 Z 10 wird am Ende der lit. f das Wort „sowie“ durch einen Bestrich und am Ende der lit. g der Punkt durch einen Beistrich ersetzt; es werden folgende lit. h bis l angefügt:
+„h)
+ärztliche Not- und Bereitschaftsdienste,
+i)
+diplomierte Gesundheits- und Krankenpfleger/innen gemäß Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997,
+j)
+Hebammen gemäß HebG,
+k)
+die Angehörigen der gehobenen medizinisch-therapeutisch-diagnostischen Gesundheitsberufe gemäß MTD-Gesetz 2024 (MTDG), BGBl. I Nr. 100/2024, nämlich
+aa)
+Biomedizinische Analytiker/innen,
+bb)
+Diätolog/inn/en,
+cc)
+Ergotherapeut/inn/en,
+dd)
+Logopäd/inn/en,
+ee)
+Orthoptist/inn/en,
+ff)
+Physiotherapeut/inn/en sowie
+gg)
+Radiologietechnolog/inn/en.“
+8. In § 2 Z 14 wird nach dem Wort „Abschnitt“ die Wortfolge „sowie hinsichtlich Anwendungen der grenzüberschreitenden Gesundheitsversorgung gemäß dem 6. Abschnitt“ eingefügt.
+9. Dem § 2 wird folgende Z 31 angefügt:
+31.
+„PGK-Hub“: technische Kommunikationskomponente für die Nutzung des Verzeichnisdienstes für die gerichtete ad-hoc-Kommunikation (PGK-VD).“
+10. § 9 Abs. 2 lautet:
+„(2) Die Registrierungsstellen (§ 2 Z 4) haben nach Maßgabe des § 10
+1.
+die Gesundheitsdiensteanbieter,
+2.
+die den Gesundheitsdiensteanbietern im Sinne des Art. 29 DSGVO unterstellten Personen
+a)
+die in den in § 9 Abs. 3 Z 1 genannten Berufsregistern geführt werden oder
+b)
+die diese in medizinischen und mit der medizinischen Leistung in Zusammenhang stehenden administrativen Aufgaben unterstützen,
+3.
+die den Gesundheitsdiensteanbietern untergeordneten Organisationseinheiten sowie
+4.
+die Organisationen, die gegenüber Gesundheitsdiensteanbietern gesetzlich vorgesehene Träger-, Steuerungs- oder Verwaltungsaufgaben wahrnehmen
+in den eHVD einzutragen.“
+11. In § 9 Abs. 3 Z 1 lit. e wird jeweils die Wortfolge „des Psychologengesetzes 2013“ durch den Ausdruck „PlG 2013“ ersetzt und es entfällt der Ausdruck „ , BGBl. I Nr. 182/2013,“ .
+12. In § 9 Abs. 3 Z 1 entfällt in lit. h das Wort „sowie“ und in lit. i wird das Wort „oder“ durch das Wort „sowie“ ersetzt; es wird folgende lit. j angefügt:
+„j)
+der Trainingstherapieliste gemäß § 32 des Medizinische Assistenzberufe-Gesetzes (MABG), BGBl. I Nr. 89/2012, oder“
+13. § 9 Abs. 3 Z 2 lit. a lautet:
+„a)
+eines bereits in den eHVD eingetragenen Gesundheitsdiensteanbieters
+aa)
+über ausschließlich eigene untergeordnete Organisationseinheiten sowie
+bb)
+über ihm im Sinne des Art. 29 DSGVO unterstellte Personen, die den Gesundheitsdiensteanbieter bei medizinischen und mit der medizinischen Leistung in Zusammenhang stehenden administrativen Aufgaben unterstützen,“
+14. § 9 Abs. 3 Z 3 lautet:
+„3.
+durch den für das Gesundheitswesen zuständigen Bundesminister oder die zuständige Bundesministerin für
+a)
+alle übrigen Gesundheitsdiensteanbieter sowie
+b)
+Organisationen, die gegenüber Gesundheitsdiensteanbietern gesetzlich vorgesehene Träger-, Steuerungs- oder Verwaltungsaufgaben wahrnehmen.“
+15. In § 9 werden nach Abs. 3 folgender Abs. 3a und 3b eingefügt:
+„(3a) Die Meldungen gemäß Abs. 3 Z 2 lit. b bis c haben auch
+1.
+die den jeweiligen Gesundheitsdiensteanbietern untergeordneten Organisationseinheiten, soweit diese nicht bereits gemäß Abs. 3 Z 2 lit. a sublit. aa von den Gesundheitsdiensteanbietern eingemeldet wurden, sowie
+2.
+die den Gesundheitsdiensteanbietern im Sinne des Abs. 2 Z 2 lit. b unterstellten Personen
+zu umfassen.
+(3b) Bereits in den eHVD eingetragene Gesundheitsdiensteanbieter haben sich die ihnen im Sinne des Art. 29 DSGVO unterstellten Personen, die in den in § 9 Abs. 3 Z 1 genannten Berufsregistern geführt werden, im eHVD zuzuordnen.“
+16. In § 9 Abs. 4 wird der Ausdruck „Abs. 3 Z 2 lit. a“ durch den Ausdruck „Abs. 3 Z 2 lit. a sublit. aa“ ersetzt.
+17. § 10 samt Überschrift lautet:
+„Daten des eHealth-Verzeichnisdienstes
+§ 10.
+(1) Durch die Registrierungsstellen (§ 2 Z 4) sind folgende Daten in den eHVD einzutragen:
+1.
+von Gesundheitsdiensteanbietern, die natürliche Personen sind,
+a)
+den Name sowie akademische Grade,
+b)
+die Staatsangehörigkeit,
+c)
+Angaben zur beruflich postalischen und elektronischen Erreichbarkeit sowie die Website,
+d)
+Angaben über das Leistungsangebot (insbesondere Tätigkeitsschwerpunkte),
+e)
+Angaben zu den Öffnungszeiten,
+f)
+Angaben zur Barrierefreiheit,
+g)
+Hinweise auf die Berufsausübung in Fremdsprachen,
+h)
+die Rolle(n),
+i)
+Identifikatoren, einschließlich der eindeutigen elektronischen Kennzeichen gemäß § 8 E-GovG, unter den Voraussetzungen des Abs. 4 sowie
+j)
+die zur Verschlüsselung von Gesundheitsdaten und genetischen Daten erforderlichen Angaben oder die elektronische Adresse, an der diese Angaben aufgefunden werden können,
+2.
+von Gesundheitsdiensteanbietern, die keine natürliche Personen sind,
+a)
+die Bezeichnung,
+b)
+die Bezeichnung des Rechtsträgers,
+c)
+die in Z 1 lit. c bis lit. j genannten Daten,
+3.
+von den den Gesundheitsdiensteanbietern im Sinne des Art. 29 DSGVO unterstellten Personen, die in den in § 9 Abs. 3 Z 1 genannten Berufsregistern geführt werden, die in Z 1 lit. a bis lit. d und lit. g bis lit. j genannten Daten,
+4.
+von den den Gesundheitsdiensteanbietern im Sinne des Art. 29 DSGVO unterstellten Personen, die diese in medizinischen und mit der medizinischen Leistung in Zusammenhang stehenden administrativen Aufgaben unterstützen,
+a)
+den Namen sowie akademische Grade,
+b)
+das Geschlecht,
+c)
+das Geburtsdatum sowie
+d)
+die Rolle,
+5.
+von Organisationen, die gegenüber Gesundheitsdiensteanbietern gesetzlich vorgesehene Träger-, Steuerungs- oder Verwaltungsaufgaben wahrnehmen, die in Z 2 genannten Daten.
+(2) Die in Abs. 1 genannten Angaben
+1.
+zur elektronischen Erreichbarkeit sowie zur Website,
+2.
+zu den zur Verschlüsselung von Gesundheitsdaten und genetischen Daten erforderlichen Angaben oder die elektronische Adresse, an der diese Angaben aufgefunden werden können sowie
+3.
+zum Leistungsangebot (insbesondere Tätigkeitsschwerpunkte)
+sind nur insoweit in den eHVD aufzunehmen, als sie von den Registrierungsstellen übermittelt werden. Ist eine Registrierungsstelle zur Erhebung der Angaben verpflichtet, hat die diese jedenfalls zu übermitteln.
+(3) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat im eHVD folgende Daten zu ergänzen:
+1.
+für Gesundheitsdiensteanbieter sowie deren gemäß Abs. 1 Z 3 im Sinne des Art. 29 DSGVO unterstellten Personen
+a)
+besondere Befugnisse oder Eigenschaften,
+b)
+die eindeutige Kennung (OID) und den symbolischen Bezeichner,
+c)
+die Angabe, ob es sich um einen ELGA-Gesundheitsdiensteanbieter handelt,
+d)
+Angaben zur geografischen Lokalisierung des Gesundheitsdiensteanbieters,
+e)
+die Bezeichnung jener Registrierungsstelle (§ 2 Z 4), von der die Daten in den eHVD eingebracht wurden, und gegebenenfalls die Bezeichnung der Herkunftsquelle der Daten,
+f)
+das Datum der Aufnahme der Daten in den eHVD sowie das Datum der letzten Berichtigung sowie
+g)
+im Wege des Stammzahlenregisters gemäß § 2 Z 9 E-GovG abgefragte Identifikatoren, einschließlich der eindeutigen elektronischen Kennzeichen gemäß § 8 E-GovG, unter den Voraussetzungen des Abs. 4;
+2.
+für die den Gesundheitsdiensteanbietern gemäß Abs. 1 Z 4 im Sinne des Art. 29 DSGVO unterstellten Personen sowie für die in Abs. 1 Z 5 genannten Organisationen die in Z 1 lit. b und lit. e und f genannten Daten; sofern es sich um natürliche Personen handelt außerdem die in Z 1 lit. g genannten Daten.
+(4) Als Identifikator gemäß Abs. 1 Z 1 lit. i ist von den Registrierungsstellen das bereichsspezifische Personenkennzeichen (bPK) zu verwenden. Wird das bPK von den Registrierungsstellen nicht zur Verfügung gestellt, so sind zu Identifikationszwecken an dessen Stelle folgende Daten in den eHVD einzutragen:
+1.
+das Geburtsdatum,
+2.
+das Geschlecht,
+3.
+die Wohnadresse, soweit vorhanden.
+(5) Die eindeutige Kennung (OID) und der symbolische Bezeichner gemäß Abs. 3 Z 1 lit. b ist anhand der ÖNORM A 2642, „Informationstechnologie – Kommunikation offener Systeme, Verfahren zur Registrierung von Informationsobjekten in Österreich“ vom 1. Jänner 2011 aus der OID des für das Gesundheitswesen zuständigen Bundesministeriums abzuleiten. Von dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin dürfen einem zum Zweck der Vergabe und Verwaltung von Objektidentifikatoren eingerichtete System folgende Daten übermittelt werden:
+1.
+Name sowie akademische Grade, oder die Bezeichnung sowie die Bezeichnung des Rechtsträgers,
+2.
+Identifikatoren, einschließlich der eindeutigen elektronischen Kennzeichen gemäß § 8 E-GovG,
+3.
+Angaben zur beruflichen, postalischen und elektronischen Erreichbarkeit sowie zur Website,
+4.
+die Rolle(n) sowie besondere Befugnisse oder Eigenschaften,
+5.
+die eindeutige Kennung (OID) und den symbolischen Bezeichner,
+6.
+die Staatsangehörigkeit,
+7.
+die Bezeichnung jener Registrierungsstelle (§ 2 Z 4), von der die Daten in den eHVD eingebracht wurden, und gegebenenfalls die Bezeichnung der Herkunftsquelle der Daten sowie
+8.
+das Datum der Aufnahme der Daten in den eHVD sowie das Datum der letzten Berichtigung.
+(6) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat die im eHVD enthaltenen Daten gemäß Abs. 1 mit Ausnahme der jeweiligen Identifikatoren sowie der Staatsangehörigkeit öffentlich zur Verfügung zu stellen.
+(7)
+Der für das Gesundheitswesen zuständige Bundesminister oder der zuständigen Bundesministerin darf
+1.
+den Name sowie die akademische Grade, oder die Bezeichnung sowie die Bezeichnung des Rechtsträgers,
+2.
+die Identifikatoren, einschließlich der eindeutigen elektronischen Kennzeichen gemäß § 8 E-GovG,
+3.
+die Angaben zur beruflichen, postalischen und elektronischen Erreichbarkeit sowie zur Website,
+4.
+die Rolle(n) sowie besondere Befugnisse oder Eigenschaften sowie
+5.
+die eindeutige Kennung (OID) und den symbolischen Bezeichner
+von Gesundheitsdiensteanbietern und ihnen im Sinne des Art. 29 DSGVO unterstellten Personen, die in den in § 9 Abs. 3 Z 1 genannten Berufsregistern geführt werden, an Gesundheitsdiensteanbieter oder deren Auftragsverarbeiter (Art. 4 Z 8 DSGVO) im Umfang des nachzuweisenden Bedarfs übermitteln. Die Übermittlungsempfänger dürfen die Daten ausschließlich für Zwecke gemäß § 9 Abs. 1 Z 1 verarbeiten.“
+18. Nach § 10 wird folgender § 10a samt Überschrift eingefügt:
+„Verzeichnisdienst für die gerichtete ad-hoc-Kommunikation (PGK-VD)
+§ 10a.
+(1) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat als datenschutzrechtlich Verantwortlicher (Art. 4 Z 7 DSGVO) für die Identifizierung aller relevanten Teilnehmer/innen (Abs. 2) im Rahmen der gerichteten ad-hoc-Kommunikation einen Verzeichnisdienst (PGK-VD) zu betreiben.
+(2) Relevante Teilnehmer/innen der gerichteten ad-hoc-Kommunikation sind
+1.
+die im eHVD eingetragenen Gesundheitsdiensteanbieter,
+2.
+die den Gesundheitsdiensteanbietern gemäß Z 1 untergeordneten Organisationseinheiten,
+3.
+die den Gesundheitsdiensteanbietern gemäß Z 1 im Sinne des Art. 29 DSGVO unterstellten Personen, die
+a)
+in den in § 9 Abs. 3 Z 1 genannten Berufsregistern geführt werden oder
+b)
+diese in medizinischen und mit der medizinischen Leistung in Zusammenhang stehenden administrativen Aufgaben unterstützen.
+(3) Im PGK-VD sind die folgenden Daten der Teilnehmer/innen der gerichteten ad-hoc-Kommunikation zu verarbeiten:
+1.
+der Name oder die Bezeichnung,
+2.
+eine allfällige Funktionsbezeichnung,
+3.
+die Angaben zur elektronischen Erreichbarkeit,
+4.
+die eindeutige Kennung (OID) und der symbolische Bezeichner.
+(4) Die Daten gemäß Abs. 3 sind aus dem eHVD zu erheben.
+(5) Gesundheitsdiensteanbieter dürfen im Rahmen der gerichteten ad-hoc-Kommunikation die im PGK-VD gespeicherten Daten ausschließlich zum Zwecke der Suche, Identifikation und Adressierung der Teilnehmer/innen (Abs. 2) verarbeiten.
+(6) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat durch geeignete organisatorische Maßnahmen und nach dem aktuellen Stand der Technik sicherzustellen, dass die Verfügbarkeit, Integrität, Authentizität und Vertraulichkeit sowie ein einheitlicher Qualitätsstandard der Daten gewährleistet wird.
+(7) PGK-Hubs sind die dezentralen Komponenten für die Kommunikation zwischen den Gesundheitsdiensteanbietern, dem PGK-VD und den anderen PGK-Hubs. Sie sind auf Antrag durch den für das Gesundheitswesen zuständigen Bundesminister oder die zuständige Bundesministerin zuzulassen, sofern die in diesem Bundesgesetz und der Verordnung gemäß § 28 Abs. 3 festgelegten Voraussetzungen erfüllt sind. Bei der Antragstellung ist das Gutachten einer Ziviltechnikerin oder eines Ziviltechnikers beizubringen, welches eine Einschätzung der Erfüllung der Zulassungsvoraussetzungen zu enthalten hat.
+(8) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin ist ermächtigt, das Fortbestehen der Zulassungsvoraussetzungen für den Betrieb eines PGK-Hubs gemäß Abs. 8 zu überwachen. Zugelassene PGK-Hubs haben wesentliche Änderungen der für die Zulassung maßgeblichen Umstände bekanntzugeben und die für die Aufsicht erforderlichen Auskünfte, Unterlagen und Nachweise auf Nachfrage vorzulegen. Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin kann insbesondere die Vorlage erneuerter Nachweise der Zulassungsvoraussetzungen verlangen.“
+19. § 13 Abs. 3 Z 7 lautet:
+„7.
+weitere Befunde (§ 2 Z 9 lit. a sublit. dd) gemäß § 28a Abs. 1 Z 2 und 3 durch die dort genannten ELGA-Gesundheitsdiensteanbieter,“
+20. Dem 13 Abs. 3 wird folgende Z 8 samt Schlussteil angefügt:
+„8.
+Befunde von Vorsorge(Gesunden)untersuchungen (§ 2 Z 9 lit. a sublit. ff) durch Angehörige des ärztlichen Berufes (§ 2 Z 10 lit. a),
+wobei der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin für die in Z 7 und Z 8 genannten ELGA-Gesundheitsdaten mittels Verordnung einen späteren Verpflichtungstermin als den 1. Jänner 2026 vorsehen kann.“
+21. § 13 Abs. 3a lautet:
+„(3a) Über Abs. 3 hinaus dürfen zur Sicherstellung der in Abs. 1 genannten Ziele
+1.
+Ergebnisberichte (§ 2 Z 9 lit. g) durch die Gesundheitsberatung 1450 (§ 2 Z 10 lit. g) unter Einhaltung des § 21 Abs. 2a,
+2.
+Pflegesituationsberichte (§ 2 Z 9 lit. a sublit. ee) durch diplomierte Gesundheits- und Krankenpfleger/innen (§ 2 Z 10 lit. i),
+3.
+Medikationsdaten (§ 2 Z 9 lit. b) bei Verordnung und Weiterverordnung durch diplomierte Gesundheits- und Krankenpfleger/innen (§ 2 Z 10 lit. h) und die Angehörigen der gehobenen medizinisch-therapeutisch-diagnostischen Gesundheitsberufe (§ 2 Z 10 lit. k),
+4.
+Laborbefunde (§ 2 Z 9 lit. a sublit. bb) durch Biomedizinische Analytiker/inn/en (§ 2 Z 10 lit. k sublit. aa),
+5.
+Befunde der bildgebenden Diagnostik (§ 2 Z 9 lit. a sublit. cc) durch Radiologietechnolog/inn/en (§ 2 Z 10 lit. k sublit. gg) und
+6.
+Hebammendokumentationen (§ 2 Z 9 lit. a sublit. gg) durch Hebammen (§ 2 Z 10 lit. j)
+gespeichert werden.“
+22. In § 13 wird nach Abs. 4 folgender Abs. 4a eingefügt:
+„(4a) Die Verpflichtung zur Speicherung von Laborbefunden im Rahmen der stationären Behandlung durch Krankenanstalten gilt jedenfalls für diejenigen Befunde, die zur weiteren Behandlung der ELGA-Teilnehmer/innen relevant sind, das sind mikrobiologische und histologische Befunde, Antibiogramme, Speziallabor Auswertungen, relevante Befunde vor Entlassung sowie die in einer Verordnung gemäß § 28a Abs. 1 Z 12 genannten Befunde. Darüber hinaus sind stationär erhobene Laborbefunde nur dann und nur in jenem Umfang in ELGA zu speichern, als dies der ELGA-Gesundheitsdiensteanbieter für erforderlich erachtet.“
+23. In § 17 Abs. 1 wird die Wendung „4. oder 5. Abschnitt“ durch die Wendung „4. bis 6. Abschnitt“ ersetzt.
+24. In § 17 Abs. 2 wird das Wort „Bereichen“ durch das Wort „Supportstellen“ ersetzt.
+25. In § 17 Abs. 3 wird das Wort „Bereiche“ durch das Wort „Supportstelle“ ersetzt.
+26. § 18 Abs. 6 lautet:
+„(6) Ohne erneute Überprüfung der Identität der ELGA-Teilnehmer/innen (Abs. 4) beträgt die Zugriffsdauer für den Zugriff auf ELGA zu den in § 14 Abs. 2 genannten Zwecken
+1.
+90 Tage für
+a)
+Angehörige des ärztlichen Berufes (§ 2 Z 9 lit. a),
+b)
+Angehörige des zahnärztlichen Berufes (§ 2 Z 9 lit. b),
+c)
+Krankenanstalten (§ 2 Z 9 lit. d),
+d)
+Einrichtungen der Pflege (§ 2 Z 9 lit. e),
+e)
+ärztliche Not- und Bereitschaftsdienste (§ 2 Z 9 lit. h),
+f)
+diplomierte Gesundheits- und Krankenpfleger/innen (§ 2 Z 9 lit. i),
+g)
+Hebammen (§ 2 Z 9 lit. j),
+h)
+Angehörige der gehobenen medizinisch-therapeutisch-diagnostischen Gesundheitsberufe (§ 2 Z 9 lit. k) und
+i)
+die ELGA-Ombudsstelle und eHealth-Servicestelle (§ 17 Abs. 2 Z 1 und Z 2),
+2.
+28 Tage für
+a)
+Apotheken (§ 2 Z 9 lit. c),
+b)
+Rettungsdienste (§ 2 Z 9 lit. f) und
+c)
+die Gesundheitsberatung 1450 (§ 2 Z 9 lit. g) sowie
+3.
+365 Tage ausschließlich im Falle einer Erhebung der Identitätsdaten gemäß Abs. 4 Z 4 für Angehörige der gehobenen medizinisch-therapeutisch-diagnostischen Gesundheitsberufe (§ 2 Z 9 lit. k).“
+27. § 18 Abs. 7 lautet:
+„(7) Bei Festlegung eines ELGA-Gesundheitsdiensteanbieters des besonderen Vertrauens (§ 16 Abs. 1 Z 2 lit. c) kann ein ELGA-Teilnehmer oder eine ELGA-Teilnehmerin folgenden ELGA-Gesundheitsdiensteanbietern abweichend von Abs. 6 ohne erneute Überprüfung der Identität eine Zugriffsdauer von bis zu 365 Tagen einräumen:
+1.
+Angehörige des ärztlichen Berufes (§ 2 Z 9 lit. a),
+2.
+Angehörige des zahnärztlichen Berufes (§ 2 Z 9 lit. b),
+3.
+Apotheken (§ 2 Z 9 lit. c),
+4.
+Einrichtungen der Pflege (§ 2 Z 9 lit. e),
+5.
+diplomierte Gesundheits- und Krankenpfleger/innen (§ 2 Z 9 lit. i) und
+6.
+Hebammen (§ 2 Z 9 lit. j).“
+28. In § 19 Abs. 1 wird der Ausdruck „§ 10 Abs. 1 Z 1 bis 8“ durch die Wendung „§ 10 Abs. 1 lit, a bis c und lit. h bis j, Abs. 2 lit. a und b sowie Abs. 3 Z 1 lit. b“ ersetzt.
+29. In § 21 Abs. 2 wird nach der Z 1 folgende Z 1a eingefügt:
+„1a.
+ärztliche Not- und Bereitschaftsdienste (§ 2 Z 10 lit. h) auf alle ELGA-Gesundheitsdaten (§ 2 Z 9),“
+30. § 21 Abs. 2 Z 2 und Z 3 lauten:
+„2.
+Angehörige des zahnärztlichen Berufes (§ 2 Z 10 lit. b) auf medizinische Dokumente und Medikationsdaten (§ 2 Z 9 lit. a und b),
+3.
+Apotheken (§ 2 Z 10 lit. c) auf Medikationsdaten (§ 2 Z 9 lit. b),“
+31. In § 21 Abs. 2 Z 7 wird das Wort „Bereiche“ durch das Wort „Supportstellen“ ersetzt und es entfällt die Wendung „und 2“ .
+32. In § 21 Abs. 2 Z 8 wird die Wortfolge „Medikationsdaten gemäß § 2 Z 9 lit. b sowie“ durch die Wortfolge „alle ELGA-Gesundheitsdaten (§ 2 Z 9),“ ersetzt.
+33. § 21 Abs. 2 Z 9 lautet:
+„9.
+Gesundheitsberatung 1450 (§ 2 Z 10 lit. g) auf alle ELGA-Gesundheitsdaten (§ 2 Z 9),“
+34. Dem § 21 Abs. 2 werden folgende Z 10 bis Z 12 angefügt:
+„10.
+diplomierte Gesundheits- und Krankenpfleger/innen (§ 2 Z 10 lit. i) auf alle ELGA-Gesundheitsdaten (§ 2 Z 9),
+11.
+Hebammen (§ 2 Z 10 lit. j) auf alle ELGA-Gesundheitsdaten (§ 2 Z 9) sowie
+12.
+die Angehörigen der gehobenen medizinisch-therapeutisch-diagnostischen Gesundheitsberufe (§ 2 Z 10 lit. k) auf alle ELGA-Gesundheitsdaten (§ 2 Z 9)“
+35. In § 21 Abs. 2 wird im Schlussteil die Wendung „Z 1 bis Z 9“ durch die Wendung „Z 1 bis Z 12“ ersetzt
+36. In § 21 Abs. 3 Z 3 entfällt die Wortfolge „mit dessen Zustimmung“ .
+37. § 23 Abs. 2 lautet:
+„(2) Der Zugriff auf das Zugangsportal darf ausschließlich über Anwendungen erfolgen, die
+1.
+die Überprüfung der eindeutigen Identität gemäß § 18 Abs. 4 Z 2 gewährleisten und
+2.
+die von dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin mittels Verordnung gemäß § 28a Abs. 1 Z 13 festgelegten Voraussetzungen erfüllen.
+Die Betreiber dieser Anwendungen sind verpflichtet, die ELGA-Teilnehmer/innen darüber zu informieren, dass die ELGA-Gesundheitsdaten auch in der Anwendung verarbeitet werden.“
+38. In § 24b Abs. 3 wird am Ende der Z 7 das Wort „und“ durch einen Beistrich und am Ende der Z 8 der Beistrich durch das Wort „und“ ersetzt; es wird folgende Z 9 angefügt:
+„9.
+Angehörige des zahnärztlichen Berufes,“
+39. In § 24c Abs. 2 wird im Schlussteil das Wort „Dokumentationsflicht“ durch das Wort „Dokumentationspflicht“ ersetzt und folgender Satz wird angefügt:
+„§ 51 Abs. 4 und Abs. 5 ÄrzteG 1998 findet keine Anwendung.“
+40. In § 24c Abs. 4 wird nach dem Wort „Krankenpfleger/innen“ ein Beistrich eingefügt und es entfällt der Beistrich nach dem Wort „Apothekengesetzes“ .
+41. § 24e Abs. 7 lautet:
+„(7) Bürger/innen haben das Recht vom jeweils impfenden eImpf-Gesundheitsdiensteanbieter
+1.
+die Dokumentation von Impfungen im Sinne des Art. 31 der Internationalen Gesundheitsvorschriften (IGV, BGBl. III Nr. 98/2008) im internationalen Impfausweis (Internationale Bescheinigungen über Impfungen und Impfbuch der WHO) zu verlangen; der Eintrag im internationalen Impfausweis hat in diesem Fall zusätzlich zur Speicherung gemäß § 24c Abs. 2 zu erfolgen,
+2.
+die Speicherung einer Impfung im zentralen Impfregister zu verlangen, für die mit Verordnung gemäß § 28b Abs. 2 Z 2 lit. b noch kein Zeitpunkt für die verpflichtende Speicherung im zentralen Impfregister festgelegt ist.“
+42. In § 24f Abs. 2 wird im Schlussteil die Zahl „28“ durch die Zahl „90“ ersetzt.
+43. In § 24h Abs. 3 entfällt die Wortfolge „oder einem eImpf-Gesundheitsdiensteanbieter“ .
+44. In § 26 Abs. 2 wird die Bezeichnung „BGBl. I Nr. 36/2010“ durch die Bezeichnung „BGBl. I Nr. 103/2010“ ersetzt.
+45. Dem § 26 wird folgender Abs. 25 angefügt:
+„(25) In der Fassung des Bundesgesetzes BGBl. I Nr. xxx/202x treten in Kraft:
+1.
+der Eintrag im Inhaltsverzeichnis, § 2 Z 5, Z 9, Z 10 lit. b, Z 14 sowie Z 31 und Z 32, § 9 Abs. 2, Abs. 3 Z 1 lit. e, Z 2 lit. a und Z 3, Abs. 3a, Abs. 3b sowie Abs. 4, § 10 und § 10a samt jeweiliger Überschrift, § 13 Abs. 3 und Abs. 4a, § 17 Abs. 1 bis Abs. 3, § 19 Abs. 1, § 21 Abs. 2 Z 2, Z 3, Z 7 sowie Z 9 und Abs. 3 Z 3, § 23 Abs. 2, § 24c Abs. 2 (Schlussteil) und Abs. 4, § 24e Abs. 7, § 24h Abs. 3, § 28 Abs. 1 und Abs. 3, § 28a Abs. 1 Z 2 lit. c, Z 7 und Z 10 bis Z 13 sowie § 28d Abs. 1 mit dem auf den Tag der Kundmachung folgenden Tag,
+2.
+§ 24f Abs. 2 mit 1. Juli 2027,
+3.
+§ 2 Z 10 lit. f bis lit. k, § 9 Abs. 3 Z 1 lit. h bis lit. j, § 18 Abs. 6 und Abs. 7, § 21 Abs. 2 Z 1a, Z 8, Z 10 bis Z 12 sowie der Schlussteil des Abs. 2 und § 24b Abs. 3 mit 15. Oktober 2027 und
+4.
+§ 13 Abs. 3a mit 15. März 2028.“
+46. In § 28 Abs. 1 Z 1 wird die Wortfolge „von Gesundheitsdiensteanbietern“ durch die Wendung „gemäß § 2 Z 5“ ersetzt.
+47. § 28 Abs. 3 lautet:
+„(3) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat auf Grundlage des 3. Abschnitts mit Verordnung Folgendes festzulegen:
+1.
+allenfalls weitere Anwendungen, die die Datenverarbeitung gemäß § 12b Abs. 1 ermöglichen,
+2.
+den Auftragsverarbeiter (Art. 4 Z 8 DSGVO) für den PGK-VD gemäß § 10a und
+3.
+die näheren Voraussetzungen und das Verfahren für die Zulassung von PGK-Hubs gemäß § 10a Abs. 7 und 8 betreffend
+a)
+Art, Umfang, Gültigkeitsdauer, Aktualisierung und Wiederverwendbarkeit der für die Zulassung und die Aufsicht erforderliche Nachweise sowie die Berücksichtigung geeigneter Gutachten,
+b)
+die Erstellung, Veröffentlichung, eindeutige Kennzeichnung, Versionierung, Verbindlicherklärung und Übergangsfristen technischer Spezifikationen und sicherheitsbezogener Anforderungen,
+c)
+die laufenden Mitwirkungs-, Änderungs- und Nachweispflichten der Betreiber von PGK-Hubs sowie die ordentliche und anlassbezogene Überprüfung des Fortbestehens der Zulassungsvoraussetzungen sowie
+d)
+die näheren Voraussetzungen und das Verfahren für Aussetzung, Reaktivierung und Widerruf der Zulassung.“
+48. In § 28a Abs. 1 Z 2 wird im Einleitungssatz die Wortfolge „Struktur und Format“ durch die Wortfolge „Inhalt, Struktur und Format“ ersetzt und der lit. c wird die Wortfolge „insbesondere Befunde im Rahmen des Eltern-Kind-Pass-Untersuchungsprogramms sowie Angaben zu schulärztlichen Untersuchungen,“ angefügt.
+49. In § 28a Abs. 1 Z 7 wird das Wort „Bereichen“ durch das Wort „Supportstellen“ ersetzt.
+50. In § 28a Abs. 1 wird am Ende der Z 10 das Wort „sowie“ durch einen Beistrich und am Ende der Z 11 der Punkt durch einen Beistrich ersetzt; es werden folgende Z 12 und Z 13 angefügt:
+„12.
+allenfalls weitere Arten von Laborbefunden, die im Rahmen der stationären Behandlung durch Krankenanstalten gespeichert werden müssen sowie
+13.
+die Voraussetzungen, die die Betreiber von Anwendungen für den Zugriff auf das Zugangsportal gemäß § 23 Abs. 2 einzuhalten haben.“
+51. In § 28d Abs. 1 wird die Wendung „Vor Erlassung einer Verordnung gemäß § 28a und § 28b Abs. 1 hat“ durch die Wendung „Sofern mit einer Verordnung gemäß § 28a und § 28b Abs. 1 nicht ausschließlich redaktionelle Anpassungen vorgenommen werden, hat vor deren Erlassung“ ersetzt.

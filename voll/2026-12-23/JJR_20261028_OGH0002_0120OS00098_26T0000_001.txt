@@ -1,0 +1,16 @@
+RIS Dokument Gericht
+OGH
+Rechtssatznummer
+RS0153245
+Entscheidungsdatum
+28.10.2026
+Geschäftszahl
+12Os98/26t
+Norm
+StGB §126a
+Rechtssatz
+Die beschädigten Daten müssen demnach einen messbaren wirtschaftlichen Wert haben; Taterfolg ist der Schaden am Vermögen des Datenberechtigten, worauf sich auch der Schädigungsvorsatz zu beziehen hat.
+Entscheidungstexte
+TE OGH 2026-10-28 12 Os 98/26t
+European Case Law Identifier
+ECLI:AT:OGH0002:2026:RS0153245

@@ -1,0 +1,45 @@
+RIS Dokument BUNDESGESETZBLATT
+FÜR DIE REPUBLIK ÖSTERREICH
+Jahrgang 2026
+Ausgegeben am 23. Dezember 2026
+Teil II
+384. Verordnung:
+NFSDL-Ausnahme-Verordnung
+384. Verordnung des Vorstands der E-Control über Ausnahmen für die Beschaffung nicht frequenzgebundener Systemdienstleistungen durch Netzbetreiber (NFSDL-Ausnahme-Verordnung – NFSDL-AV)
+Aufgrund § 141 Abs. 7 des Bundesgesetzes zur Regelung der Elektrizitätswirtschaft (Elektrizitätswirtschaftsgesetz – ElWG), BGBl. I Nr. 91/2025, wird verordnet:
+Regelungsgegenstand
+§ 1.
+(1) Diese Verordnung regelt Ausnahmen von der Pflicht der Netzbetreiber, nicht frequenzgebundene Systemdienstleistungen marktgestützt gemäß § 141 Abs. 1 Elektrizitätswirtschaftsgesetz (ElWG), BGBl. I Nr. 91/2025, zu beschaffen.
+(2) Soweit in dieser Verordnung nichts anderes festgelegt wird, gelten die Begriffsbestimmungen gemäß § 6 Abs. 1 ElWG.
+Ausnahmen für die Beschaffung nicht frequenzgebundener Systemdienstleistungen
+§ 2.
+Folgende Arten nicht frequenzgebundener Systemdienstleistungen sind von einer marktgestützten Beschaffung gemäß § 141 Abs. 1 ElWG ausgenommen:
+1.
+statische und dynamische Spannungsregelung,
+2.
+Einspeisung von dynamischem Blindstrom,
+3.
+Trägheit der lokalen Netzstabilität,
+4.
+Kurzschlussstrom,
+5.
+Phasenwinkelkorrektur,
+6.
+Oberschwingungskompensation,
+7.
+Schwarzstartfähigkeit sowie
+8.
+Inselbetriebsfähigkeit.
+Transparenz und Evaluierung
+§ 3.
+(1) Übertragungsnetzbetreiber, die nicht frequenzgebundene Systemdienstleistungen beschaffen müssen, haben transparent darzustellen, inwieweit in ihrem Netz Bedarf nach den nicht frequenzgebundenen Systemdienstleistungen besteht. Zu den nicht frequenzgebundenen Systemdienstleistungen gemäß § 2 Z 1, 7 und 8 haben Übertragungsnetzbetreiber, die diese Systemdienstleistungen für ihr Netz benötigen, ihre Bedarfe sowie die jährlichen Beschaffungskosten darzulegen und zu erläutern, über welche nicht marktbasierte Beschaffungsinstrumente der Bedarf gedeckt wird, und ob und wie Netzbenutzer an der Erbringung teilnehmen können.
+(2) Netzbetreiber haben, beginnend mit 1. Juli 2029, der Regulierungsbehörde alle drei Jahre eine Evaluierung von marktgestützten Beschaffungsmöglichkeiten nicht frequenzgebundener Systemdienstleistungen vorzulegen, für welche eine Ausnahme gilt. In dieser Evaluierung ist auch darzulegen,
+1.
+ob und inwiefern durch eine marktgestützte Beschaffung dieser nicht frequenzgebundenen Systemdienstleistungen nachhaltige Effizienzsteigerungen zu erwarten sind und
+2.
+ob und inwiefern eine bestmögliche marktgestützte und diskriminierungsfreie Beschaffung dieser nicht frequenzgebundenen Systemdienstleistungen zu schwerwiegenden Marktverzerrungen oder stärkeren Engpässen führen könnte.
+Übergangsbestimmungen und Inkrafttreten
+§ 4.
+(1) Eine Ausnahme gemäß § 2 gilt für jeweils drei Jahre. Sofern eine Ausnahme nicht vor Ablauf dieser Frist aufgehoben oder beendet wird, verlängert sie sich um weitere drei Jahre.
+(2) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Tag in Kraft.
+Haber Strebl

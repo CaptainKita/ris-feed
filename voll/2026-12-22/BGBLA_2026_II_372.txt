@@ -1,0 +1,87 @@
+RIS Dokument BUNDESGESETZBLATT
+FÜR DIE REPUBLIK ÖSTERREICH
+Jahrgang 2026
+Ausgegeben am 21. Dezember 2026
+Teil II
+372. Verordnung:
+Änderung der Systemnutzungsentgelte-Grundsatzverordnung
+372. Verordnung des Vorstandes der E-Control, mit der die Systemnutzungsentgelte-Grundsatzverordnung geändert wird
+Aufgrund des § 135 Abs. 1 des Elektrizitätswirtschaftsgesetzes, BGBl. I Nr. 91/2025, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 98/2026, wird verordnet:
+Die Systemnutzungsentgelte-Grundsatzverordnung, BGBl. II Nr. 299/2026, wird wie folgt geändert:
+1. § 6 Abs. 3a lautet:
+„(3a) Abweichend von Abs. 2 und 3 ist für nicht gemessene Kunden gemäß § 5 Abs. 1 Z 6 der Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025, ein pauschaler Betrag in Euro je Zählpunkt als Monatsleistungspreis und für die übrigen Entnehmer auf der Netzebene 7 ein einheitlicher Monatsleistungspreis in Cent/kW je Netzbereich in der Tarifverordnung für folgende Zeiträume festzulegen:
+1.
+im Netzbereich Burgenland von 1. Jänner 2027 bis 31. Dezember 2027;
+2.
+im Netzbereich Kärnten von 1. Jänner 2027 bis 30. Juni 2027;
+3.
+im Netzbereich Klagenfurt von 1. Jänner 2027 bis 30. Juni 2027;
+4.
+im Netzbereich Niederösterreich von 1. Jänner 2027 bis 31. Dezember 2027;
+5.
+im Netzbereich Oberösterreich von 1. Jänner 2027 bis 31. Dezember 2027;
+6.
+im Netzbereich Linz von 1. Jänner 2027 bis 31. Dezember 2027;
+7.
+im Netzbereich Salzburg von 1. Jänner 2027 bis 30. September 2027;
+8.
+im Netzbereich Steiermark von 1. Jänner 2027 bis 31. Dezember 2027;
+9.
+im Netzbereich Graz von 1. Jänner 2027 bis 31. Dezember 2027;
+10.
+im Netzbereich Tirol von 1. Jänner 2027 bis 31. Dezember 2027;
+11.
+im Netzbereich Innsbruck von 1. Jänner 2027 bis 31. Dezember 2027;
+12.
+im Netzbereich Vorarlberg von 1. Jänner 2027 bis 31. Dezember 2027;
+13.
+im Netzbereich Wien von 1. Jänner 2027 bis 31. Dezember 2027;
+14.
+im Netzbereich Kleinwalsertal von 1. Jänner 2027 bis 30. Juni 2028.“
+2. § 7 Abs. 4a lautet:
+„(4a) Abweichend von Abs. 2 bis 4 ist für nicht gemessene Kunden gemäß § 5 Abs. 1 Z 6 SNE-V 2018 ein gesonderter Arbeitspreis, ein gesonderter SNAP und ein gesonderter WiNAP je Netzbereich in der Tarifverordnung für folgende Zeiträume festzulegen:
+1.
+im Netzbereich Burgenland von 1. Jänner 2027 bis 31. Dezember 2027;
+2.
+im Netzbereich Kärnten von 1. Jänner 2027 bis 30. Juni 2027;
+3.
+im Netzbereich Klagenfurt von 1. Jänner 2027 bis 30. Juni 2027;
+4.
+im Netzbereich Niederösterreich von 1. Jänner 2027 bis 31. Dezember 2027;
+5.
+im Netzbereich Oberösterreich von 1. Jänner 2027 bis 31. Dezember 2027;
+6.
+im Netzbereich Linz von 1. Jänner 2027 bis 31. Dezember 2027;
+7.
+im Netzbereich Salzburg von 1. Jänner 2027 bis 30. September 2027;
+8.
+im Netzbereich Steiermark von 1. Jänner 2027 bis 31. Dezember 2027;
+9.
+im Netzbereich Graz von 1. Jänner 2027 bis 31. Dezember 2027;
+10.
+im Netzbereich Tirol von 1. Jänner 2027 bis 31. Dezember 2027;
+11.
+im Netzbereich Innsbruck von 1. Jänner 2027 bis 31. Dezember 2027;
+12.
+im Netzbereich Vorarlberg von 1. Jänner 2027 bis 31. Dezember 2027;
+13.
+im Netzbereich Wien von 1. Jänner 2027 bis 31. Dezember 2027;
+14.
+im Netzbereich Kleinwalsertal von 1. Jänner 2027 bis 30. Juni 2028.“
+3. § 9 Abs. 2 lautet:
+„(2) Der Leistungspreis eines teilnehmenden Netzbenutzers bei gemeinsamer Energienutzung im Nahebereich gemäß § 70 Abs. 6 Z 1 bis 4 ElWG sowie eines aktiven Kunden, der den in seiner Eigenversorgungsanlage erzeugten Strom gemäß § 65 Abs. 2 ElWG an einem anderen, mit der Eigenversorgungsanlage im Sinne des § 70 Abs. 6 Z 1 bis 4 ElWG verbundenen Standort verbraucht, bemisst sich anhand der Viertelstundenleistungswerte in Entnahmerichtung, verringert um jenen Betrag, der dem Netzbenutzer in der jeweiligen Viertelstunde aus der gemeinsamen Energienutzung oder der Eigenversorgungsanlage im Nahebereich in Entnahmerichtung zuzuordnen ist.“
+4. § 9 Abs. 3 lautet:
+„(3) Für die Bestimmung des Arbeitspreises eines teilnehmenden Netzbenutzers in Bezug auf aus der gemeinsamen Energienutzung im Nahebereich zugeordnete Energie sowie in Bezug auf Energie aus einer Eigenversorgungsanlage, die gemäß § 65 Abs. 2 ElWG an einem anderen Standort im Nahebereich verbraucht wird, sind in der Tarifverordnung, abhängig von der genutzten Infrastruktur gemäß § 70 Abs. 6 Z 1 bis 4 ElWG, prozentuelle Abschläge auf den Arbeitspreis gemäß § 7 Abs. 2 für alle Netzbereiche einheitlich festzulegen. Auf den SNAP und den WiNAP sind diese Abschläge nicht anzuwenden.“
+5. § 14 Abs. 3 lautet:
+„(3) Insofern für die Verrechnung des Netzanschlussentgelts eine Leistungsgröße heranzuziehen ist, ist dabei auf die netzwirksame Leistung abzustellen.“
+6. § 18 Abs. 2 lautet:
+„(2) In der Tarifverordnung ist der pauschale Anteil in Euro/kW oder Euro/MW je Netzebene und Netzbereich festzulegen. Dabei können mehrere Tarifstufen je Netzebene vorgesehen werden. Für die Bemessung des pauschalen Anteils ist die Netzebene des technisch geeigneten Anschlusspunktes im öffentlichen Netz maßgeblich.“
+7. § 28 lautet:
+„ § 28.
+(1) Eine Aufteilung der Netzentgelte ist, unbeschadet der Rundungsregeln in Abs. 2, der Möglichkeiten zur Teil- oder Ratenzahlung und Vorgaben zur Aliquotierung, nicht zulässig.
+(2) Leistungswerte und Arbeitswerte sind für die Zwecke der Verrechnung kaufmännisch auf zwei Nachkommastellen zu runden.“
+8. Dem § 32 wird folgender Abs. 6 angefügt:
+„(6) § 6 Abs. 3a, § 7 Abs. 4a, § 9 Abs. 2 und 3, § 14 Abs. 3, § 18 Abs. 2, § 28 und § 33 Abs. 3, jeweils in der Fassung der Verordnung BGBl. II Nr. 372/2026, treten mit 1. Jänner 2027 in Kraft.“
+9. Dem § 33 wird folgender Abs. 3 angefügt:
+„(3) § 6 Abs. 3a und 3b sowie § 7 Abs. 4a und 4b treten mit Ablauf des 30. Juni 2028 außer Kraft.“
+Haber Strebl

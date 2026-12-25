@@ -1,0 +1,156 @@
+RIS Dokument Entwurf
+Bundesgesetz, mit dem das Allgemeine Sozialversicherungsgesetz, das Beamten-Kranken- und Unfallversicherungsgesetz, das Selbständigen-Sozialversicherungsgesetz und das Primärversorgungsgesetz geändert werden
+Der Nationalrat hat beschlossen:
+Artikel 1
+Änderung des Allgemeinen Sozialversicherungsgesetzes
+Das Allgemeine Sozialversicherungsgesetz – ASVG, BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. xxx/2026, wird wie folgt geändert:
+1. Im § 30a Abs. 1 wird der Punkt am Ende der Z 39 durch einen Strichpunkt ersetzt und folgende Z 40 angefügt:
+„40.
+über die verpflichtende Nutzung ausgewählter e-card-Services. Die Richtlinien sind für die Vertragspartner/innen (§§ 338 ff) verbindlich und vom Dachverband im übertragenen Wirkungsbereich zu erlassen; bei der Erlassung unterliegt der Dachverband den Weisungen der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz.“
+2. § 31a Abs. 2 lautet:
+„(2) Das ELSY hat Datenschutz und Datensicherheit zu gewährleisten. Die innerhalb des ELSY zu verwendenden Chipkarten sind bundesweit einheitlich und als Schlüsselkarte zu gestalten. Die Schlüsselfunktion innerhalb des ELSY hat auch mit Hilfe der Funktion des Elektronischen Identitätsnachweises (E-ID, § 2 Z 10 E-GovG) ausgeführt zu werden, wobei für anspruchsberechtigte Angehörige vor Vollendung des 14. Lebensjahres die Schlüsselfunktion über den E-ID des/der Versicherten ausgeführt wird. In diesem Fall wird eine allfällige Verwendungs- oder Vorlagepflicht der innerhalb des ELSY zu verwendenden Chipkarten hinsichtlich dieser Funktion durch die Verwendung des E-ID erfüllt.“
+3. Im § 31a Abs. 11 wird nach dem ersten Satz folgender Satz eingefügt:
+„Ebenso sind in der Krankenordnung Sicherheitsvorkehrungen und regelmäßige Überprüfungen für die Ausführung der Schlüsselfunktion von anspruchsberechtigten Angehörigen vor Vollendung des 14. Lebensjahres über den E-ID des/der Versicherten gemäß Abs. 2 vorzusehen.“
+4. Nach § 31d wird folgender § 31e samt Überschrift eingefügt:
+„Terminserviceplattform
+§ 31e.
+Der Dachverband hat bis 1. Jänner 2028 eine Terminserviceplattform einzurichten und zu betreiben. Die Krankenversicherungsträger sind ab diesem Zeitpunkt verpflichtet diese zu nutzen. Die Terminserviceplattform ist auch an 1450 anzubinden und auf diesem Wege für Versicherte und Anspruchsberechtigte sowie Gesundheitsdiensteanbieter/innen zu erreichen.“
+5. Nach § 84c wird folgender § 84d samt Überschrift eingefügt:
+„Einschreibmodell
+§ 84d.
+Der/die Versicherte oder anspruchsberechtigte Angehörige kann sich bei einer/einem Vertragsärztin/Vertragsarzt für Allgemeinmedizin bzw. Vertragsfachärztin/Vertragsfacharzt für Allgemeinmedizin und Familienmedizin, Vertragsgruppenpraxis für Allgemeinmedizin (und Familienmedizin) oder einer Primärversorgungseinheit nach dem Primärversorgungsgesetz registrieren lassen (Einschreibmodell). Näheres hat der jeweilige Krankenversicherungsträger in der Satzung zu regeln.“
+6. Die bisherigen § 84d und § 84e erhalten die Paragraphenbezeichnungen § 84e und § 84f.
+7. Im § 149 erhält der bisherige Abs. 3b die Bezeichnung Abs. 3c und folgender Abs. 3b wird eingefügt:
+„(3b) Abweichend von Abs. 3a gilt für die Jahre 2027 bis 2031 Folgendes:
+1.
+Die Pauschalbeträge in den Jahren 2027 und 2028 sind nicht zu erhöhen.
+2.
+Im Jahr 2029 ist der Pauschalbetrag des Jahres 2026 um jenen Prozentsatz zu erhöhen, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem Jahr 2028 gestiegen sind; von dem sich daraus ergebenden Betrag sind 5 Millionen Euro in Abzug zu bringen.
+3.
+Im Jahr 2030 ist der für das Jahr 2029 maßgebliche Jahresbetrag um jenen Prozentsatz zu erhöhen, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem Jahr 2029 gestiegen sind; von dem sich daraus ergebenden Betrag sind 5 Millionen Euro in Abzug zu bringen.
+4.
+Im Jahr 2031 ist der für das Jahr 2030 maßgebliche Jahresbetrag um jenen Prozentsatz zu erhöhen, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem Jahr 2030 gestiegen sind; von dem sich daraus ergebenden Betrag sind 5 Millionen Euro in Abzug zu bringen.
+5.
+Die Pauschalbeträge ab dem Jahr 2032 errechnen sich aus dem jeweiligen Jahresbetrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind.
+Folgende Beträge sind bis zu den angeführten Terminen zu errechnen und dem Bund sowie der Bundesgesundheitsagentur bekanntzugeben:
+a.
+für die Jahre 2028 bis 2031 der vorläufige Betrag bis zum 31. Jänner des betroffenen Jahres, also erstmals bis zum 31. Jänner 2028,
+b.
+für die Jahre 2027 bis 2031 der Betrag der endgültigen Abrechnung bis zum 31. Jänner des jeweiligen folgenden Jahres, also erstmals bis zum 31. Jänner 2028.“
+8. Im § 341 wird nach Abs. 3 folgender Abs. 3a eingefügt:
+„(3a) Erreicht eine/ein Wahlärztin/Wahlarzt Versorgungswirksamkeit, muss dieser/diesem unabhängig von den Planungsvorgaben des RSG (§ 21 G-ZG) zur Sicherstellung oder Verbesserung des Sachleistungsangebotes von den Krankenversicherungsträgern nach diesem oder einem anderen Bundesgesetz gemeinsam der Abschluss eines Einzelvertrages angeboten werden. Der Inhalt des Gesamtvertrages ist auch Inhalt dieser Verträge. Die/der Wahlärztin/Wahlarzt kann dieses Vertragsanbot binnen eines Jahres ab erstmaliger Anbotstellung bei sonstigem Wegfall annehmen.“
+9. Im § 342 Abs. 1 wird der Punkt am Ende der Z 10 durch einen Strichpunkt ersetzt und es wird folgende Z 11 angefügt:
+„11.
+die Terminserviceplattform nach § 31e.“
+10. Die Überschrift zu § 342b lautet:
+„Primärversorgungsgesamtverträge für Primärversorgungseinheiten betreffend ärztliche Hilfe“
+11. § 342b Abs. 1 lautet:
+„(1) Die Beziehungen der Träger der Krankenversicherung nach diesem oder einem anderen Bundesgesetz zu Primärversorgungseinheiten im Sinne des Primärversorgungsgesetzes, sofern diese nicht in der Organisationsform von selbständigen Ambulatorien (§ 2 Abs. 1 Z 5 KAKuG) betrieben werden, werden betreffend die ärztliche Hilfe, unbeschadet des Abs. 4, durch bundesweit einheitliche Gesamtverträge geregelt. Für die im § 2 Abs. 2 des Primärversorgungsgesetzes angeführten Fachrichtungen ist jeweils ein eigener Gesamtvertrag abzuschließen. Diese Gesamtverträge sind für die Träger der Krankenversicherung durch den Dachverband mit der Österreichischen Ärztekammer auf unbestimmte Zeit abzuschließen. Sie können vom Dachverband und der Österreichischen Ärztekammer zum Ende eines jeden Kalenderhalbjahres unter Einhaltung einer dreimonatigen Kündigungsfrist schriftlich gekündigt werden.“
+12. Im § 342b Abs. 2 wird im ersten Satz die Wortfolge „Der Gesamtvertrag hat“ durch die Wortfolge „Die Gesamtverträge haben“ , in Z 8 die Wortfolge „des Gesamtvertrags und seiner Abänderungen“ durch die Wortfolge „der Gesamtverträge und ihrer Abänderungen“ ersetzt und am Ende der Z 9 der Punkt durch einen Strichpunkt ersetzt sowie folgende Z 10 angefügt:
+„10.
+die Terminserviceplattform nach § 31e.“
+13. Im § 342b Abs. 3 zweiter Satz wird die Wortfolge „im Gesamtvertrag“ durch die Wortfolge „in den Gesamtverträgen“ ersetzt.
+14. § 342b Abs. 4 vierter bis letzter Satz lautet:
+„Die gesamtvertraglichen Honorarvereinbarungen sind Teil der Gesamtverträge nach Abs. 1. Die Kündigung einer gesamtvertraglichen Honorarvereinbarung für ein Bundesland ist nur durch die Österreichische Gesundheitskasse bzw. die jeweilige Landesärztekammer möglich. Eine solche Kündigung bewirkt die Kündigung der gesamtvertraglichen Honorarvereinbarung lediglich für dieses Bundesland. Die Kündigung eines bundesweiten Gesamtvertrags wird hierdurch nicht bewirkt, dieser ist jedoch für die Vertragspartner/innen dieses Bundeslandes nicht anwendbar. Die Kündigung der gesamtvertraglichen Honorarvereinbarung eines Sonderversicherungsträgers bewirkt nur die Kündigung dessen gesamtvertraglicher Honorarvereinbarung, sodass der jeweilige bundesweite Gesamtvertrag im jeweiligen Bundesland lediglich für die Vertragspartner/innen des jeweiligen Sonderversicherungsträgers nicht anwendbar ist.“
+15. § 342b Abs. 5 letzter Satz lautet:
+„Ebenso können Gegenstände eines Gesamtvertrags nach Abs. 2 konkretisiert werden, insoweit sich ein Gesamtvertrag auf die Regelung von Grundzügen beschränkt.“
+16. Im § 342c Abs. 7 erster Satz wird das Wort „dreimonatigen“ durch das Wort „sechsmonatigen“ ersetzt.
+17. § 342c Abs. 8 vierter Satz wird durch folgende Sätze ersetzt:
+„Einem Einspruch kommt, mit Ausnahme im Falle der Z 4, aufschiebende Wirkung im Ausmaß von sechs Monaten ab Einbringung zu. Im Falle der Z 4 hat der Einspruch bis zum Tag der Entscheidung der Landesschiedskommission aufschiebende Wirkung.“
+18. Im § 343 wird nach Abs. 1a folgender Abs. 1b eingefügt:
+„(1b) Einzelverträge mit Ärztinnen/Ärzten können mit einem Umfang von weniger als einer Planstelle (ein ärztliches Vollzeitäquivalent) abgeschlossen werden (Teil-Einzelverträge). Der Umfang der Planstelle ist im Teil-Einzelvertrag festzulegen. Planstellen können ganz oder anteilig für Teil-Einzelverträge vorgesehen werden. Für die Besetzung der Planstelle ist prozentmäßig eine Bandbreite festzulegen, innerhalb derer die Bewerbung liegen muss und 50% nicht unterschreiten darf. Im Umfang einer Stelle können auch mehrere Teil-Einzelverträge abgeschlossen werden. Zur strukturierten Zusammenarbeit können mehrere Teil-Einzelverträge auch an einer Ordinationsstätte ausgeübt werden. Eine Tätigkeit im Rahmen eines Teil-Einzelvertrages schließt eine sonstige wahlärztliche Tätigkeit an derselben Ordinationsstätte aus.“
+19. § 343 Abs. 4 lautet:
+„(4) Das Vertragsverhältnis kann unbeschadet der Bestimmungen der Abs. 2 und 3 von beiden Teilen unter Einhaltung einer sechsmonatigen Kündigungsfrist zum Ende eines Kalendervierteljahres gekündigt werden. Der Krankenversicherungsträger kann nur wegen wiederholter nicht unerheblicher oder wegen schwerwiegender Vertrags- oder Berufspflichtverletzungen unter Angabe der Gründe schriftlich kündigen. Als schwerwiegende Vertrags- oder Berufspflichtverletzungen sind etwa die Verrechnung nicht erbrachter Leistungen oder die Verletzung der Pflicht zur persönlichen Ausübung der ärztlichen Tätigkeit anzusehen. Der gekündigte Arzt/die gekündigte Ärztin oder die gekündigte Vertrags-Gruppenpraxis kann innerhalb von zwei Wochen die Kündigung bei der Landesschiedskommission mit Einspruch anfechten. Die Landesschiedskommission hat innerhalb von sechs Monaten nach Einlangen des Einspruches über diesen zu entscheiden. Einem Einspruch kommt aufschiebende Wirkung im Ausmaß von sechs Monaten ab Einbringung zu. Eine Vertrags-Gruppenpraxis kann die Kündigung des Einzelvertrages abwenden, wenn sie innerhalb von acht Wochen ab Rechtskraft der Kündigung jenen Gesellschafter/jene Gesellschafterin, der/die ausschließlich den jeweiligen Kündigungsgrund gesetzt hat, aus der Vertrags-Gruppenpraxis ausschließt. Eine vom gekündigten Arzt/von der gekündigten Ärztin (von der gekündigten Gruppenpraxis) eingebrachte Beschwerde an das Bundesverwaltungsgericht hat ohne Zustimmung des Krankenversicherungsträgers keine aufschiebende Wirkung.“
+20. Im § 343d Abs. 1 wird am Ende der Z 3 der Ausdruck „ und“ durch einen Beistrich ersetzt, am Ende der Z 4 wird der Punkt durch den Ausdruck „ und“ ersetzt und folgende Z 5 angefügt:
+„5.
+in § 342e Abs. 1 an die Stelle der angestellten Ärztinnen/Ärzte nach § 47a des Ärztegesetzes 1998 die angestellten Angehörigen des zahnärztlichen Berufs nach § 24a ZÄG treten.“
+21. Im § 343d Abs. 2 Z 1 wird die Wort- und Zeichenfolge „in den Verfahren nach den §§ 344 Abs. 2 und 345“ durch die Wort- und Zeichenfolge „im Verfahren nach § 345“ ersetzt.
+22. § 343d Abs. 2 Z 2 lautet:
+„2.
+die Kanzleigeschäfte der Landesschiedskommissionen (§ 345) kalenderjährlich abwechselnd von der Österreichischen Gesundheitskasse und den jeweils zuständigen Landeszahnärztekammern zu führen sind.“
+23. § 344 samt Überschrift entfällt.
+24. § 345 Abs. 2 Z 2 lautet:
+„2.
+zur Schlichtung und Entscheidung von Streitigkeiten, die in rechtlichem oder tatsächlichem Zusammenhang mit dem Einzelvertrag stehen, einschließlich der Entscheidung über die Wirksamkeit einer Kündigung gemäß §§ 342c Abs. 8 und 11 sowie 343 Abs. 4.“
+25. Im § 347 Abs. 1, 3 und 7 wird jeweils der Ausdruck „§§ 344 bis“ durch den Ausdruck „§§ 345 und“ ersetzt.
+26. § 347 Abs. 2 lautet:
+„(2) Die in den Kommissionen nach den §§ 345 und 346 tätigen Richter/innen des Dienststandes und des Ruhestandes erhalten eine Entschädigung deren Höhe von der Bundesministerin für Justiz im Einvernehmen mit der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz festgesetzt wird. Die übrigen Mitglieder dieser Kommissionen üben ihre Tätigkeit ehrenamtlich aus. Diese Regelung gilt sinngemäß auch für die Stellvertreter/innen der Mitglieder der Kommissionen nach den §§ 345 und 346, falls sie in dieser Funktion tätig werden.“
+27. § 347 Abs. 4 lautet:
+„(4) Die in den §§ 345 und 346 vorgesehenen Kommissionen fassen ihre Beschlüsse mit Stimmenmehrheit; eine Stimmenthaltung ist nicht zulässig. Im Übrigen sind die Geschäftsordnungen dieser Kommissionen von der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung zu regeln.“
+28. § 347 Abs. 6 dritter Satz lautet:
+„Die Kanzleigeschäfte der Landesschiedskommissionen (§ 345) sind kalenderjährlich abwechselnd von den zuständigen Ärztekammern und der Österreichischen Gesundheitskasse zu führen.“
+29. Im § 347a entfällt die Wort- und Zeichenfolge „der Paritätischen Schiedskommissionen, “ .
+30. § 347b Abs. 2 vierter Satz lautet:
+„Im Falle von Beschwerden gegen Bescheide der Landesschiedskommissionen gemäß § 345 Abs. 2 Z 2 dürfen Versicherungsvertreter/Versicherungsvertreterinnen und Arbeitnehmer/Arbeitnehmerinnen jenes Versicherungsträgers sowie Angehörige und Arbeitnehmer/Arbeitnehmerinnen jener Ärztekammer, die Vertragsparteien des Gesamtvertrages sind, auf dem ein streitgegenständlicher Einzelvertrag beruht, im jeweiligen Verfahren nicht Laienrichter/Laienrichterin sein.“
+31. Nach § 349 Abs. 2c wird folgender Abs. 2d eingefügt:
+„(2d) Die Beziehungen der Träger der Krankenversicherung zu einer Ambulanten Gesundheitsklinik (AGK) gemäß §§ 42f ff KAKuG werden durch AGK-Verträge geregelt. In diesen AGK-Verträgen werden die Festlegungen des RSG (§ 21 G-ZG) umgesetzt. Für den rechtswirksamen Abschluss eines AGK-Vertrags sind die Abbildung der AGK im RSG (§ 21 Abs. 8 des G-ZG) sowie das Vorliegen eines Versorgungskonzepts (§ 42k KAKuG) erforderlich. Die AGK-Verträge haben jedenfalls jene Bestimmungen aus den §§ 42i bis 42k KAKuG zu umfassen, die für die Vertragsbeziehungen zu den Trägern der Krankenversicherung wesentlich sind. Inhalt der AGK-Verträge sind das zu erbringende Leistungsspektrum und die wechselseitigen Rechte und Pflichten einschließlich der Zusammenarbeit mit dem chef- und kontrollärztlichen Dienst des Sozialversicherungsträgers unter Zugrundelegung des Erstattungskodexes (§ 30b Abs. 1 Z 4) und der Richtlinien nach § 30a Abs. 1 Z 9 und 12. Für AGK gemäß § 42g Abs. 4 Z 2, § 42g Abs 5 Z 2 und 3 ist kein Auswahlverfahren erforderlich, sofern sie im jeweiligen RSG abgebildet sind und dem jeweiligen regionalen Versorgungsauftrag entsprechen. Für alle anderen AGK gilt folgendes:
+1.
+Die Auswahl zur Invertragnahme der AGK hat nach gleichen objektiven, nicht diskriminierenden und nachvollziehbaren Kriterien zu erfolgen, Grundlage für das Auswahlverfahren sind die Planungsvorgaben der RSG VO (§ 23 G-ZG) bzw. des RSG (§ 21 G-ZG) sowie die jeweiligen regionalen Versorgungsaufträge.
+2.
+Die Österreichische Gesundheitskasse hat in Abstimmung mit den anderen Krankenversicherungsträgern zur Bewerbung einzuladen. Die Einladung hat jedenfalls den Vorgaben der RSG VO bzw. des RSG und den jeweiligen regionalen Versorgungsaufträgen im Hinblick auf das erforderliche Leistungsangebot und den vorgesehenen Planungszeitraum sowie der Konkretisierung aus den Anforderungen nach den §§ 42j bis 42l KAKuG zu folgen. Die Einladungen sind öffentlich – jedenfalls auf der Website der Österreichischen Gesundheitskasse – kundzumachen.
+3.
+Die Bewertung der eingelangten Bewerbungen erfolgt durch die Österreichische Gesundheitskasse in Abstimmung mit den anderen Krankenversicherungsträgern anhand der Verordnung gemäß Z 2 und der Anforderungen (§ 42i KAKuG), des jeweiligen Leistungsumfanges (§ 42j KAKuG) und des Versorgungskonzeptes (§ 42k KAKuG). Bewerbungen, die zur Erreichung der Planungsvorgaben und Erfüllung des jeweiligen regionalen Versorgungsauftrages ein auf höchstens drei Jahre befristetes Übergangskonzept vorsehen, sind von der Auswahl nicht ausgeschlossen.
+4.
+Die Auswahl hat auf Grundlage der Bewertungsergebnisse nach Z 3 zu erfolgen.
+5.
+Über das Ergebnis (die Reihung der Bewerbungen) sind alle Bewerberinnen und Bewerber nachweislich in Kenntnis zu setzen.“
+32. Im § 351 wird die Wort- und Zeichenfolge „§§ 344 bis 348“ durch die Wort- und Zeichenfolge „§§ 345 bis 348“ ersetzt.
+33. Nach § 831 wird folgender § 832 samt Überschrift angefügt:
+„Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. xxx/2027
+§ 832.
+(1) § 30a Abs. 1 Z 39 und 40, § 31a Abs. 2 und 11, § 31e samt Überschrift, § 84d samt Überschrift, § 84e, § 84f, § 149 Abs. 3b und 3c, § 341 Abs. 3a, § 342 Abs. 1, die Überschrift zu § 342b sowie dessen Abs. 1 bis 5, § 342c Abs. 7 und 8, § 343 Abs. 1b und 4, § 343d Abs. 1 und 2, § 345 Abs. 2, § 347, § 347a, § 347b Abs. 2, § 349 Abs. 2d sowie § 351 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2027 treten mit xx.xx.2027 in Kraft. Anträge nach § 345 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2027 sind ab diesem Zeitpunkt bei den örtlich zuständigen Landeschiedskommissionen einzubringen.
+(2) § 344 samt Überschrift tritt mit Ablauf des xx.xx.2027 außer Kraft. Die bis dahin bestehende Paritätischen Schiedskommissionen haben ihre Geschäfte bis xx.xx.2027 fortzuführen und anhängige Verfahren bis zu diesem Zeitpunkt zu beenden. Danach geht die Zuständigkeit für diese Verfahren auf die nach § 345 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2027 eingerichteten, örtlich zuständigen Landesschiedskommissionen über.
+(3) Die Auswirkungen der Einbindung versorgungswirksamer Wahlärztinnen/Wahlärzte nach § 341 Abs. 3a auf die Versorgung der Versicherten und ihrer anspruchsberechtigten Angehörigen ist durch den Dachverband bis zum xx.xx.xxxx zu evaluieren. Dieser hat der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz einen Evaluierungsbericht vorzulegen.
+(4) In den Jahren 2027 bis 2031 sind jene Beträge, um die sich die Überweisung an den Privatkrankenanstalten-Finanzierungsfonds gemäß § 149 Abs. 3b in diesen Jahren reduziert, der Bundesgesundheitsagentur durch den Dachverband für die Anschubfinanzierung gemäß § 57b KAKuG bis 22. März des betroffenen Jahres, erstmals jedoch bis 22. März 2028, zur Verfügung zu stellen. Die endgültige Abrechnung erfolgt im jeweiligen folgenden Jahr auf Grundlage der Informationen gemäß § 149 Abs. 3b. Eine etwaige sich hieraus ergebende Differenz zum vorläufig bezahlten Betrag ist gemeinsam mit der vorläufigen Auszahlung des laufenden Jahres zu überweisen, mit dieser gegenzuverrechnen oder es ist eine Ausgleichszahlung zu tätigen.“
+Artikel 2
+Änderung des Beamten-Kranken- und Unfallversicherungsgesetzes
+Das Beamten-Kranken- und Unfallversicherungsgesetz – B-KUVG, BGBl. Nr. 200/1967, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. xxx/2026, wird wie folgt geändert:
+1. Im § 128 Z 2 wird die Wort- und Zeichenfolge „den §§ 344 und 345 des Allgemeinen Sozialversicherungsgesetzes“ durch die Wort- und Zeichenfolge „§ 345 ASVG“ ersetzt.
+2. Nach § 298 wird folgender § 299 samt Überschrift angefügt:
+„Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. xxx/2027
+§ 299.
+§ 128 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2027 tritt mit xx.xx.2027 in Kraft.“
+Artikel 3
+Änderung des Selbständigen-Sozialversicherungsgesetzes
+Das Selbständigen-Sozialversicherungsgesetz – SVSG, BGBl. I Nr. 100/2018, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. xxx/2026, wird wie folgt geändert:
+1. Im § 14 Z 5 wird die Wort- und Zeichenfolge „den §§ 345 und 345a ASVG“ durch die Wortfolge „§ 345 ASVG“ ersetzt.
+2. Nach § 62 wird folgender § 63 samt Überschrift angefügt:
+„Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. xxx/2027
+§ 63.
+§ 14 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2027 tritt mit xx.xx.2027 in Kraft.“
+Artikel 4
+Änderung des Primärversorgungsgesetzes
+Das Primärversorgungsgesetz – PrimVG, BGBl. I Nr. 131/2017, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 191/2023, wird wie folgt geändert:
+1. § 2 Abs. 2 lautet:
+„(2) Die Primärversorgungseinheit hat jedenfalls aus einem Kernteam, das sich aus mindestens zwei Ärztinnen/Ärzten für Allgemeinmedizin bzw. Fachärztinnen/Fachärzten für Allgemeinmedizin und Familienmedizin und mindestens einem Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zusammensetzt, zu bestehen. Abhängig von den Planungsvorgaben im Regionalen Strukturplan Gesundheit (RSG) darf das ärztliche Kernteam auch
+1.
+aus mindestens zwei Fachärztinnen/Fachärzten für Kinder- und Jugendheilkunde oder
+2.
+aus mindestens einer/einem Ärztin/Arzt für Allgemeinmedizin bzw. Fachärztin/Facharzt für Allgemeinmedizin und Familienmedizin und einer/einem Fachärztin/Facharzt für Kinder- und Jugendheilkunde oder
+3.
+aus mindestens einer/einem Ärztin/Arzt für Allgemeinmedizin bzw. Fachärztin/Facharzt für Allgemeinmedizin und Familienmedizin und zwei Fachärztinnen/Fachärzten für Frauenheilkunde und Geburtshilfe oder
+4.
+aus mindestens einer/einem Ärztin/Arzt für Allgemeinmedizin bzw. Fachärztin/Facharzt für Allgemeinmedizin und Familienmedizin und einer/einem Fachärztin/Facharzt für Kinder- und Jugendheilkunde sowie zwei Fachärztinnen/Fachärzten für Frauenheilkunde und Geburtshilfe
+bestehen.“
+2. In § 2 Abs. 3 wird nach der Wortfolge „Fachärztinnen und Fachärzte für Frauenheilkunde und Geburtshilfe,“ die Wortfolge „Zahnärztinnen und Zahnärzte,“ eingefügt.
+3. Im § 2 wird folgender Abs. 6 angefügt:
+„(6) Eine Primärversorgungseinheit nach diesem Bundesgesetz hat eine Mindestöffnungszeit von 50 Wochenstunden vorzusehen. Abhängig von den regionalen Gegebenheiten kann die Landes-Zielsteuerungskommission orts- und bedarfsabhängig geringere Mindestöffnungszeiten festlegen.“
+4. Im § 5 wird nach dem Abs. 2 folgender Abs. 2a eingefügt:
+„(2a) Abs. 1 gilt für Primärversorgungseinheiten nach § 2 Abs. 2 Z 3 und 4 mit der Maßgabe, dass zusätzlich die Versorgung von Frauen als (Zusatz-)Kompetenz abzudecken ist.“
+5. Im § 5 wird nach dem Abs. 3 folgender Abs. 4 angefügt:
+„(4) Eine Primärversorgungseinheit kann orts- und bedarfsabhängig sowie nach Maßgabe der Festlegungen des RSG (§ 21 Gesundheits-Zielsteuerungsgesetz) Leistungen der zahnärztlichen Versorgung anbieten.“
+6. § 14 Abs. 2 und 3 lautet:
+„(2) Die Planungsvorgaben des RSG (§ 21 Gesundheits-Zielsteuerungsgesetz) sollen durch die Gesamtvertragsparteien im Verhandlungsweg im Stellenplan nach § 342 Abs. 1 Z 1 ASVG konkretisiert werden, wobei für die Wahrung der in Abs. 3 vorgesehenen Frist von sechs Monaten die Einigung zwischen der Österreichischen Gesundheitskasse und der jeweiligen Landesärztekammer maßgeblich ist. Die Österreichische Gesundheitskasse hat in Abstimmung mit den anderen Krankenversicherungsträgern zur Bewerbung einzuladen. Die Einladung hat jedenfalls den Vorgaben des RSG, im Hinblick auf das erforderliche Leistungsangebot und den vorgesehenen Planungszeitraum sowie die Konkretisierung aus den Anforderungen nach den §§ 4 bis 6 und § 342c ASVG, zu folgen. Die Einladungen sind öffentlich – jedenfalls auf der Website der Österreichischen Gesundheitskasse – kundzumachen.
+(3) Soweit eine Einigung über die Umsetzung der Planungsvorgaben im Stellenplan nicht innerhalb von sechs Monaten nach Abbildung im RSG (§ 21 Abs. 8 Gesundheits-Zielsteuerungsgesetz) erfolgt, hat die Österreichische Gesundheitskasse in Abstimmung mit den anderen Krankenversicherungsträgern ohne Einigung mit der jeweiligen Landesärztekammer zur Bewerbung einzuladen. Für den Fall, dass nach vier Monaten innerhalb der sechsmonatigen Frist keine Einigung abzusehen ist, so sind den Verhandlungen die Österreichische Ärztekammer und der Dachverband beizuziehen.“
+7. § 14 Abs. 3a entfällt.
+8. Im § 14 Abs. 4 erster Satz entfällt die Wort- und Zeichenfolge „, im Fall des Abs. 2 Z 1 im Einvernehmen mit der jeweils zuständigen Landesärztekammer“ und es wird folgender zweiter Satz eingefügt:
+„In Übereinstimmung mit den Planungsvorgaben des RSG (§ 21 Gesundheits-Zielsteuerungsgesetz) sind zunächst die eingelangten Bewerbungen von bestehenden Vertragsärztinnen und Vertragsärzten sowie Vertrags-Gruppenpraxen, deren Planstellen im Stellenplan für konkrete Primärversorgungseinheiten vorgesehen sind, zu bewerten.“
+9. Im § 14 Abs. 5 Z 3 entfällt die Wort- und Zeichenfolge „im Fall des Abs. 2 Z 2“ .
+10. Im § 14 Abs. 5 wird folgender Satz angefügt:
+„Die Auswahlentscheidung gilt für höchstens 18 Monate.“
+11. § 14a samt Überschrift entfällt.
+12. § 17 Abs. 8 entfällt.
+13. Dem § 17 werden folgende Abs. 11 bis 13 angefügt:
+„(11) Die §§ 2 Abs. 2, 3 und 6, 5 Abs. 2a sowie 14 Abs. 2 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2027 treten mit xx.xx.2027 in Kraft und sind auf Auswahlverfahren anzuwenden, die ab diesem Zeitpunkt eingeleitet wurden.
+(12) § 2 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2027 ist auf am xx.xx.2027 bereits ausgeschriebene oder bestehende Primärversorgungseinheiten nicht anzuwenden.
+(13) Die §§ 14 Abs. 3a, 14a samt Überschrift und 17 Abs. 8 treten mit Ablauf des xx.xx.2027 außer Kraft.“

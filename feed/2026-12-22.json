@@ -1,0 +1,274 @@
+{
+ "erzeugt": "2026-12-22T05:30:01+01:00",
+ "fenster": "EinerWoche",
+ "quellen": {
+  "Bundesrecht/BgblAuth": {
+   "neu": 3,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/Begut": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/RegV": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Justiz": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vfgh": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vwgh": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Judikatur/Lvwg": {
+   "neu": 7,
+   "abgeschnitten": false
+  }
+ },
+ "fehler": [],
+ "dokumente": [
+  {
+   "id": "BGBLA_2026_II_374",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der Kapitalpuffer-Verordnung 2025",
+   "Titel": "Verordnung der Finanzmarktaufsichtsbehörde (FMA), mit der die Kapitalpuffer-Verordnung 2025 geändert wird",
+   "Ausgabedatum": "2026-12-21",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_374/BGBLA_2026_II_374.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_374",
+   "text_datei": "voll/2026-12-22/BGBLA_2026_II_374.txt",
+   "zeichen": 2580,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 21. Dezember 2026\nTeil II\n374. Verordnung:\nÄnderung der Kapitalpuffer-Verordnung 2025\n374. Verordnung der Finanzmarktaufsichtsbehörde (FMA), mit der die Kapitalpuffer-Verordnung 2025 geändert wird\nAuf Grund des § 23d Abs. 7 und des § 23e Abs. 3 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 93/2026, wird mit Zustimmung des Bundesministers für Finanzen verordnet:\nDie Kapitalpuffer-Verordnung 2025 – KP-V 2025, BGBl. II Nr. 112/2025, zuletzt geändert durch die Verordnung BGBl. II Nr. 150/2026, wird wie folgt geändert:\n1. In § 6 Abs. 1 Z 5 und § 8 Abs. 1 Z 7 wird jeweils die Wortfolge „RAIFFEISEN-HOLDING NIEDERÖSTERREICH-WIEN registrierte Genossenschaft mit beschränkter Haftung“ durch die Wortfolge „RAIFFEISENLANDESBANK NIEDERÖSTERREICH-WIEN AG auf Basis der konsolidierten Lage der RAIFFEISEN-HOLDING NIEDERÖSTERREICH-WIEN registrierte Genossenschaft mit beschränkter Haftung“ ersetzt.\n2. In § 8 Abs. 1 Z 2 und 6 wird der Prozentsatz „1%“ jeweils durch den Prozentsatz „0,75%“ ersetzt.\n3. In § 8 Abs. 1 Z 2 und 6 wird der Prozentsatz „0,75%“ jeweils durch den Prozentsatz „0,5%“ ersetzt.\n4. In § 8 Abs. 1 Z 12 wird der Prozentsatz „0,5%“ durch den Prozentsatz „0,25%“ ersetzt.\n5. In § 8 Abs. 1 Z 12 wird der Prozentsatz „0,25%“ durch den Prozentsatz „0%“ ersetzt.\n6. In § 9 Z 1 wird das Zitat „BGBl. I Nr. 6/2026“ durch das Zitat „BGBl. I Nr. 93/2026“  [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_373",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der CRR-Begleitverordnung 2021",
+   "Titel": "Verordnung der Finanzmarktaufsichtsbehörde (FMA), mit der die CRR-Begleitverordnung 2021 geändert wird",
+   "Ausgabedatum": "2026-12-21",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_373/BGBLA_2026_II_373.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_373",
+   "text_datei": "voll/2026-12-22/BGBLA_2026_II_373.txt",
+   "zeichen": 4039,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 21. Dezember 2026\nTeil II\n373. Verordnung:\nÄnderung der CRR-Begleitverordnung 2021\n373. Verordnung der Finanzmarktaufsichtsbehörde (FMA), mit der die CRR-Begleitverordnung 2021 geändert wird\nAuf Grund des § 21b Abs. 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 93/2026, wird verordnet:\nDie CRR-Begleitverordnung 2021 – CRR-BV 2021, BGBl. II Nr. 542/2021, zuletzt geändert durch die Verordnung BGBl. II Nr. 327/2025, wird wie folgt geändert:\n1. In der Überschrift des § 2 wird die Wortfolge „im Kalenderjahr 2026“ durch die Wortfolge „im Kalenderjahr 2027“ sowie im Einleitungssatz des § 2 Abs. 1 die Wortfolge „das Kalenderjahr 2026“ durch die Wortfolge „das Kalenderjahr 2027“ und die Wortfolge „ab dem 1. Jänner 2024“ durch die Wortfolge „ab dem 1. Jänner 2025“ ersetzt.\n2. In § 2 Abs. 1 Z 3 wird die Wortfolge „der geprüfte Jahresabschluss 2024“ durch die Wortfolge „der geprüfte Jahresabschluss 2025“ ersetzt.\n3. In § 2 Abs. 1 Z 4 wird die Wortfolge „zum 11. November 2025“ durch die Wortfolge „zum 11. November 2026“ ersetzt.\n4. In § 2 Abs. 1 Z 5 wird die Wortfolge „zum 31. Dezember 2025“ durch die Wortfolge „zum 31. Dezember 2026“ ersetzt.\n5. § 2 Abs. 2 lautet:\n„(2) Der unter Abs. 1 für die Vorabgenehmigung festgelegte Betrag, der 1 vH des vor der Rückzahlung anrechenbaren harten Kernkapitals nicht überschreiten darf, ist wie folgt zu berechne [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_372",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der Systemnutzungsentgelte-Grundsatzverordnung",
+   "Titel": "Verordnung des Vorstandes der E-Control, mit der die Systemnutzungsentgelte-Grundsatzverordnung geändert wird",
+   "Ausgabedatum": "2026-12-21",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_372/BGBLA_2026_II_372.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_372",
+   "text_datei": "voll/2026-12-22/BGBLA_2026_II_372.txt",
+   "zeichen": 5742,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 21. Dezember 2026\nTeil II\n372. Verordnung:\nÄnderung der Systemnutzungsentgelte-Grundsatzverordnung\n372. Verordnung des Vorstandes der E-Control, mit der die Systemnutzungsentgelte-Grundsatzverordnung geändert wird\nAufgrund des § 135 Abs. 1 des Elektrizitätswirtschaftsgesetzes, BGBl. I Nr. 91/2025, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 98/2026, wird verordnet:\nDie Systemnutzungsentgelte-Grundsatzverordnung, BGBl. II Nr. 299/2026, wird wie folgt geändert:\n1. § 6 Abs. 3a lautet:\n„(3a) Abweichend von Abs. 2 und 3 ist für nicht gemessene Kunden gemäß § 5 Abs. 1 Z 6 der Systemnutzungsentgelte-Verordnung 2018 (SNE-V 2018), BGBl. II Nr. 398/2017 idF BGBl. II Nr. 305/2025, ein pauschaler Betrag in Euro je Zählpunkt als Monatsleistungspreis und für die übrigen Entnehmer auf der Netzebene 7 ein einheitlicher Monatsleistungspreis in Cent/kW je Netzbereich in der Tarifverordnung für folgende Zeiträume festzulegen:\n1.\nim Netzbereich Burgenland von 1. Jänner 2027 bis 31. Dezember 2027;\n2.\nim Netzbereich Kärnten von 1. Jänner 2027 bis 30. Juni 2027;\n3.\nim Netzbereich Klagenfurt von 1. Jänner 2027 bis 30. Juni 2027;\n4.\nim Netzbereich Niederösterreich von 1. Jänner 2027 bis 31. Dezember 2027;\n5.\nim Netzbereich Oberösterreich von 1. Jänner 2027 bis 31. Dezember 2027;\n6.\nim Netzbereich Linz von 1. Jänner 2027 bis 31. Dezember 2027;\n7.\nim Netzbereich Salzburg von 1. Jänner 2027 bis 30. September 2 [...]"
+  },
+  {
+   "id": "JFR_20260623_26G00034_01",
+   "app": "Vfgh",
+   "Geschaeftszahl": "G34/2026 (G34/2026-11)",
+   "Entscheidungsdatum": "2026-06-23",
+   "Geaendert": "2026-12-21",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verfassungsgerichtshof (VfGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "B-VG Art7 Abs1 / Gesetz",
+    "B-VG Art140 Abs1 Z1 litd",
+    "StGG Art2",
+    "StPO §108, §190, §196a Abs3, §210, §429, §434",
+    "StGB §4, §11, §21",
+    "StEG §3",
+    "KAG §49",
+    "UnterbringungsG §3",
+    "VfGG §7 Abs1"
+   ],
+   "Schlagworte": "Strafprozessrecht, Strafrecht, Verteidigung, Kostentragung, Ermittlungsverfahren, Behinderte, Zurechnung, Anklage, Unterbringung, VfGH / Parteiantrag, VfGH / Prüfungsumfang, VfGH / Verwerfungsumfang, Schuld, Eventualantrag, Kosten, Staatsanwaltschaft",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vfgh/JFR_20260623_26G00034_01/JFR_20260623_26G00034_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vfgh&Dokumentnummer=JFR_20260623_26G00034_01",
+   "text_datei": "voll/2026-12-22/JFR_20260623_26G00034_01.txt",
+   "zeichen": 5205,
+   "text": "RIS Dokument Gericht\nVerfassungsgerichtshof\nEntscheidungsdatum\n23.06.2026\nGeschäftszahl\nG34/2026 (G34/2026-11)\nLeitsatz\nVerstoß gegen den Gleichheitsgrundsatz sowie das Verbot der Diskriminierung von Menschen mit Behinderung durch eine Wortfolge der StPO betreffend den Ausschluss des teilweisen Ersatzes der Verteidigungskosten bei Einstellung eines Ermittlungsverfahrens wegen Zurechnungsunfähigkeit; keine sachliche Rechtfertigung für die undifferenzierte Erfassung aller Fälle der – auch ohne Zutun oder Verschulden des Betroffenen entstandenen – Zurechnungsunfähigkeit\nRechtssatz\nAufhebung der Wortfolge \"weil er die Tat im Zustand der Zurechnungsunfähigkeit begangen hat oder\" in §196a Abs3 erster Satz StPO idF BGBl I 157/2024. Zurückweisung des Hauptantrages wegen zu engen Anfechtungsumfangs. Im Übrigen: Abweisung des Eventualantrages auf Aufhebung des gesamten §196a Abs3 StPO.\n§196a Abs1 StPO sieht für den Fall der Einstellung eines strafrechtlichen Ermittlungsverfahrens einen Beitrag des Bundes zu den Kosten der Verteidigung des Beschuldigten vor. Dieser ist unter Bedachtnahme auf die Umstände des konkreten Verfahrens festzusetzen und betragsmäßig begrenzt. Er ist innerhalb von drei Jahren nach Verständigung von der Einstellung zu beantragen. Gemäß §196a Abs3 StPO ist der Ersatzanspruch ausgeschlossen, soweit der Beschuldigte den das Verfahren begründenden Verdacht vorsätzlich herbeigeführt hat oder das Verfahren lediglich deshalb beendet worden ist, weil er die Tat im Zustan [...]"
+  },
+  {
+   "id": "JWR_2025170131_20261120L02",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2025/17/0131",
+   "Entscheidungsdatum": "2026-11-20",
+   "Veroeffentlicht": "2026-12-15",
+   "Geaendert": "2026-12-21",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Beschluss",
+   "Normen": [
+    "FPG 2005 §120 Abs7 idF 2020/I/027",
+    "VwRallg"
+   ],
+   "Schlagworte": "Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2025170131_20261120L02/JWR_2025170131_20261120L02.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2025170131_20261120L02",
+   "text_datei": "voll/2026-12-22/JWR_2025170131_20261120L02.txt",
+   "zeichen": 339,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n20.11.2026\nGeschäftszahl\nRa 2025/17/0131\nRechtssatz\n§ 120 Abs. 7 FPG (in der Fassung BGBl. I Nr. 27/2020) erfasst nach seinem eindeutigen Wortlaut nach auch sämtliche in Abs. 6 leg. cit. aufgezählten Tatbestände.\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2025170131.L03"
+  },
+  {
+   "id": "LVWGT_NI_20261210_LVwG_M_31_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-M-31/001-2026",
+   "Entscheidungsdatum": "2026-12-10",
+   "Geaendert": "2026-12-21",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "B-VG Art130 Abs1 Z2",
+    "SPG 1991 §38a"
+   ],
+   "Schlagworte": "Maßnahmenbeschwerde; Betretungsverbot; Annäherungsverbot; ex-ante Betrachtung; Gefährlichkeitsprognose;",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261210_LVwG_M_31_001_2026_00/LVWGT_NI_20261210_LVwG_M_31_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261210_LVwG_M_31_001_2026_00",
+   "text_datei": "voll/2026-12-22/LVWGT_NI_20261210_LVwG_M_31_001_2026_00.txt",
+   "zeichen": 34477,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n10.12.2026\nGeschäftszahl\nLVwG-M-31/001-2026\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich erkennt durch seinen Richter Mag. Viktor Falschlehner über die Maßnahmenbeschwerde des A, vertreten durch B, Rechtsanwältin in *** (Deutschland), betreffend ein am 13.04.2026 durch Organe der Polizeiinspektion *** (zuzurechnen der Bezirkshauptmannschaft Bruck an der Leitha) ausgesprochenes Betretungs- und Annäherungsverbot, nach Durchführung einer öffentlichen mündlichen Verhandlung, zu Recht:\nI.\nDie Beschwerde wird gemäß § 28 Abs. 1 und Abs. 6 Verwaltungsgerichtsverfahrensgesetz (VwGVG) als unbegründet abgewiesen.\nII.\nDer Beschwerdeführer hat dem Bund als Rechtsträger der belangten Behörde gemäß § 35 VwGVG Aufwendungen in Höhe von € 887,20 innerhalb von zwei Wochen zu ersetzen.\nIII.\nGegen dieses Erkenntnis ist gemäß § 25a Verwaltungsgerichtshofgesetz 1985 (VwGG) eine Revision iSd. Art. 133 Abs. 4 Bundes-Verfassungsgesetz (B-VG) nicht zulässig.\nEntscheidungsgründe:\n1.\nZum Beschwerdevorbringen:\nMit Schriftsatz vom 11.05.2026 erhob A (im Folgenden: Beschwerdeführer) eine auf Art. 130 Abs. 1 Z 2 iVm. Art. 132 Abs. 2 B-VG gestützte Maßnahmenbeschwerde. Diese richtete sich gegen ein Betretungs- und Annäherungsverbot, welches am 13.04.2026 durch Organe der Polizeiinspektion *** ausgesprochen wurde.\nIn der Beschwerde brachte der Beschwerdeführer im Wesentlichen Folgendes vor:\nNach einer  [...]"
+  },
+  {
+   "id": "LVWGT_NI_20261203_LVwG_S_2514_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-S-2514/001-2026",
+   "Entscheidungsdatum": "2026-12-03",
+   "Geaendert": "2026-12-21",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "StVO 1960 §42 Abs6 litc",
+    "StVO 1960 §99 Abs2b",
+    "KFG 1967 §4 Abs2",
+    "KFG 1967 §134 Abs1"
+   ],
+   "Schlagworte": "Verkehrsrecht; Straßenverkehr; Kraftfahrrecht; Verwaltungsstrafe; Fahrverbot; Lärm; Reifen; Verkehrssicherheit;",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261203_LVwG_S_2514_001_2026_00/LVWGT_NI_20261203_LVwG_S_2514_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261203_LVwG_S_2514_001_2026_00",
+   "text_datei": "voll/2026-12-22/LVWGT_NI_20261203_LVwG_S_2514_001_2026_00.txt",
+   "zeichen": 20618,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n03.12.2026\nGeschäftszahl\nLVwG-S-2514/001-2026\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich erkennt durch HR Mag. Wimmer als Einzelrichter über die Beschwerde des Herrn A, vertreten durch die B GmbH, ***, ***, Deutschland, gegen das Straferkenntnis der Bezirkshauptmannschaft Amstetten vom 05.11.2026, Zl. ***, betreffend Übertretungen der Straßenverkehrsordnung 1960 (StVO 1960) und des Kraftfahrgesetz 1967 (KFG 1967), zu Recht:\n1.\nDie Beschwerde wird gemäß § 50 VwGVG als unbegründet abgewiesen.\n2.\nDer Beschwerdeführer hat gemäß § 52 Abs. 1 und 2 VwGVG einen Beitrag zu den Kosten des Beschwerdeverfahrens in Höhe von € 64,00 (20 % der verhängten Geldstrafen) zu leisten.\n3.\nGegen dieses Erkenntnis ist eine Revision an den Verwaltungsgerichtshof gemäß Art. 133 Abs. 4 B-VG nicht zulässig.\nEntscheidungsgründe:\n1.\nVerfahrensgang:\n1.1. Mit Anzeige der Landespolizeidirektion Niederösterreich vom 28.04.2026, GZ ***, wurde dem Beschwerdeführer unter anderem zur Last gelegt, am 12.04.2026 um 22:18 Uhr auf der *** bei Strkm *** im Gemeindegebiet von *** ein Lastkraftfahrzeug mit einem höchsten zulässigen Gesamtgewicht von mehr als 7,5 t während des Nachtfahrverbots ohne gültige Lärmarmbestätigung gelenkt und sich vor Fahrtantritt nicht vom vorschriftsmäßigen Zustand des Fahrzeuges (Reifenschaden an der Lenkachse) überzeugt zu haben.\nDie weiteren in der Anzeige enthaltenen Vorwürfe ( [...]"
+  },
+  {
+   "id": "LVWGT_NI_20261202_LVwG_AV_1674_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-1674/001-2026",
+   "Entscheidungsdatum": "2026-12-02",
+   "Geaendert": "2026-12-21",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "IFG §16",
+    "AVG 1991 §17"
+   ],
+   "Schlagworte": "Auskunftsrecht; Informationsbegehren; Akteneinsicht; Subsidiarität; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261202_LVwG_AV_1674_001_2026_00/LVWGT_NI_20261202_LVwG_AV_1674_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261202_LVwG_AV_1674_001_2026_00",
+   "text_datei": "voll/2026-12-22/LVWGT_NI_20261202_LVwG_AV_1674_001_2026_00.txt",
+   "zeichen": 14956,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n02.12.2026\nGeschäftszahl\nLVwG-AV-1674/001-2026\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich erkennt durch den Richter Mag. Honeder, MSc (WU), über die Beschwerde der A, in ***, ***, gegen den Bescheid des Magistrats der Stadt St. Pölten vom 26. August 2026, Zl. ***, betreffend Zurückweisung eines Informationsbegehrens, nach Durchführung einer mündlichen Verhandlung am 26. November 2026 zu Recht:\nI.\nDie Beschwerde wird als unbegründet abgewiesen.\nII.\nGegen dieses Erkenntnis ist eine Revision gemäß Art. 133 Abs. 4 B-VG zulässig.\nRechtsgrundlagen:\n§ 17 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG\n§ 16 des Informationsfreiheitsgesetzes – IFG\n§ 25a des Verwaltungsgerichtshofgesetzes 1985 – VwGG\nEntscheidungsgründe:\n1.\nVerfahrensgang und Feststellungen:\nMit Schreiben vom 30. Juni 2026 gerichtet an die Bau- und Feuerpolizei der Stadt St. Pölten begehrte die Beschwerdeführerin unter Berufung auf das IFG, hilfsweise bzw. ergänzend nach dem NÖ Informationsgesetz im Falle des Vorliegens von Umweltinformationen, Zugang zu Informationen zu dem Gegenstand „das behördliche Verfahren betreffend [ein näher genanntes Betriebsobjekt], sowie die damit zusammenhängende raumordnungsrechtliche Beurteilung der zulässigen Sortimente, Verkaufsflächen und zentrumsrelevanten Nutzungen“. Insbesondere wird Zugang begehrt zu einem Bescheid vom 7. Mai 2024 samt Beilagen betreffend das Be [...]"
+  },
+  {
+   "id": "LVWGR_NI_20261202_LVwG_AV_1674_001_2026_01",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-1674/001-2026",
+   "Entscheidungsdatum": "2026-12-02",
+   "Geaendert": "2026-12-21",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "IFG §16",
+    "AVG 1991 §17"
+   ],
+   "Schlagworte": "Auskunftsrecht; Informationsbegehren; Akteneinsicht; Subsidiarität; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGR_NI_20261202_LVwG_AV_1674_001_2026_01/LVWGR_NI_20261202_LVwG_AV_1674_001_2026_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGR_NI_20261202_LVwG_AV_1674_001_2026_01",
+   "text_datei": "voll/2026-12-22/LVWGR_NI_20261202_LVwG_AV_1674_001_2026_01.txt",
+   "zeichen": 552,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n02.12.2026\nGeschäftszahl\nLVwG-AV-1674/001-2026\nRechtssatz\nRichtet sich ein Informationsbegehren nach dem IFG inhaltlich auf Einsicht in einen Behördenakt, ist das Begehren gemäß § 16 IFG als unzulässig zurückzuweisen. Die Aufteilung eines Informationsbegehrens in mehrere Punkte, die für sich genommen grundsätzlich die Anwendbarkeit des IFG nicht ausschließen würden, vermag daran nichts zu ändern.\nEuropean Case Law Identifier\nECLI:AT:LVWGNI:2026:LVwG.AV.1674.001.2026"
+  },
+  {
+   "id": "LVWGT_NI_20261202_LVwG_AV_979_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-AV-979/001-2026",
+   "Entscheidungsdatum": "2026-12-02",
+   "Geaendert": "2026-12-21",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "WaffG 1996 §21 Abs3",
+    "WaffG 1996 §22 Abs2 Z1"
+   ],
+   "Schlagworte": "Ordnungsrecht; Waffenrecht; Waffenpass; Ausstellung; Bedarf; besondere Gefahren; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261202_LVwG_AV_979_001_2026_00/LVWGT_NI_20261202_LVwG_AV_979_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261202_LVwG_AV_979_001_2026_00",
+   "text_datei": "voll/2026-12-22/LVWGT_NI_20261202_LVwG_AV_979_001_2026_00.txt",
+   "zeichen": 65967,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n02.12.2026\nGeschäftszahl\nLVwG-AV-979/001-2026\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich hat durch die Richterin HR Mag. Clodi über die Beschwerde des A, vertreten durch B Rechtsanwälte GmbH & Co KG in ***, ***, gegen den Bescheid der Bezirkshauptmannschaft Wiener Neustadt vom 20.05.2026, Zl. ***, betreffend Abweisung eines Antrages auf Ausstellung eines Waffenpasses für zwei Schusswaffen der Kategorie B nach Durchführung einer öffentlichen mündlichen Verhandlung mit anschließender mündlicher Verkündung am 29.10.2026\nzu Recht erkannt:\n1.\nDie Beschwerde wird gemäß § 28 Abs. 1 und Abs. 2 Z 2 Verwaltungsgerichtsverfahrensgesetz (VwGVG) als unbegründet abgewiesen.\n2.\nGegen dieses Erkenntnis ist gemäß § 25a Verwaltungsgerichtshofgesetz 1985 (VwGG) eine ordentliche Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4 Bundes-Verfassungsgesetz (B-VG) nicht zulässig.\nEntscheidungsgründe:\nMit Bescheid der Bezirkshauptmannschaft Wiener Neustadt vom 20.05.2026, Zl. *** , wurde der Antrag des nunmehrigen Beschwerdeführers vom 18.02.2026 auf Ausstellung eines Waffenpasses für zwei Schusswaffen der Kategorie B abgewiesen.\nBegründend wurde zusammengefasst ausgeführt, dass die Sozialisierung bzw. die Gewöhnung der Welpen an Umwelteinflüsse sowie das Anzeigetraining auch ohne das Mitführen von Schusswaffen durchgeführt werden könne. Die Untersuchung von Autos könne ebenfalls,  [...]"
+  },
+  {
+   "id": "LVWGT_KA_20251124_KLVwG_1645_18_2025_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "KLVwG-1645/18/2025",
+   "Entscheidungsdatum": "2025-11-24",
+   "Geaendert": "2026-12-21",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Kärnten",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": "WaffG 1967 §12 Abs1",
+   "Schlagworte": "Waffenrecht, Waffenverbot, missbräuchliche Verwendung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_KA_20251124_KLVwG_1645_18_2025_00/LVWGT_KA_20251124_KLVwG_1645_18_2025_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_KA_20251124_KLVwG_1645_18_2025_00",
+   "text_datei": "voll/2026-12-22/LVWGT_KA_20251124_KLVwG_1645_18_2025_00.txt",
+   "zeichen": 17324,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Kärnten\nEntscheidungsdatum\n24.11.2025\nGeschäftszahl\nKLVwG-1645/18/2025\nText\nDas Landesverwaltungsgericht Kärnten hat durch den Richter xxx über die Beschwerde des xxx, geboren am xxx, xxx, xxx, vertreten durch xxx, Rechtsanwalt, xxx, xxx, gegen den Bescheid der Bezirkshauptmannschaft xxx vom 18.07.2025, Zahl: xxx, wegen Verhängung eines Waffenverbots gemäß § 12 Abs. 1 Waffengesetz 1996 – WaffG, nach Durchführung einer öffentlichen mündlichen Verhandlung am 11.11.2025 gemäß § 28 Abs. 1 und Abs. 2 Verwaltungsgerichtsverfahrens – VwGVG zu Recht erkannt:\nI.\nDie Beschwerde wird als unbegründet\na b g e w i e s e n .\nII. Gegen dieses Erkenntnis ist eine Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG\nu n z u l ä s s i g .\nE n t s c h e i d u n g s g r ü n d e :\nI. Sachverhalt\na. Verfahrensgang\nMit Bescheid vom 18.07.2025, Zahl: xxx, verhängte die Bezirkshauptmannschaft xxx (fortan: belangte Behörde), ein Waffenverbot gemäß § 12 Abs. 1 WaffG über xxx (fortan: Beschwerdeführer). Begründend führte die belangte Behörde aus, der Beschwerdeführer habe bei einer Vorsprache im Gemeindeamt der Gemeinde xxx am 27.05.2025 sowie bei einem Telefonat mit einem Polizeibeamten der Polizeiinspektion xxx am 28.05.2025 bedenkliche Aussagen getätigt, die gefährliche Androhungen darstellen würden. Aufgrund dieser Aussagen sei zu befürchten, dass der Beschwerdeführer Waffen rechtswidrig verwenden und dadurch sich selbst oder andere Personen i [...]"
+  },
+  {
+   "id": "LVWGT_KA_20251006_KLVwG_1542_4_2025_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": [
+    "KLVwG-1542/4/2025",
+    "KLVwG-1543/4/2025"
+   ],
+   "Entscheidungsdatum": "2025-10-06",
+   "Geaendert": "2026-12-21",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Kärnten",
+   "Entscheidungsart": "Beschluss",
+   "Normen": [
+    "AVG §13 Abs3",
+    "VStG §24",
+    "VwGVG 2014 §8a",
+    "VwGVG 2014 §9 Abs1",
+    "VwGVG 2014 §28 Abs1",
+    "VwGVG 2014 §31 Abs1",
+    "VwGVG 2014 §38",
+    "VwGVG 2014 §40",
+    "VwGVG 2014 §44 Abs2",
+    "VwGVG 2014 §50 Abs1"
+   ],
+   "Schlagworte": "Verwaltungsverfahrensrecht, verspäteter Einspruch, Zurückweisungsbescheid<br/>",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_KA_20251006_KLVwG_1542_4_2025_00/LVWGT_KA_20251006_KLVwG_1542_4_2025_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_KA_20251006_KLVwG_1542_4_2025_00",
+   "text_datei": "voll/2026-12-22/LVWGT_KA_20251006_KLVwG_1542_4_2025_00.txt",
+   "zeichen": 9628,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Kärnten\nEntscheidungsdatum\n06.10.2025\nGeschäftszahl\nKLVwG-1542/4/2025; KLVwG-1543/4/2025\nText\nDas Landesverwaltungsgericht Kärnten fasst durch den Richter xxx über die Beschwerde des xxx, geboren am xxx, xxx, xxx, gegen den Bescheid der Landespolizeidirektion xxx, Polizeikommissariat xxx, vom 06.08.2025, Zahl: xxx, wegen Zurückweisung eines Einspruchs als verspätet gemäß\n§ 49 Abs. 1 Verwaltungsstrafgesetz 1991 – VStG (KLVwG-1542/2025), sowie über den unter einem eingebrachten Antrag auf Gewährung der Verfahrenshilfe für dieses Beschwerdeverfahren (KLVwG-1543/2025) nachstehende\nB E S C H L Ü S S E:\nI.\nDie Beschwerde gegen den Bescheid vom 06.08.2025 wird gemäß\n§§ 9, 28, 31, 38 und 50 Verwaltungsgerichtsverfahrensgesetz – VwGVG iVm § 24 Verwaltungsstrafgesetz 1991 – VStG und § 13 Abs. 3 Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG\nz u r ü c k g e w i e s e n .\nII.\nDer Antrag auf Verfahrenshilfe wird gemäß §§ 8a, 38 und 40 VwGVG iVm\n§ 24 VStG und § 13 Abs. 3 AVG\nz u r ü c k g e w i e s e n .\nIII.\nGegen diese Beschlüsse sind gemäß § 25a Verwaltungsgerichtshofgesetz 1985 – VwGG ordentliche Revisionen an den Verwaltungsgerichtshof gemäß Art. 133 Abs. 4 B-VG\nu n z u l ä s s i g .\nE n t s c h e i d u n g s g r ü n d e :\nI. Sachverhalt\nMit Bescheid der Landespolizeidirektion xxx, Polizeikommissariat xxx (fortan: belangte Behörde) vom 06.08.2025, Zahl: xxx, wurde der Einspruch des xxx (fortan: Beschwerdeführer; Antragsteller) gegen di [...]"
+  }
+ ]
+}

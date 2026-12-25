@@ -1,0 +1,553 @@
+RIS Dokument Bundesgesetz, mit dem das Künstliche Intelligenz Durchführungsgesetz erlassen wird und das KommAustria-Gesetz, das Telekommunikationsgesetz 2021 und das Finanzmarktaufsichtsbehördengesetz geändert werden
+Der Nationalrat hat beschlossen:
+Inhaltsverzeichnis
+Artikel 1
+Bundesgesetz über die innerstaatliche Durchführung der Verordnung (EU) Nr. 2024/1689 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz (Künstliche Intelligenz Durchführungsgesetz – KIDG)
+Artikel 2
+Änderung des KommAustria-Gesetzes
+Artikel 3
+Änderung des Telekommunikationsgesetzes 2021
+Artikel 4
+Änderung des Finanzmarktaufsichtsbehördengesetzes
+Artikel 1
+Bundesgesetz über die innerstaatliche Durchführung der Verordnung (EU) Nr. 2024/1689 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz (Künstliche Intelligenz Durchführungsgesetz – KIDG)
+Inhaltsverzeichnis
+Bundesgesetz über die innerstaatliche Durchführung der Verordnung (EU) Nr. 2024/1689 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz (Künstliche Intelligenz Durchführungsgesetz – KIDG)
+1. Abschnitt
+Allgemeine Bestimmungen
+§ 1.
+Verfassungsbestimmung
+§ 2.
+Gegenstand
+2. Abschnitt
+Notifizierung und Marktüberwachung
+§ 3.
+Notifizierende Behörde
+§ 4.
+Notifizierungsverfahren
+§ 5.
+Einheitliches Bewertungsverfahren
+§ 6.
+Marktüberwachungsbehörden
+§ 7.
+Abgrenzung von Zuständigkeiten der Marktüberwachungsbehörden
+§ 8.
+Marktüberwachungsbefugnisse und nichtmonetäre Maßnahmen
+§ 9.
+Aufwandersatz für die Konformitätsbewertung
+§ 10.
+Zentrale Anlaufstelle
+§ 11.
+Aufsicht über Transparenzpflichten
+§ 12.
+Aufsicht über verbotene Praktiken
+§ 13.
+Aufsicht über Verarbeitung personenbezogener Daten
+§ 14.
+Aufsicht durch die KommAustria
+§ 15.
+Berichtspflichten
+3. Abschnitt
+Behördenkooperation, KI-Beauftragte und Datenschutz
+§ 16.
+Behördenkooperation
+§ 17.
+KI-Beauftragte
+§ 18.
+Datenschutz
+4. Abschnitt
+KI-Marktüberwachungsbehörde
+§ 19.
+Einrichtung
+§ 20.
+Leitung der KI-Marktüberwachungsbehörde
+5. Abschnitt
+Einrichtung der Organisationseinheit für KI-Marktüberwachung und der Servicestelle für Künstliche Intelligenz
+§ 21.
+Organisationseinheit für KI-Marktüberwachung
+§ 22.
+Servicestelle für Künstliche Intelligenz
+6. Abschnitt
+Unterstützende Maßnahmen
+§ 23.
+Datenbank für KI-Systeme mit hohem Risiko im Bereich kritische Infrastrukturen
+§ 24.
+Aufbewahrungspflicht
+7. Abschnitt
+Innovationsfördernde Maßnahmen
+§ 25.
+Wissenschaftlicher Beirat für Künstliche Intelligenz
+§ 26.
+Verhaltenskodizes
+§ 27.
+Tests unter Realbedingungen
+8. Abschnitt
+Sanktionen
+§ 28.
+Strafbestimmungen
+§ 29.
+Strafbemessung
+§ 30.
+Strafbehörden
+9. Abschnitt
+Schlussbestimmungen
+§ 31.
+Kosten der FMA
+§ 32.
+Verweisungen und Bezeichnungen
+§ 33.
+Vollziehung
+§ 34.
+Inkrafttreten
+1. Abschnitt
+Allgemeine Bestimmungen
+Verfassungsbestimmung
+§ 1.
+(Verfassungsbestimmung) Die Erlassung, Änderung, Aufhebung und Vollziehung von Vorschriften wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes bestimmt. Die in diesem Bundesgesetz geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung von den in diesem Bundesgesetz vorgesehenen Behörden besorgt werden.
+Gegenstand
+§ 2.
+Dieses Bundesgesetz regelt die Durchführung der Verordnung (EU) Nr. 2024/1689 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU) 2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828 (Verordnung über künstliche Intelligenz), ABl. Nr. L 2024/1689 vom 12.07.2024, zuletzt geändert durch die Verordnung (EU) 2026/1744 zur Änderung der Verordnungen (EU) 2024/1689, (EU) 2018/1139 und (EU) 2023/1230 im Hinblick auf die Vereinfachung der Umsetzung harmonisierter Vorschriften für künstliche Intelligenz (Digital-Omnibus-Verordnung zur KI), ABl. Nr. L 2026/1744 vom 24.07.2026 (im Folgenden: KI-Verordnung).
+2. Abschnitt
+Notifizierung und Marktüberwachung
+Notifizierende Behörde
+§ 3.
+Notifizierende Behörde nach Art. 28 der KI-Verordnung ist die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister.
+Notifizierungsverfahren
+§ 4.
+(1) Über die Erteilung, die Ablehnung, den Widerruf, die Aussetzung, die Einschränkung und die Erweiterung der beantragten Notifizierung nach Art. 30 und 31 der KI-Verordnung entscheidet die notifizierende Behörde gemäß § 3 mit Bescheid.
+(2) Die antragstellende Konformitätsbewertungsstelle hat für den beantragten Notifizierungsumfang, sofern vorhanden, eine Akkreditierungsurkunde einer nationalen Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93, ABl. Nr. L 218 vom 13.08.2008, vorzulegen, aus dem hervorgeht, dass sie die in der KI-Verordnung für notifizierte Stellen festgelegten Anforderungen gemäß Art. 31 der KI-Verordnung erfüllt.
+(3) Verfügt die antragstellende Konformitätsbewertungsstelle über keine Akkreditierungsurkunde, so hat die notifizierende Behörde das Verfahren bis zur Vorlage einer solchen Akkreditierungsurkunde auszusetzen. Dies gilt auch für den Fall, dass der beantragte Notifizierungsumfang nicht von der vorgelegten Akkreditierungsrukunde umfasst ist.
+(4) Abweichend von Absatz 3 kann im Fall eines einheitlichen Bewertungsverfahrens nach § 5 die Bewertung im Sinne des Art. 28 Abs. 1 der KI-Verordnung von der für den jeweiligen Rechtsakt nach Anhang I Abschnitt A der KI-Verordnung zuständigen notifizierenden Behörde erfolgen, sofern eine Bewertung und Überwachung durch die notifizierende Behörde in den für diese Rechtsakte relevanten Materiengesetzen vorgesehen ist.
+Einheitliches Bewertungsverfahren
+§ 5.
+(1) Eine Konformitätsbewertungsstelle kann einen Antrag für ein einheitliches Bewertungsverfahren nach Art. 28 Abs. 9 der KI-Verordnung unter den dort festgelegten Bedingungen stellen. Die notifizierende Behörde, bei der der Antrag zuerst einlangt, hat die übrigen betroffenen notifizierenden Behörden unverzüglich zu verständigen.
+(2) Unbeschadet ihrer jeweiligen Zuständigkeiten nach anderen Bundesgesetzen kooperieren die notifizierenden Behörden soweit dies für die Entscheidung einer dieser Behörden notwendig ist. Die jeweiligen Entscheidungsbefugnisse der notifizierenden Behörden bleiben hiervon unberührt.
+(3) Eine Notifizierung gemäß der KI-Verordnung kann im Bereich der in Anhang I Abschnitt A aufgeführten Harmonisierungsrechtsvorschriften erst im Anschluss an eine Notifizierung in Hinblick auf die in Anhang I Abschnitt A aufgeführten Harmonisierungsrechtsvorschriften erfolgen.
+Marktüberwachungsbehörden
+§ 6.
+(1) Die nachstehend benannten Behörden übernehmen die in der KI-Verordnung genannten Aufgaben der Marktüberwachungsbehörden. Sie gelten bei der Wahrnehmung ihrer Tätigkeiten auf Grundlage dieses Bundesgesetzes als Marktüberwachungsbehörden im Sinne der Verordnung (EU) Nr. 2019/1020 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnungen (EG) Nr. 765/2008 und (EU) Nr. 305/2011, ABl. Nr. L 169 vom 25.06.2019 (im Folgenden: Marktüberwachungsverordnung).
+(2) Das Bundesamt für Sicherheit im Gesundheitswesen (im Folgenden: BASG) ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Produktkategorie:
+1.
+Medizinprodukte nach Art. 6 Abs. 1 und Anhang I Abschnitt A Z 11 der KI-Verordnung und
+2.
+In-Vitro-Diagnostika nach Art. 6 Abs. 1 und Anhang I Abschnitt A Z 12 der KI-Verordnung.
+(3) Das Bundesamt für Verbrauchergesundheit (im Folgenden: BAVG) ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Produktkategorie Spielzeuge nach Art. 6 Abs. 1 und Anhang I Abschnitt A Z 2 der KI-Verordnung.
+(4) Die Oberste Seilbahnbehörde ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Produktkategorie Seilbahnen nach Art. 6 Abs. 1 und Anhang I Abschnitt A Z 8 der KI-Verordnung.
+(5) Das Bundesamt für Eich- und Vermessungswesen ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Produktkategorie:
+1.
+Sportboote und Wassermotorräder nach Art. 6 Abs. 1 und Anhang I Abschnitt A Z 3 der KI-Verordnung,
+2.
+Aufzüge nach Art. 6 Abs. 1 und Anhang I Abschnitt A Z 4 der KI-Verordnung,
+3.
+Geräte zur Verwendung in explosionsgefährdeten Bereichen nach Art. 6 Abs. 1 und Anhang I Abschnitt A Z 5 der KI-Verordnung,
+4.
+Druckgeräte gemäß Art. 6 Abs. 1 und Anhang I Abschnitt A Z 7 der KI-Verordnung,
+5.
+Persönliche Schutzausrüstung nach Art. 6 Abs. 1 und Anhang I Abschnitt A Z 9 der KI-Verordnung und
+6.
+Geräte zur Verbrennung gasförmiger Brennstoffe nach Art. 6 Abs. 1 und Anhang I Abschnitt A Z 10 der KI-Verordnung.
+(6) Die Finanzmarktaufsichtsbehörde (im Folgenden: FMA) ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme im Bereich Zugänglichkeit und Inanspruchnahme grundlegender privater und grundlegender öffentlicher Dienste und Leistungen nach Art. 6 Abs. 2 und Anhang III Z 5 der KI-Verordnung, die bestimmungsgemäß für die
+1.
+Kreditwürdigkeitsprüfung und Bonitätsbewertung natürlicher Personen nach Anhang III Z 5 lit. b der KI-Verordnung und
+2.
+Risikobewertung und Preisbildung in Bezug auf natürliche Personen im Fall von Lebens- und Krankenversicherungen nach Anhang III Z 5 lit. c der KI-Verordnung
+verwendet werden sollen, sofern diese Anwendungen von inländischen Unternehmen, die gemäß § 2 Finanzmarktaufsichtsbehördengesetz (FMABG), BGBl. I Nr. 97/2001, der Aufsicht durch die FMA unterliegen, in Verkehr gebracht, in Betrieb genommen oder verwendet werden und mit Tätigkeiten, die der Aufsicht nach den in § 2 FMABG genannten Bundesgesetzen unterliegen, in direktem Zusammenhang stehen. Die FMA ist auch Marktüberwachungsbehörde gemäß dem ersten Satz, soweit die Europäische Zentralbank zuständige Aufsichtsbehörde nach Art. 4 Abs. 1 lit. a bis i oder Art. 4 Abs. 2 der Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82, ist.
+(7) Die KI-Marktüberwachungsbehörde (§ 19) ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Bereiche:
+1.
+Kritische Infrastruktur nach Art. 6 Abs. 2 und Anhang III Z 2 der KI-Verordnung,
+2.
+Bewertung und Klassifikation von Notrufen, der Koordination von Einsatzdiensten sowie für die Triage von Patientinnen und Patienten bei der Notfallversorgung nach Art 6 Abs. 2 und Anhang III Z 5 lit. d der KI-Verordnung, und
+3.
+Hochrisiko-KI-Systeme der Produktkategorie Funkanlagen nach Art. 6 Abs. 1 und Anhang I Abschnitt A Z 6 der KI-Verordnung.
+(8) Die Datenschutzbehörde ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Bereiche:
+1.
+Biometrische Identifikation und Kategorisierung sowie Emotionserkennung nach Art. 6 Abs. 2 und Anhang III Z 1 der KI-Verordnung,
+2.
+allgemeine und berufliche Bildung nach Art. 6 Abs. 2 und Anhang III Z 3 der KI-Verordnung,
+3.
+Beschäftigung, Personalmanagement und Zugang zur Selbstständigkeit nach Art 6 Abs. 2 und Anhang III Z 4 der KI-Verordnung,
+4.
+Prüfung der Inanspruchnahme öffentlicher Dienstleistungen nach Art. 6 Abs. 2 und Anhang III Z 5 der KI-Verordnung, außerhalb des von der FMA gemäß Abs. 6 überwachten Bereichsund des von der KI-Marktüberwachungsbehörde (§ 19) gemäß Abs. 8 Z 4 überwachten Bereichs,
+5.
+Strafverfolgung nach Art. 6 Abs. 2 und Anhang III Z 6 der KI-Verordnung,
+6.
+Migration, Asyl und Grenzkontrolle nach Art. 6 Abs. 2 und Anhang III Z 7 der KI-Verordnung und
+7.
+Rechtspflege und demokratische Prozesse nach Art. 6 Abs. 2 und Anhang III Z 8 der KI-Verordnung.
+Abgrenzung von Zuständigkeiten der Marktüberwachungsbehörden
+§ 7.
+(1) Die KI-Marktüberwachungsbehörde (§ 19) ist zuständige Marktüberwachungsbehörde für KI-Systeme, die nicht in § 6 Abs. 2 bis 8 genannt sind. Die Behörde kooperiert mit den anderen Marktüberwachungsbehörden, deren Zuständigkeitsbereich gemäß § 6 berührt wird. Sofern in Zusammenhang mit Zuständigkeiten der Marktüberwachungsbehörden in diesem Bundesgesetz nichts anderes geregelt ist, obliegt der KI-Marktüberwachungsbehörde die Koordination der Klärung von Zuständigkeitsfragen zwischen den Marktüberwachungsbehörden.
+(2) Die Datenschutzbehörde ist zuständige Marktüberwachungsbehörde
+1.
+für KI-Systeme, bei welchen der Verdacht oder der Nachweis einer verbotenen Praktik nach Art. 5 der KI-Verordnung als auch die Anwendbarkeit von zumindest einer der Produktkategorien nach Anhang I der KI-Verordnung besteht, und
+2.
+für KI-Systeme, bei welchen der Verdacht oder der Nachweis einer verbotenen Praktik nach Art. 5 der KI-Verordnung als auch die Anwendbarkeit von zumindest einem der Bereiche von Anhang III der KI-Verordnung besteht.
+Hinsichtlich Z 1 kooperiert die Datenschutzbehörde mit der Behörde, die für die betroffene Produktkategorie nach Anhang I der KI-Verordnung zuständig ist und hinsichtlich Z 2 mit der Behörde, die für den betroffenen Bereich nach Anhang III der KI-Verordnung zuständig ist.
+(3) Für ein KI-System, welches als Hochrisiko-KI-System mehreren Produktkategorien nach Anhang I der KI-Verordnung zugeordnet werden kann, hat eine getrennte Prüfung der betroffenen Systemkomponenten durch die jeweils zuständigen Marktüberwachungsbehörden zu erfolgen, sofern diese möglich ist. Kann eine getrennte Prüfung nicht stattfinden, ist jene Marktüberwachungsbehörde zuständig, welche zuerst von dem KI-System Kenntnis erlangt hat. Erlangen mehrere Marktüberwachungsbehörden gleichzeitig Kenntnis von dem KI-System, ist die Marktüberwachungsbehörde allein zuständig, deren betroffene Harmonisierungsvorschrift nach Anhang I der KI-Verordnung in der Aufzählung weiter oben genannt wird. Die aufgrund dieser Bestimmung zuständige Marktüberwachungsbehörde hat jede andere betroffene Marktüberwachungsbehörde zu informieren und mit ihr zu kooperieren.
+(4) Für KI-Systeme, welche sowohl in zumindest eine der Produktkategorien nach Anhang I der KI-Verordnung, als auch in zumindest einen der Bereiche nach Anhang III der KI-Verordnung fallen, hat eine getrennte Prüfung der betroffenen Systemkomponenten durch die jeweils zuständigen Marktüberwachungsbehörden zu erfolgen, sofern diese möglich ist. Kann eine getrennte Prüfung nicht stattfinden und sind die Z 1, 6, 7 oder 8 des Anhangs III der KI-Verordnung betroffen, ist die Datenschutzbehörde zuständig. In allen anderen Fällen ist die für die Produktkategorie nach Anhang I der KI-Verordnung und gemäß Abs. 3 zuständige Marktüberwachungsbehörde zuständig. Fällt das KI-System in mehrere Produktkategorien nach Anhang I der KI-Verordnung, gilt Abs. 3 sinngemäß.
+(5) Für KI-Systeme, welche in mehrere der Bereiche nach Anhang III der KI-Verordnung fallen, hat eine getrennte Prüfung der betroffenen Systemkomponenten durch die jeweils zuständigen Marktüberwachungsbehörden zu erfolgen, sofern diese möglich ist. Kann eine getrennte Prüfung nicht stattfinden und sind die Z 1, 6, 7 oder 8 des Anhangs III der KI-Verordnung betroffen, ist die Datenschutzbehörde zuständig. In allen anderen Fällen ist jene Behörde zuständig, welche zuerst von dem KI-System Kenntnis erlangt hat. Erlangen mehrere Marktüberwachungsbehörden gleichzeitig Kenntnis von dem KI-System, das nicht in die Bereiche nach Z 1, 6, 7 oder 8 des Anhangs III der KI-Verordnung, ist die Marktüberwachungsbehörde zuständig, die zur Überwachung des in Anhang III der KI-Verordnung zuerst genannten betroffenen Bereiches zuständig ist. Die aufgrund dieser Bestimmung zuständige Marktüberwachungsbehörde hat jede andere betroffene Marktüberwachungsbehörde zu informieren und mit ihr zu kooperieren.
+(6) Mit der Kooperation nach Abs. 1 bis 5 sind jedenfalls die KI-Beauftragten nach § 16 zu befassen.
+(7) Die Zuständigkeiten der Marktüberwachungsbehörden nach § 6 lassen die Zuständigkeiten anderer Behörden unberührt, insbesondere die Beurteilung, ob eine Anwendung eines KI-Systems zulässig ist. Sofern die Inverkehrbringung, die Bereitstellung, der Betrieb oder die Anwendung eines KI-Systems besonderen regulatorischen Bedingungen unterliegt, welche durch eine zuständige Behörde zu beurteilen ist, ist der oder den anderen zuständigen Behörden von den Marktüberwachungsbehörden gemäß § 6 bei Entscheidungen über die Konformität des KI-Systems mit den einschlägigen Bestimmungen der KI-Verordnung die Möglichkeit einer Stellungnahme zu geben. Diese zuständigen Behörden können zum Zwecke der Durchsetzung europäischer Rechtsakte die Marktüberwachungsbehörden nach § 6 ersuchen, Maßnahmen nach Art. 16 der Marktüberwachungsverordnung zu ergreifen.
+(8) Die Zuständigkeit des Fernmeldebüros für die Prüfung von Funkanlagen bleibt unberührt. Sofern bei der Prüfung von Funkanlagen festgestellt wird, dass das Produkt auch der KI-Verordnung unterliegt, hat das Fernmeldebüro die KI-Marktüberwachungsbehörde zu informieren und beizuziehen. Bei der Durchsetzung der Verpflichtungen nach der KI-Verordnung in Bezug auf Hochrisiko-KI-Systeme der Produktkategorie nach Anhang 1 Abschnitt A Z 6 der KI-Verordnung hat die KI-Marktüberwachungsbehörde mit dem Fernmeldebüro zusammenzuarbeiten. Dies gilt insbesondere für die Beurteilung, ob die Erfüllung der Verpflichtungen nach der KI-Verordnung in angemessener Weise in die Erfüllung der Verpflichtungen nach der Richtlinie 2014/53/EU über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG (Funkanlagen-Richtlinie) integriert wurde.
+Marktüberwachungsbefugnisse und nichtmonetäre Maßnahmen
+§ 8.
+(1) Zur Wahrnehmung ihrer Aufgaben im Rahmen der Marktüberwachung von KI-Systemen und hinsichtlich Transparenzpflichten nach Art. 50 und verbotenen Praktiken nach Art. 5 der KI-Verordnung verfügen die in § 6 genannten Marktüberwachungsbehörden über die in Art. 14 Abs. 4 lit. a bis h sowie j und k sublit. i der Marktüberwachungsverordnung genannten Befugnisse, unter Beachtung der besonderen Bestimmungen in Art. 74 Abs. 5, 12 und 13 der KI-Verordnung.
+(2) Die Marktüberwachungsbehörde hat, sofern nicht nach Abs. 4 vorzugehen ist, der Akteurin oder dem Akteur, wenn ein KI-System nicht den Anforderungen der KI-Verordnung entspricht oder von dem ein Risiko im Sinne des Art. 79 oder Art. 83 der KI-Verordnung ausgeht, Korrekturmaßnahmen nach Maßgabe des Art. 16 Abs. 2 bis 5 der Marktüberwachungsverordnung oder, wenn von dem KI-System ein ernstes Risiko ausgeht, Maßnahmen nach Maßgabe des Art. 19 Marktüberwachungsverordnung mit Bescheid aufzutragen. Die Bestimmungen zur formalen Nichtkonformität nach Art. 83 der KI-Verordnung bleiben davon unberührt.
+(3) Wenn es zur Abwendung einer drohenden unmittelbaren Gefahr für das Leben oder die Gesundheit von Personen geboten ist, hat die Marktüberwachungsbehörde die in Abs. 2 vorgesehenen Korrekturmaßnahmen, nach vorheriger Verständigung der oder des, die Gewahrsam über das KI-System habenden Akteurin oder Akteurs, auch ohne vorheriges Verfahren mit Bescheid gemäß § 57 Abs. 1 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51/1991, an Ort und Stelle oder nach Maßgabe des Art. 74 Abs. 5 der KI-Verordnung aus der Ferne zu treffen, soweit dies zur Beseitigung der Gefährdung als ausreichend und erforderlich erscheint. Handelt es sich um ein KI-System aus dem Bereich kritische Infrastruktur nach Art. 6 Abs. 2 und Anhang III Z 2 der KI-Verordnung, ist die örtliche zuständige Sicherheitsbehörde erster Instanz und die Direktion für Staatschutz und Nachrichtendienst vom Erlass eines solchen Bescheides unverzüglich zu informieren.
+(4) Wenn ein KI-System nicht den Anforderungen der KI-Verordnung entspricht, ein sonstiger Verstoß gegen die KI-Verordnung vorliegt oder Art. 79, Art. 82 oder Art. 83 zur Anwendung kommt, dadurch vernünftigerweise jedoch keine Gefahr für das Leben oder die Gesundheit von Personen, die Grundrechte, die nationale Sicherheit, die öffentliche Ruhe und Ordnung, das wirtschaftliche Wohl des Landes, die Verteidigung der Ordnung oder die Verhinderung von strafbaren Handlungen zu erwarten ist, hat die Marktüberwachungsbehörde zunächst eine Verwarnung an Akteurinnen oder Akteure auszusprechen. In dieser Verwarnung hat sie darauf hinzuweisen, dass sie bei fortdauerndem Verstoß Korrekturmaßnahmen nach Art. 16 Abs. 2 bis 5 sowie Art. 19 der Marktüberwachungsverordnung mit Bescheid anordnen kann und Sanktionen und Geldbußen gemäß § 28 mit Bescheid verhängt werden können.
+(5) Bei Verstößen gegen die KI-Verordnung durch Akteurinnen oder Akteuere, die in Formen des öffentlichen Rechts eingerichtet sind, insbesondere als Organ einer Gebietskörperschaft, oder soweit sie trotz ihrer Einrichtung in Formen des Privatrechts in Vollziehung der Gesetze tätig sind, haben die Marktüberwachungsbehörden diesen Verstoß bescheidmäßig festzustellen. Der Bescheid ist unverzüglich nach dessen Erlass im Wege des Rechtsinformationssystems des Bundes (RIS) und, nach Rechtskraft, auf der Webseite der zuständigen Marktüberwachungsbehörde zu veröffentlichen. Wird gegen einen solchen Bescheid Beschwerde erhoben und in weiterer Folge dessen Rechtswidrigkeit erkannt, so hat die Marktüberwachungsbehörde unverzüglich die Rückziehung der Veröffentlichung zu veranlassen oder die Veröffentlichung zu widerrufen.
+(6) Die Telekom-Control-Kommission ist für die Durchsetzung von Korrekturmaßnahmen nach Maßgabe des Art. 14 Abs. 4 lit. k sublit. ii der Marktüberwachungsverordnung zuständig. Die Marktüberwachungsbehörde hat hiefür einen Antrag an die Telekom-Control-Kommission zu stellen. Voraussetzung für einen solchen Antrag ist, dass die Akteurin oder der Akteur einer Anordnung der Marktüberwachungsbehörde nach Art. 14 Abs. 4 lit. k sublit. i der Marktüberwachungsverordnung nicht binnen einer angemessenen Frist Folge geleistet hat. Sofern die Identität oder der Aufenthalt der Anbieterin oder des Anbieters unbekannt ist und nicht mit vertretbaren Mitteln festgestellt werden kann, bezieht sich diese Voraussetzung für einen solchen Antrag auf die Anbieterin oder den Anbieter des Dienstes der Informationsgesellschaft.
+(7) Wird die Telekom-Control-Kommission im Rahmen des Abs. 6 tätig, so hat sie die Akteurin oder den Akteur mit Bescheid zur Tragung von Verfahrenskosten für das Verfahren vor der Telekom-Control-Kommission zu verpflichten. Die Höhe der Verfahrenskosten ist auf Grundlage des Aufwands zu berechnen und kenntlich zu machen. Die Einnahmen fließen der RTR-GmbH zu und werden auf die von Beitragspflichtigen des § 34 Abs. 2 des KommAustria-Gesetzes (KOG), BGBl. I Nr. 32/2001 zu leistenden Finanzierungsbeiträge angerechnet. Ist die Identität der Akteurin oder des Akteurs oder ihr oder sein Aufenthalt gemäß Abs. 6 unbekannt und kann die Telekom-Control-Kommission diesen Verfahrensaufwand daher nicht einbringlich machen, ist er aus dem Bundeshaushalt zu begleichen unbeschadet der Bundesanteile nach § 34 Abs. 1 KOG.
+(8) Betrifft der Antrag einer Marktüberwachungsbehörde einen Mediendiensteanbieter im Sinne von Art. 2 Z 2 des Europäischen Medienfreiheitsgesetzes oder einen Anbieter eines Vermittlungsdienstes im Sinne von Art. 3 lit. g sublit. iii) der Verordnung (EU) Nr. 2022/2065 über einen Binnenmarkt für digitale Dienste und zur Änderung der Richtlinie 2000/31/EG (Gesetz über digitale Dienste), ABl. Nr. L 277 vom 27. Oktober 2022 S. 1, in der Fassung der Berichtigung ABl. Nr. L 310 vom 1. Dezember 2022 S. 17, oder gelangt die KommAustria aufgrund eigener Wahrnehmung in Bezug auf einen dieser Diensteanbieter zur Auffassung, dass es einer Korrekturmaßnahme bedarf, so sind die Abs. 6 und 7 mit der Maßgabe anzuwenden, dass für die Durchsetzung die KommAustria zuständig ist und die Einnahmen auf die nach § 35 Abs. 2 KOG zu leistenden Finanzierungsbeiträge angerechnet werden.
+(9) Die Organe des öffentlichen Sicherheitsdienstes haben der Marktüberwachungsbehörde über deren Ersuchen zur Sicherung der Ausübung ihrer Befugnisse nach Art. 14 Abs. 4 der Marktüberwachungsverordnung im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
+(10) Werden im Rahmen der Marktüberwachung Proben entnommen, ist von der Marktüberwachungsbehörde oder von einer von ihr hierzu befugten Person, der Akteurin oder dem Akteur eine schriftliche Bestätigung über die Probenentnahme sowie auf Verlangen eine Gegenprobe auszufolgen. Auf Verlangen der Akteurin oder des Akteurs hat der Bund für die entnommene Probe eine von der Marktüberwachungsbehörde zu bestimmende Entschädigung in der Höhe des Einstandspreises zu leisten, sofern dieser mehr als 150 Euro beträgt. Diese Entschädigung entfällt, wenn aufgrund dieser Probe eine Nichtkonformität festgestellt wird.
+(11) Stellt sich bei der Überprüfung eines KI-Systems dessen Nichtkonformität nach der KI-Verordnung heraus, ist die Akteurin oder der Akteur von der zuständigen Marktüberwachungsbehörde mit Bescheid zur Tragung der durch die Überprüfung entstehenden Kosten im Sinne des Art. 15 der Marktüberwachungsverordnung zu verpflichten. Personalaufwände der Marktüberwachungsbehörden können nicht weiterverrechnet werden.
+(12) Die Marktüberwachungsbehörde ist befugt, im Rahmen von Tests unter Realbedingungen nach Art. 60 der KI-Verordnung Anbieterinnen oder Anbietern und zukünftigen Anbieterinnen oder Anbietern die Bereitstellung von Informationen aufzutragen, unangekündigte Ferninspektionen oder Vor-Ort-Inspektionen durchzuführen, sowie die Durchführung der Tests und mit dem Test zusammenhängende Hochrisiko-KI-Systeme zu überprüfen. Aufsichtsbefugnisse gemäß Art. 76 der KI-Verordnung bleiben davon unberührt.
+(13) Abweichend von Abs. 1 verfügen die Marktüberwachungsbehörden für die Durchsetzung von Art. 77 der KI-Verordnung nur über die in Art. 14 Abs. 4 lit. a bis c sowie i der Marktüberwachungsverordnung angeführten Befugnisse unter Berücksichtigung der von gemäß Art. 77 benannten Behörden und öffentlichen Stellen kommunizierten Anforderungen. Marktüberwachungsbehörden erhalten keine Parteistellung in von den nach Art. 77 der KI-Verordnung benannten Behörden und öffentlichen Stellen durchgeführten Verfahren.
+Aufwandersatz für die Konformitätsbewertung
+§ 9.
+(1) Für die Durchführung von Konformitätsbewertungsverfahren nach Art. 43 Abs. 1 UAbs. 3 der KI-Verordnung ist ein angemessener Aufwandersatz an die Datenschutzbehörde zu entrichten. Die Höhe des Aufwandersatzes ist von der Datenschutzbehörde nach dem Prinzip der Kostendeckung festzulegen.
+(2) Die Datenschutzbehörde hat für die Berechnung des Aufwandersatzes nach Abs. 1 mit Verordnung Stundensätze zu bestimmen und auf ihrer Webseite zu veröffentlichen.
+(3) Gegenüber kleineren und mittleren Unternehmen sowie gegenüber Verwaltungsbehörden hat die Datenschutzbehörde reduzierte Stundensätze vorzusehen, welche proportional zur Größe der Unternehmen bzw. der Organisation, der Größe ihres Marktes und anderen einschlägigen Kennzahlen gesenkt werden.
+Zentrale Anlaufstelle
+§ 10.
+(1) Zentrale Anlaufstelle der Marktüberwachungsbehörden nach Art. 70 Abs. 2 der KI-Verordnung ist die KI-Marktüberwachungsbehörde (§ 19).
+(2) Unbeschadet der nach Art. 11 Abs. 7 lit. a der Marktüberwachungsverordnung durch die jeweils zuständige Marktüberwachungsbehörde einzurichtenden Verfahren, können Beschwerden gemäß Art. 85 der KI-Verordnung bei der KI-Marktüberwachungsbehörde (§ 19) eingebracht werden. Ist für die Behandlung einer Beschwerde eine andere Marktüberwachungsbehörde oder die KommAustria zuständig, hat die KI-Marktüberwachungsbehörde diese unverzüglich an die zuständige Marktüberwachungsbehörde oder die KommAustria weiterzuleiten. Die Behandlung der Beschwerden erfolgt nach Maßgabe der nach Art. 11 Abs. 7 lit. a der Marktüberwachungsverordnung eingerichteten Verfahren durch die jeweils zuständige Marktüberwachungsbehörde. Die KI-Marktüberwachungsbehörde nimmt im Zusammenhang mit diesen Beschwerden eine koordinierende Funktion zwischen den zuständigen Marktüberwachungsbehörden und der KommAustria wahr. Der Fristenlauf gemäß § 32 AVG beginnt erst zu laufen, wenn die Beschwerde bei der zuständigen Marktüberwachungsbehörde oder der KommAustria eingelangt ist.
+Aufsicht über Transparenzpflichten
+§ 11.
+(1) Den Marktüberwachungsbehörden obliegt die Aufsicht über die Einhaltung der Transparenzpflichten nach Art. 50 der KI-Verordnung für ihren jeweiligen Zuständigkeitsbereich gemäß § 6..
+(2) Der Datenschutzbehörde obliegt die Aufsicht über die Einhaltung der Transparenzpflichten nach Art. 50 Abs. 3 der KI-Verordnung, sofern durch dieses Bundesgesetz nichts anderes bestimmt wird.
+(3) Der KI-Marktüberwachungsbehörde (§ 19) obliegt die Aufsicht über die Einhaltung der Transparenzpflichten nach Art. 50 Abs. 1, 2 und 4 der KI-Verordnung, sofern durch dieses Bundesgesetz nichts anderes bestimmt wird.
+(4) Sofern die KI-Marktüberwachungsbehörde Durchsetzungsmaßnahmen bei Akteurinnen und Akteuren ergreift, welche gemäß § 2 KOG, der Aufsicht durch die KommAustria unterliegen, und mit Tätigkeiten in direktem Zusammenhang stehen, die der Aufsicht nach den in § 2 KOG genannten Bundesgesetzen unterliegen, hat die KI-Marktüberwachungsbehörde bei Entscheidungen das Einvernehmen mit der KommAustria herzustellen.
+(5) Abweichend von Abs. 2 und Abs. 3 obliegt der FMA die Aufsicht über Transparenzpflichten für KI-Systeme nach Art. 50 Abs. 1 bis 4 der KI-Verordnung, die
+1.
+von inländischen Unternehmen, die gemäß § 2 FMABG der Aufsicht durch die FMA unterliegen, angeboten oder betrieben werden und
+2.
+mit Tätigkeiten, die der Aufsicht nach den in § 2 FMABG genannten Bundesgesetzen unterliegen, in direktem Zusammenhang stehen.
+Der FMA obliegt auch die Aufsicht über Transparenzpflichten gemäß dem ersten Satz, soweit die Europäische Zentralbank zuständige Aufsichtsbehörde nach Art. 4 Abs. 1 lit a bis i oder Art. 4 Abs. 2 der Verordnung (EU) Nr. 1024/2013 ist.
+(6) Die bloße Anwendbarkeit des Art. 50 der KI-Verordnung kann keinen Verdacht der ernsten Gefahr oder der Nichtkonformität im Sinne des Art. 26 Abs. 1 lit. e der Marktüberwachungsverordnung bewirken.
+Aufsicht über verbotene Praktiken
+§ 12.
+(1) Der Datenschutzbehörde obliegt die Aufsicht über die Einhaltung der Verbote bestimmter Praktiken nach Art. 5 der KI-Verordnung.
+(2) Abweichend von Abs. 1 übernimmt die FMA die Aufsicht über die Einhaltung der Verbote bestimmter Praktiken nach Art. 5 der KI-Verordnung, soweit die betreffenden Praktiken
+1.
+von inländischen Unternehmen, die gemäß § 2 FMABG der Aufsicht durch die FMA unterliegen, ausgeübt werden und
+2.
+mit Tätigkeiten, die der Aufsicht nach den in § 2 FMABG genannten Bundesgesetzen unterliegen, in direktem Zusammenhang stehen.
+Die FMA übernimmt auch die Aufsicht über die Einhaltung der Verbote bestimmter Praktiken nach Art. 5 der KI-Verordnung gemäß dem ersten Satz, soweit die Europäische Zentralbank zuständige Aufsichtsbehörde nach Art. 4 Abs. 1 lit. a bis i oder Art. 4 Abs. 2 der Verordnung (EU) Nr. 1024/2013 ist.
+(3) Die bloße Anwendbarkeit des Art. 5 der KI-Verordnung kann keinen Verdacht der ernsten Gefahr oder der Nichtkonformität im Sinne des Art. 26 Abs. 1 lit. e der Marktüberwachungsverordnung bewirken.
+Aufsicht über Verarbeitung personenbezogener Daten
+§ 13.
+Der Datenschutzbehörde obliegt die Aufsicht über die Einhaltung der Verarbeitung personenbezogener Daten nach Art. 4a der KI-Verordnung. Für die Durchsetzung dieser Bestimmungen ist die Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 (im Folgenden: DSGVO) heranzuziehen, nicht die Marktüberwachungsverordnung.
+Aufsicht durch die KommAustria
+§ 14.
+(1) Die KommAustria ist für die Wahrnehmung der Aufgaben nach der KI-Verordnung hinsichtlich
+1.
+der Verbote bestimmter Praktiken nach Art. 5 Abs. 1 lit. a und b sowie ba und bb der KI-Verordnung sowie
+2.
+der Transparenzpflichten nach Art. 50 Abs. 1 bis 4 der KI-Verordnung
+zuständig, soweit die betreffenden Verpflichtungen Anbieter oder Betreiber von KI-Systemen treffen, die diese Systeme im Rahmen von Tätigkeiten einsetzen, die in den Aufgabenbereich der KommAustria gemäß § 2 Abs. 1 KOG, fallen, und der Einsatz des KI-Systems unmittelbar der inhaltlichen Gestaltung, Erzeugung, Veränderung, Auswahl, Zusammenstellung, Gewichtung oder Präsentation von für die Allgemeinheit bestimmten Medieninhalten dient.
+(2) Die Zuständigkeit nach Abs. 1 umfasst insbesondere den Einsatz von KI-Systemen zur Erstellung oder Bearbeitung von Texten, Bildern, Audio- oder Videoinhalten, zur synthetischen Erzeugung oder Veränderung dargestellter Personen, Gegenstände oder Ereignisse sowie zur redaktionellen Auswahl, Zusammenstellung, Reihung oder Präsentation von Medieninhalten.
+Nicht erfasst ist der Einsatz von KI-Systemen, der ausschließlich der technischen Verarbeitung, Verbesserung, Speicherung oder Übertragung von Bild-, Ton- oder sonstigen Mediensignalen oder der internen betrieblichen Unterstützung dient, sofern dadurch weder der inhaltliche Aussagegehalt noch die wahrnehmbare Darstellung des dargestellten Sachverhalts verändert werden und auch keine Auswahl, Zusammenstellung, Gewichtung oder Präsentation von Medieninhalten erfolgt.
+Berichtspflichten
+§ 15.
+(1) Soweit sich im Folgenden nichts anderes ergibt, übermitteln die Marktüberwachungsbehörden sowie die KommAustria bis zum 31. März 2029 und danach alle zwei Jahre einen Bericht über die für die Durchsetzung der KI-Verordnung vorhandenen finanziellen Mittel und des vorhandenen Personals in elektronischer Form an die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder den für Angelegenheiten der Digitalisierung zuständigen Bundesminister zur Erfüllung der Berichtspflichten an die Europäische Kommission nach Art. 70 Abs. 6 der KI-Verordnung.
+(2) Soweit sich im Folgenden nichts anderes ergibt, übermitteln die Marktüberwachungsbehörden und die KommAustria bis zum 31. März 2029 und danach alle zwei Jahre einen Bericht über die in den Vorjahren geführten Verfahren und geleisteten Beratungen seitens der Marktüberwachungsbehörden, zu nach Art. 60 Abs. 4 lit. b der KI-Verordnung genehmigten Testplänen sowie zu nach Art. 77 Abs. 1 der KI-Verordnung eingeholten Auskünften und zu nach Art. 77 Abs. 3 der KI-Verordnung durchgeführten Tests in elektronischer Form an die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder den für Angelegenheiten der Digitalisierung zuständigen Bundesminister.
+(3) Die zentrale Anlaufstelle meldet wettbewerbsrelevante Entwicklungen an die österreichischen Wettbewerbsbehörden, insbesondere an die Bundeswettbewerbsbehörde und den Bundeskartellanwalt, sowie an die Europäische Kommission. Die Meldungen an die Bundeswettbewerbsbehörde und den Bundeskartellanwalt sind fortlaufend, zumindest jährlich, zu erstatten.
+(4) Die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister kann sich bei der Leiterin oder dem Leiter der Datenschutzbehörde über die Gegenstände der Geschäftsführung unterrichten. Dem ist von der Leiterin oder dem Leiter der Datenschutzbehörde nur insoweit zu entsprechen, als dies nicht der völligen Unabhängigkeit als Marktüberwachungsbehörde im Sinne von Art. 74 Abs. 8 der KI-Verordnung widerspricht.
+(5) Abweichend von Abs. 1 und 2 hat die FMA die Berichte gemäß Abs. 1 und 2 an die Bundesministerin für Finanzen oder an den Bundesminister für Finanzen zu übermitteln. Zum Zweck der einheitlichen Erfüllung der Berichtspflichten an die Europäische Kommission nach Art. 70 Abs. 6 der KI-Verordnung übermittelt die Bundesministerin für Finanzen oder der Bundesminister für Finanzen der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder dem für Angelegenheiten der Digitalisierung zuständigen Bundesminister die Berichte gemäß Abs. 1 und 2.
+(6) Abweichend von Abs. 1 und 2 hat die Datenschutzbehörde die Berichte gemäß Abs. 1 und 2 an die Bundesministerin für Justiz oder an den Bundesminister für Justiz zu übermitteln. Zum Zweck der einheitlichen Erfüllung der Berichtspflichten an die Europäische Kommission nach Art. 70 Abs. 6 der KI-Verordnung übermittelt die Bundesministerin für Justiz oder der Bundesminister für Justiz der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder dem für Angelegenheiten der Digitalisierung zuständigen Bundesminister die Berichte gemäß Abs. 1 und 2.
+(7) Soweit die Berichtspflicht die nach den Bestimmungen dieses Bundesgesetzes zu vollziehenden Aufgaben der KommAustria betrifft, gilt diese Pflicht mit der Veröffentlichung des Tätigkeitsberichts gemäß § 19 Abs. 4 KOG als erfüllt.
+3. Abschnitt
+Behördenkooperation, KI-Beauftragte und Datenschutz
+Behördenkooperation
+§ 16.
+(1) Die Marktüberwachungsbehörden gemäß § 6 Abs. 2 bis 8, die KommAustria gemäß § 14 und die notifizierende Behörde gemäß § 3 arbeiten zur Erfüllung ihrer Aufgaben im Rahmen ihrer jeweiligen Zuständigkeiten zusammen. Vorbehaltlich ihres gesetzlichen Auftrags informieren diese einander und haben über wesentliche Maßnahmen und Beobachtungen, die im Zusammenhang mit der Wahrnehmung und Erfüllung ihrer jeweiligen Aufgaben und Befugnisse nach der KI-Verordnung von Bedeutung sein können, einen Erfahrungs- und Meinungsaustausch durchzuführen. Unterliegt eine Behörde einer Geheimhaltungsverpflichtung, so ist sie von dieser insoweit befreit, als es für eine wirksame Zusammenarbeit und Koordinierung der Behörden zwingend erforderlich ist.
+(2) Die in Abs. 1 genannten Behörden haben gemeinsam eine Geschäftsordnung auszuarbeiten, in der die nähere Ausgestaltung ihrer Zusammenarbeit geregelt wird. Die Geschäftsordnung hat insbesondere Regelungen für Kooperationen nach § 7 Abs 6 zu enthalten. Dabei sind Maßnahmen zur Bündelung von Informationsanforderungen, zur Abstimmung von Kontrollmaßnahmen und zur Nutzung bereits rechtmäßig verfügbarer Informationen und Unterlagen vorzusehen, um eine möglichst geringe administrative Belastung der betroffenen Akteurinnen und Akteure unter Wahrung der geltenden Datenschutz- und Vertraulichkeitsbestimmungen sicherzustellen. Die Geschäftsordnung ist von der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder dem für Angelegenheiten der Digitalisierung zuständigen Bundesminister durch Verordnung im Einvernehmen mit der sachlich zuständigen Bundesministerin oder dem sachlich zuständigen Bundesminister zu erlassen.
+(3) Die Marktüberwachungsbehörden und die KommAustria haben bei der Wahrnehmung ihrer Aufgaben andere Behörden einzubinden, soweit deren Zuständigkeitsbereich im Einzelfall berührt ist. Diesen Behörden ist rechtzeitig Gelegenheit zur Mitwirkung an der Sachverhaltsfeststellung zu geben. Die Stellungnahmen dieser Behörden sind von den Marktüberwachungsbehörden bei ihren Entscheidungen zu berücksichtigen. Die Zuständigkeit der gemäß §§ 6 und 7 zuständigen Behörde bleibt unberührt.
+(4) Die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister hat nach Art. 10 Abs. 6 der Marktüberwachungsverordnung für geeignete Kommunikations- und Koordinierungsmechanismen zwischen den Marktüberwachungsbehörden zu sorgen, insbesondere im Rahmen der Umsetzung der nationalen Marktüberwachungsstrategie für die KI-Verordnung nach Art. 13 der Marktüberwachungsverordnung. Diese Kommunikations- und Koordinierungsmechanismen umfassen nach Bedarf auch jene Behörden und öffentlichen Stellen, welche nach Art. 77 der KI-Verordnung benannt wurden.
+(5) Die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH hat dem BASG und dem BAVG sämtliche erforderlichen Mittel zur Wahrnehmung ihrer Aufgaben nach diesem Bundesgesetz zur Verfügung zu stellen.
+(6) Die Marktüberwachungsbehörden gemäß § 6 Abs. 2 bis 8 sowie die KommAustria haben der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder dem für Angelegenheiten der Digitalisierung zuständigen Bundesminister eine Kontaktmöglichkeit bekanntzugeben, über die die nach Art. 77 der KI-Verordnung benannten Behörden und öffentliche Stellen Anfragen nach Art. 77 Abs. 1a der KI-Verordnung stellen können.
+(7) Nach Art. 77 der KI-Verordnung benannte Behörden und öffentliche Stellen haben den Marktüberwachungsbehörden gemäß § 6 Abs. 2 bis 8 sowie der KommAustria für Anfragen nach Art. 77 Abs. 1a der KI-Verordnung die Art der benötigten Information sowie den Namen und die Kontaktdaten der Anbieterinnen und Anbieter oder der Betreiberinnen und Betreiber mitzuteilen. Die Marktüberwachungsbehörden gemäß § 6 Abs. 2 bis 8 sowie die KommAustria haben den Anbieterinnen und Anbietern sowie Betreiberinnen und Betreibern eine Frist für die Bereitstellung der angeforderten Informationen zu setzen, die 25 Werktage nicht überschreiten darf.
+(8) Die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesministerhat hat bei der Entsendung von Vertreterinnen oder Vertretern in das KI-Gremium nach Art. 65 der KI-Verordnung sowie dessen Untergruppen die Zuständigkeiten von Behörden nach § 3, § 6 und § 14 zu berücksichtigen.
+KI-Beauftragte
+§ 17.
+(1) Die Erfüllung der in Art. 70 Abs. 3 der KI-Verordnung festgelegten Anforderungen an die Kompetenzen und das Fachwissen des Personals obliegt den Marktüberwachungsbehörden gemäß § 6 Abs. 2 bis 8, der KommAustria gemäß § 14 und der notifizierenden Behörde gemäß § 3 gemeinsam. Produktkategorieübergreifendes Fachwissen ist unter den Behörden bedarfsgerecht zur Verfügung zu stellen im Einklang mit den Bestimmungen der Geschäftsordnung nach § 16 Abs. 2.
+(2) Die Marktüberwachungsbehörden gemäß § 6 Abs. 2 bis 8, die notifizierende Behörde gemäß § 3 und die KommAustria haben jeweils zumindest eine Person als KI-Beauftragte oder KI-Beauftragten zu bestellen, die über zumindest eine der in Art. 70 Abs. 3 der KI-Verordnung genannten Kompetenzen und Fachwissensgebiete und über ausreichende Ressourcen verfügt, um ihre Aufgaben gemäß Abs. 3 angemessen wahrnehmen zu können.
+(3) KI-Beauftragte dienen den Marktüberwachungsbehörden gemäß § 6 Abs. 2 bis 8, der notifizierenden Behörde gemäß § 3 und der KommAustria als Anlaufstelle für Fragestellungen im Zusammenhang mit diesem Bundesgesetz und der KI-Verordnung. KI-Beauftragte haben sich insbesondere an der Behördenkooperation gemäß § 7 Abs. 6 sowie § 16 zu beteiligen und teilen bei Bedarf ihr Fachwissen mit anderen Marktüberwachungsbehörden, der notifizierenden Behörde und der KommAustria oder leiten Anfragen an dafür geeignete Personen innerhalb der eigenen Organisation weiter.
+(4) Die Geschäftsordnung gemäß § 16 Abs. 2 hat nähere Regelungen über die Verfügbarkeit der KI-Beauftragten gemäß Abs. 2 und die Behandlung von Anfragen gemäß Abs. 3 einschließlich der fachlichen Unterstützung zu enthalten. Dabei ist insbesondere festzulegen, unter welchen Voraussetzungen KI-Beauftragte durch Sachverständige zu unterstützen sind. Die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister hat im Rahmen der Koordinierungsmechanismen gemäß § 16 Abs. 4 geeignete Maßnahmen zu treffen, um die Verfügbarkeit von Sachverständigen zu erleichtern.
+Datenschutz
+§ 18.
+(1) Die Marktüberwachungsbehörden gemäß § 6 Abs. 2 bis 8, die KommAustria gemäß § 14 und die notifizierende Behörde gemäß § 3 sind jeweils alleinige datenschutzrechtliche Verantwortliche nach Art. 4 Z 7 der DSGVO für ihren jeweiligen Zuständigkeitsbereich nach diesem Bundesgesetz und ermächtigt, jene personenbezogenen Daten, die sie zur Wahrnehmung ihrer übertragenen Befugnisse und Aufgaben nach der KI-Verordnung sowie für Zwecke dieses Bundesgesetzes benötigen, zu verarbeiten. Diese Ermächtigung erfasst auch die Verarbeitung jener personenbezogenen Daten, die für die Behördenkooperation gemäß § 16 erforderlich sind.
+(2) Personenbezogene Daten sind unverzüglich zu löschen, sofern sie zur Wahrnehmung der festgelegten Befugnisse und Aufgaben nicht mehr erforderlich sind, spätestens aber zehn Jahre nach rechtskräftiger Entscheidung eines Verfahrens. Stellen Marktüberwachungsbehörden, die notifizierende Behörde oder die KommAustria das Verwaltungsstrafverfahren ein, haben sie etwaige personenbezogene Daten in diesem Kontext spätestens drei Jahre nach der Einstellung vollständig zu löschen. Soweit möglich, sind personenbezogene Daten, die nicht gelöscht werden, unverzüglich zu pseudonymisieren.
+(3) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht nach Art. 21 der DSGVO. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
+4. Abschnitt
+KI-Marktüberwachungsbehörde
+Einrichtung
+§ 19.
+(1) Zur Erfüllung der in diesem Bundesgesetz genannten Aufgaben wird die KI-Marktüberwachungsbehörde eingerichtet.
+(2) Die KI-Marktüberwachungsbehörde ist eine der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder dem für Angelegenheiten der Digitalisierung zuständigen Bundesminister unmittelbar nachgeordnete monokratische Behörde, der eine Leiterin oder ein Leiter vorsteht. Sie bildet hinsichtlich ihrer Geschäftsgebarung nach außen hin eine selbständige Behörde. Alle Erledigungen der Behörde haben unter der Bezeichnung „KI-Marktüberwachungsbehörde“ zu ergehen. Die KI-Marktüberwachungsbehörde ist bei der gemäß § 16 KOG eingerichteten RTR-GmbH angesiedelt. Im Rahmen ihrer Tätigkeit für die KI-Marktüberwachungsbehörde ist das Personal der Organisationseinheit gemäß § 21 an die Weisungen der KI-Marktüberwachungsbehörde gebunden. .
+(3) § 16 Abs. 1 und 2 KOG gelten mit der Maßgabe, dass die RTR-GmbH auch für die Unterstützung der KI-Marktüberwachungsbehörde eingerichtet ist.
+(4) Zur Finanzierung der notwendigen Kosten der KI-Marktüberwachungsbehörde der Leiterin oder des Leiters der KI-Marktüberwachungsbehörde nach § 20, der Organisationseinheit für KI-Marktüberwachung nach § 21 und der KI-Servicestelle nach § 22 hat die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister per 31. Jänner 2027 einen Kostenersatz in Höhe von 532 Tausend Euro, per 31. Jänner 2028 einen Kostenersatz in Höhe von 1 594 000 Euro, per 31. Jänner 2029 einen Kostenersatz in Höhe von 1 960 000 Euro, per 31. Jänner 2030 einen Kostenersatz in Höhe von 2 341 000 Euro und ab dem Jahr 2031 jährlich per 31. Jänner einen Kostenersatz in Höhe von 2 439 000 EURO zu leisten. Der Kostenersatz ist im Jahr 2031 einer Evaluierung zu unterziehen und vermindert oder erhöht sich ab dem Jahr 2032 bei sachlich begründetem Bedarf. Die KI-Marktüberwachungsbehörde hat der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder dem für Angelegenheiten der Digitalisierung zuständigen Bundesminister jährlich bis zum 30. April des Folgejahres über die Verwendung dieser Mittel zu berichten und einen Rechnungsabschluss vorzulegen. Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach diesem Bundesgesetz und insbeonderedes Abs. 1 und der §§ 20 bis 22 in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der RTR-GmbH dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen.
+Leitung der KI-Marktüberwachungsbehörde
+§ 20.
+Die Leiterin oder der Leiter ist die oder der gemäß § 17a KOG von der Bundesministerin für Wohnen, Kunst, Kultur, Medien und Sport bzw. dem Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport bestellte Geschäftsführerin oder Geschäftsführer der RTR-GmbH für den Fachbereich Telekommunikation und Post. In der Eigenschaft als Leiterin oder Leiter der KI-Marktüberwachungsbehörde ist sie oder er an die Weisungen der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder des für Angelegenheiten der Digitalisierung zuständigen Bundesministers gebunden, soweit dies die Vollziehung der der Marktüberwachungsbehörde übertragenen Aufgaben nach diesem Bundesgesetz betrifft.
+5. Abschnitt
+Einrichtung der Organisationseinheit für KI-Marktüberwachung und der Servicestelle für Künstliche Intelligenz
+Organisationseinheit für KI-Marktüberwachung
+§ 21.
+(1) Die Leiterin oder der Leiter der KI-Marktüberwachungsbehörde hat in der RTR-GmbH eine ausschließlich unter ihrer oder seiner Verantwortung stehende Organisationseinheit einzurichten, die fachlich, inhaltlich, finanziell, und organisatorisch von den Organisationseinheiten der RTR-GmbH getrennt ist und sie oder ihn ausschließlich bei der Vollziehung dieses Bundesgesetzes unterstützt. Das Personal dieser Organisationseinheit ist ausschließlich an die Aufträge und fachlichen Weisungen der Leiterin oder des Leiters der KI-Marktüberwachungsbehörde gebunden.
+(2) Die Organisationseinheit unter der Verantwortung der Leiterin oder des Leiters der KI-Marktüberwachungsbehörde ist im Rahmen der Behördenkooperation nach § 15 verpflichtet, etwaige fachliche Anfragen anderer Behörden zu erfüllen, sofern diese Anfrage von dem bestehenden Personalfachkundig beantwortet werden kann.
+Servicestelle für Künstliche Intelligenz
+§ 22.
+(1) Die Leiterin oder der Leiter der KI-Marktüberwachungsbehörde hat den Aufbau und die Führung einer Servicestelle für Künstliche Intelligenz (im Folgenden: KI-Servicestelle) sicherzustellen und wird zu diesem Zweck von der gemäß § 21 eingerichteten Organisationseinheit unterstützt. Die Leiterin oder der Leiter der KI-Marktüberwachungsbehörde hat für eine eindeutige organisatorische und inhaltliche Abgrenzung zu den Tätigkeiten der Einrichtungen gemäß den §§ 20 bis 20b KOG zu sorgen.
+(2) Die Aufgaben der KI-Servicestelle umfassen die Bereitstellung von Informationen sowie das Angebot von Unterstützungs- und Beratungsleistungen und die Durchführung von Analysen und Fachveranstaltungen, insbesondere:
+1.
+Maßnahmen zur Unterstützung von Innovation nach Art. 62 Abs. 1 lit. b und c der KI-Verordnung,
+2.
+Unterstützung bei innovationsfördernden Maßnahmen im Rahmen der KI-Verordnung auf Anfrage der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder des für Angelegenheiten der Digitalisierung zuständigen Bundesministers.
+(3) Berührt eine Tätigkeit der KI-Servicestelle die Zuständigkeit anderer Behörden, so hat die Leiterin oder der Leiter der KI-Marktüberwachungsbehörde vor Durchführung dieser Tätigkeit in der für sie oder ihn tätigen Organisationseinheit für die weitere Vorgehensweise in ihrem oder seinem Fachbereich das Einvernehmen mit den entsprechenden Behörden herzustellen.
+(4) Sofern Tätigkeiten der KI-Servicestelle gemeinsam mit den Einrichtungen gemäß den §§ 20, 20a oder 20b KOG ausgeführt werden, ist eine den erbrachten Leistungen entsprechende Kostenaufteilung vorzusehen.
+6. Abschnitt
+Unterstützende Maßnahmen
+Datenbank für KI-Systeme mit hohem Risiko im Bereich kritische Infrastrukturen
+§ 23.
+(1) Die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister hat als Verantwortliche oder Verantwortlicher die Erstellung einer Datenbank für Registrierungen nach Art. 49 Abs. 5 und Art. 60 Abs. 4 lit. c KI-Verordnung zu beauftragen. Die Bundesrechenzentrum GmbH hat als Auftragsverarbeiterin diese Datenbank zu führen.
+(2) Die KI-Marktüberwachungsbehörde gemäß § 19 ist ermächtigt, die folgenden Daten
+1.
+von Anbieterinnen und Anbietern von Hochrisiko-KI-Systemen, die nach Art. 49 Abs. 1 der KI-Verordnung zu registrieren sind
+a.
+den Namen, die Anschrift und die Kontaktdaten der Anbieterin oder des Anbieters;
+b.
+bei Vorlage von Informationen durch eine andere Person im Namen der Anbieterin oder des Anbieters: den Namen, die Anschrift und die Kontaktdaten dieser Person;
+c.
+gegebenenfalls den Namen, die Anschrift und die Kontaktdaten der oder des Bevollmächtigten;
+d.
+den Handelsnamen des KI-Systems und etwaige zusätzliche eindeutige Angaben, die die Identifizierung und Rückverfolgbarkeit des KI-Systems ermöglichen;
+e.
+eine Beschreibung der Zweckbestimmung des KI-Systems und der durch dieses KI-System unterstützten Komponenten und Funktionen;
+f.
+eine grundlegende und knappe Beschreibung der vom System verwendeten Informationen, wie Daten und Eingaben, und seiner Betriebslogik;
+g.
+ob das KI-System sich in Verkehr oder in Betrieb befindet, nicht mehr in Verkehr oder in Betrieb ist oder zurückgerufen wurde;
+h.
+die Art, die Nummer und das Ablaufdatum der von der notifizierten Stelle ausgestellten Bescheinigung und gegebenenfalls den Namen oder die Identifizierungsnummer dieser notifizierten Stelle;
+i.
+gegebenenfalls eine gescannte Kopie der in lit h genannten Bescheinigung;
+j.
+alle Mitgliedstaaten, in denen das KI-System in Verkehr gebracht, in Betrieb genommen oder in der Europäischen Union bereitgestellt wurde;
+k.
+eine Kopie der EU-Konformitätserklärung nach Art. 47 KI-Verordnung;
+l.
+elektronische Betriebsanleitungen;
+m.
+fakultativ eine Internetadresse für zusätzliche Informationen;
+2.
+von Anbieterinnen und Anbietern von Hochrisiko-KI-Systemen, die nach Art. 49 Abs. 2 KI-Verordnung zu registrieren sind,
+a.
+den Namen, die Anschrift und die Kontaktdaten der Anbieterin oder des Anbieters;
+b.
+bei Vorlage von Informationen durch eine andere Person im Namen der Anbieterin oder des Anbieters: den Namen, die Anschrift und die Kontaktdaten dieser Person;
+c.
+gegebenenfalls den Namen, die Anschrift und die Kontaktdaten der oder des Bevollmächtigten;
+d.
+den Handelsnamen des KI-Systems und etwaige zusätzliche eindeutige Angaben, die die Identifizierung und Rückverfolgbarkeit des KI-Systems ermöglichen;
+e.
+eine Beschreibung der Zweckbestimmung des KI-Systems;
+f.
+die Bedingung oder Bedingungen nach Art. 6 Abs. 3 KI-Verordnung, aufgrund derer das KI-System nicht als Hochrisiko-KI-System eingestuft wird;
+g.
+ob das KI-System sich in Verkehr oder in Betrieb befindet, nicht mehr in Verkehr oder in Betrieb ist oder zurückgerufen wurde und
+h.
+alle Mitgliedstaaten, in denen das KI-System in Verkehr gebracht, in Betrieb genommen oder in der Europäischen Union bereitgestellt wurde;
+3.
+von Betreiberinnen und Betreibern von Hochrisiko-KI-Systemen, die nach Art. 49 Abs. 3 KI-Verordnung zu registrieren sind,
+a.
+den Namen, die Anschrift und die Kontaktdaten der Betreiberin oder des Betreibers;
+b.
+den Namen, die Anschrift und die Kontaktdaten der Person, die im Namen der Betreiberin oder des Betreibers Informationen übermittelt;
+c.
+einen Verweis auf den Eintrag des KI-Systems in der nationalen Datenbank durch seine Anbieterin oder seinen Anbieter;
+d.
+eine Zusammenfassung der Ergebnisse der nach Art. 27 der KI-Verordnung durchgeführten Grundrechte-Folgenabschätzung und
+e.
+gegebenenfalls eine Zusammenfassung der im Einklang mit Art. 35 der Verordnung (EU) 2016/679 oder Art. 27 der Richtlinie (EU) 2016/680 nach Art. 26 Abs. 8 der KI-Verordnung durchgeführten Datenschutz-Folgenabschätzung;
+4.
+im Fall von Tests unter Realbedingungen, die nach Art. 60 KI-Verordnung zu registrieren sind,
+a.
+eine in der Europäischen Union einmalige Identifizierungsnummer des Tests unter Realbedingungen;
+b.
+den Namen und die Kontaktdaten der Anbieterin oder des Anbieters oder der zukünftigen Anbieterin oder des zukünftigen Anbieters und der Betreiberinnen oder Betreiber, die an dem Test unter Realbedingungen teilgenommen haben;
+c.
+eine kurze Beschreibung des KI-Systems, seine Zweckbestimmung und sonstige zu seiner Identifizierung erforderliche Informationen;
+d.
+eine Übersicht über die Hauptmerkmale des Plans für den Test unter Realbedingungen und
+e.
+Informationen über die Aussetzung oder den Abbruch des Tests unter Realbedingungen
+zu
+verarbeiten.
+(3) Die KI-Marktüberwachungsbehörde gemäß § 19 ist ermächtigt, zum Zwecke der Registrierung in der EU-Datenbank nach Art. 71 KI-Verordnung, die gemäß Abs. 2 verarbeiteten Daten an die Europäische Kommission zu übermitteln, soweit dies zur Erfüllung der Registrierungsverpflichtungen nach Art. 49 Abs. 1 der KI-Verordnung erforderlich ist.
+(4) Die KI-Marktüberwachungsbehörde gemäß § 19 kann den jeweils zuständigen Marktüberwachungsbehörden nach diesem Bundesgesetz sowie anderen betroffenen Behörden Einsicht in die Datenbank gewähren, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
+(5) Die gemäß Abs. 2 verarbeiteten Daten sind spätestens zehn Jahre nach Beendigung der Verwendung des KI-Systems als Sicherheitskomponente einer kritischen Infrastruktur zu löschen.
+Aufbewahrungspflicht
+§ 24.
+(1) Stellt eine Anbieterin oder ein Anbieter oder eine im Inland niedergelassene Bevollmächtigte oder ein im Inland niedergelassener Bevollmächtigter ihre oder seine Geschäftstätigkeit ein, so hat die oder der für die Liquidation oder Auflösung Verantwortliche die Pflicht zur Aufbewahrung von Informationen und Unterlagen nach Art. 18 Abs. 1 der KI-Verordnung.
+(2) Die oder der für die Liquidation oder Auflösung Verantwortliche hat der Marktüberwachungsbehörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität des KI-Systems mit den geltenden Rechtsvorschriften erforderlich sind, auf elektronischem Wege oder in Papierform in deutscher Sprache oder einer anderen Amtssprache der Europäischen Union, die von der Marktüberwachungsbehörde festgelegt wird, zur Verfügung zu stellen.
+(3) Die oder der für die Liquidation oder Auflösung Verantwortliche hat mit der Marktüberwachungsbehörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiken zu kooperieren, die mit dem KI-System verbunden sind, welches von einer Anbieterin oder einem Anbieter, der ihre oder seine Geschäftstätigkeit eingestellt hat, in Verkehr gebracht wurde.
+7. Abschnitt
+Innovationsfördernde Maßnahmen
+Wissenschaftlicher Beirat für Künstliche Intelligenz
+§ 25.
+(1) Ein wissenschaftlicher Beirat für Künstliche Intelligenz (im Folgenden: Beirat) wird bei der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder bei dem für Angelegenheiten der Digitalisierung zuständigen Bundesminister eingerichtet. Die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister richtet eine Geschäftsstelle für den Beirat ein. Der Beirat kann im Rahmen seiner Aufgaben Empfehlungen abgeben. Der Beirat ist weisungsfrei. Die Mitglieder haben sich bei Vorliegen eines Befangenheitsgrundes im Sinne des § 7 Abs. 1 Z 1 bis 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, jeglicher Tätigkeit für den Beirat, die von dem Befangenheitsgrund betroffen sein könnte, zu enthalten.
+(2) Der Beirat berät die Bundesregierung sowie die mit dem Aufgabenbereich des Beirats befassten Behörden, insbesondere die Marktüberwachungsbehörden nach § 6, die notifizierende Behörde nach § 3 und die KommAustria, in Fragen der Künstlichen Intelligenz und der Datenökonomie. Er berücksichtigt dabei technische, rechtliche, grundrechtliche, wirtschaftliche, gesellschaftliche und ethische Aspekte. Seine Aufgaben sind insbesondere:
+1.
+Beobachtung der technologischen, wirtschaftlichen und regulatorischen Entwicklung in den Bereichen KI und Datenökonomie auf nationaler, europäischer und internationaler Ebene und Bewertung der Chancen, Risiken und Handlungsbedarf für Österreich.
+2.
+Unterstützung der Bundesregierung bei der Priorisierung von Vorhaben anhand nachvollziehbarer Kriterien, etwa Nutzen, Dringlichkeit, Risiko und Umsetzbarkeit.;
+3.
+Strategische Planung und Beratung im Rahmen des „AI Policy Forums“ bei der Entwicklung, Umsetzung und Weiterentwicklung der KI-Strategie und der Datenstrategie, insbesondere bei Zielen, Prioritäten, Maßnahmen und Erfolgsmessung.;
+4.
+Beratung zu technologischen und wirtschaftlichen Entwicklungen, die für die Bereitstellung, Weiterverwendung und Nutzung von Daten von Bedeutung sind, insbesondere im Zusammenhang mit Open Data, Datenräumen und Datenaltruismus, sowie zur Förderung der Datenkompetenz.
+(3) Der Beirat besteht aus 14 Mitgliedern. Die Mitglieder müssen über die notwendige Expertise an den Schnittstellen zwischen KI und Daten sowie Grundrechte, Forschung, Ökonomie, Bildung, Schutz von vulnerablen Gruppen, Gleichstellung und Antidiskriminierung, Technologie, Recht oder Sicherheit verfügen. Folgende Personen dürfen nicht als Mitglied des Beirats vorgeschlagen werden:
+1.
+Mitglieder oder Angestellte
+a)
+von mit den Aufgabenbereichen des Beirats befassten Behörden oder öffentliche Stellen, wie insbesondere in Formen des öffentlichen Rechts sowie des Privatrechts eingerichtete Stellen, die im gesetzlichen Auftrag handeln, sowie Körperschaften des öffentlichen Rechts,
+b)
+von Interessenvertretungen,
+c)
+der Bundesregierung sowie Staatsekretärinnen und Staatssekretäre oder einer Landesregierung,
+d)
+des Nationalrates, des Bundesrates oder eines sonstigen allgemeinen Vertretungskörpers,
+2.
+Funktionäre einer politischen Partei auf Bundes- oder Landesebene,
+3.
+Personen, die eine der in Z 1 lit. b bis d genannten Funktionen in den letzten vier Jahren ausgeübt haben, sowie
+4.
+Personen, die bereits sechs oder mehr Aufsichtsratsmandate wahrnehmen.
+(4) Die Bundesregierung hat die Mitglieder des Beirats für eine Funktionsperiode von vier Jahren zu bestellen, wobei die einmalige Wiederbestellung zulässig ist. Bei der Besetzung ist auf eine ausgewogene Vertretung von Frauen und Männern zu achten.
+(5) Die Mitglieder haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen. Die für Reisekosten anfallenden Kosten trägt die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister.
+(6) Aus dem Kreis der Mitglieder bestellt die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister eine Vorsitzende oder einen Vorsitzenden des Beirats sowie eine Stellvertreterin oder einen Stellvertreter.
+(7) Weitere Vertreterinnen und Vertreter Bundesministerien können auf Einladung des Beirats an den Sitzungen des Beirats ohne Stimmrecht teilnehmen. Sie gelten nicht als Mitglieder des Beirats.
+(8) Die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister hat mit Verordnung eine Geschäftsordnung für den Beirat zu erlassen.
+(9) Das Arbeitsprogramm des Beirats wird jährlich festgelegt. Im Rahmen der interministeriellen Arbeitsgruppe „AI Policy Forum“ können zu diesem Zweck Vorschläge gemacht werden. Die Geschäftsstelle hat den Beirat bei der Festlegung und Durchführung des Arbeitsprogramms zu unterstützen.
+Verhaltenskodizes
+§ 26.
+(1) Verhaltenskodizes nach Art. 95 der KI-Verordnung werden durch Anbieterinnen und Anbieter sowie Betreiberinnen und Betreiber von KI-Systemen unter Einbeziehung des Beirats und einschlägigen Gremien insbesondere im Bereich KI entwickelt. Dabei sind insbesondere die Interessen von kleinen und mittleren Unternehmen und Start-Ups sowie der Verwaltung in ihrer Rolle als Anbieter und Betreiber von KI-Systemen zu berücksichtigen. Die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister hat Verhaltenskodizes auf der Website des für Angelegenheiten der Digitalisierung zuständige Bundesministeriums zu veröffentlichen und anderen Mitgliedstaaten hiervon zu informieren. Dieser Absatz gilt sinngemäß auch für Überarbeitungen bestehender Verhaltenskodizes.
+(2) Verhaltenskodizes sind von der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder von dem für Angelegenheiten der Digitalisierung zuständigen Bundesminister auf ihre Eignung für den Einsatz in der Verwaltung und von den Marktüberwachungsbehörden im Rahmen ihrer Zuständigkeiten gemäß § 6 Abs. 2 bis 8 sowie der KommAustria auf ihre Konformität mit der KI-Verordnung zu überprüfen. Sofern bei einer Überprüfung festgestellt wird, dass ein Verhaltenskodex nicht den Zielen der KI-Verordnung oder den Anforderungen der KI-Verordnung an KI-Systeme oder an Akteurinnen oder Akteure entspricht, ist dies auf der Website des für Angelegenheiten der Digitalisierung zuständigen Bundesministeriums kundzumachen.
+Tests unter Realbedingungen
+§ 27.
+Die zuständige Marktüberwachungsbehörde gemäß § 6 Abs. 2 bis 8 ist für die Genehmigung des Testplans nach Art. 60 der KI-Verordnung, unter Bedachtnahme auf die in § 7 geregelte Zuständigkeitsverteilung, zuständig.
+8. Abschnitt
+Sanktionen
+Strafbestimmungen
+§ 28.
+(1) Eine Verwaltungsübertretung begeht und ist, sofern nicht gemäß § 8 Abs. 4 vorzugehen ist, von der Strafbehörde gemäß § 30 mit Geldbuße bis zu 35 000 000 Euro oder bis zu 7 % des gesamten weltweit erzielten Jahresumsatzes des vorangegangenen Geschäftsjahres eines Unternehmens, je nachdem, welcher Betrag höher ist, zu bestrafen, wer verbotene Praktiken nach Art. 5 der KI-Verordnung anwendet.
+(2) Eine Verwaltungsübertretung begeht und ist, sofern nicht gemäß § 8 Abs. 4 vorzugehen ist, von der Strafbehörde gemäß § 30 mit Geldbuße bis zu 15 000 000 Euro oder bis zu 3 % des gesamten weltweit erzielten Jahresumsatzes des vorangegangenen Geschäftsjahres eines Unternehmens, je nachdem, welcher Betrag höher ist, zu bestrafen, wer
+1.
+als Anbieterin oder Anbieter gegen die Pflichten nach Art. 16 der KI-Verordnung verstößt;
+2.
+als Bevollmächtigte oder Bevollmächtigter gegen die Pflichten nach Art. 22 der KI-Verordnung verstößt,
+3.
+als Einführerin oder Einführer gegen die Pflichten nach Art. 23 der KI-Verordnung verstößt,
+4.
+als Händlerin oder Händler gegen die Pflichten nach Art. 24 der KI-Verordnung verstößt,
+5.
+als Betreiberin oder Betreiber gegen die Pflichten nach Art. 26 der KI-Verordnung verstößt,
+6.
+als notifizierte Stelle gegen die Anforderungen oder Pflichten nach Art. 31, 33 Abs. 1, 3 und 4, oder 34 in Verbindung mit 43 und 45 der KI-Verordnung verstößt,
+7.
+als Anbieterin oder Anbieter oder als Betreiberin oder Betreiber gegen die Transparenzpflichten nach Art. 50 der KI-Verordnung verstößt
+8.
+als Anbieterin oder Anbieter oder als Betreiberin oder Betreiber gegen die Pflichten nach Art. 25 Abs. 2 oder Abs. 4 der KI-Verordnung verstößt.
+(3) Eine Verwaltungsübertretung begeht und ist, sofern nicht gemäß § 8 Abs. 4 vorzugehen ist, von der Strafbehörde gemäß § 30 mit Geldbuße bis zu 7 500 000 Euro oder bis zu 1 % des gesamten weltweit erzielten Jahresumsatzes des vorangegangenen Geschäftsjahres eines Unternehmens, je nachdem, welcher Betrag höher ist, zu bestrafen, wer eine falsche, unvollständige oder irreführende Auskunft an notifizierte Stellen oder die gemäß § 3 benannte notifizierende Behörde oder die gemäß § 6 benannten Marktüberwachungsbehörden erteilt.
+(4) Eine Verwaltungsübertretung begeht und ist, sofern nicht gemäß § 8 Abs. 4 vorzugehen ist, von der Strafbehörde gemäß § 30 mit Geldbuße bis zu 25 000 Euro, im Wiederholungsfall mit bis zu 50 000 Euro zu bestrafen, wer eine sonstige Verpflichtung nach den Art. 4, 6, 18 bis 21, 25, 27, 44, 59, 60, 61, 63, 73, 79 Abs. 2 und 4 oder Art. 86 der KI-Verordnung missachtet.
+(5) Für Verwaltungsübertretungen nach Abs. 1 bis 4 gilt anstelle der Frist für die Verfolgungsverjährung gemäß § 31 Abs. 1 Verwaltungsstrafgesetz 1991 (VStG), BGBl. Nr. 52/1991, eine Verjährungsfrist von drei Jahren und anstelle der Frist für die Strafbarkeitsverjährung gemäß § 31 Abs. 2 VStG eine Verjährungsfrist von fünf Jahren.
+(6) Gegen Behörden und öffentliche Stellen, wie insbesondere in Formen des öffentlichen Rechts sowie des Privatrechts eingerichtete Stellen, die im gesetzlichen Auftrag handeln, und gegen Körperschaften des öffentlichen Rechts können keine Geldbußen verhängt werden.
+Strafbemessung
+§ 29.
+(1) Für Geldbußen gemäß § 28 Abs. 1 bis 3 gilt abweichend von den dort vorgesehenen Höchstbeträgen, im Falle eines kleines oder mittleres Unternehmens, einschließlich Start-Up-Unternehmen, der jeweils niedrigere Betrag.
+(2) Für Geldbußen gemäß § 28 Abs. 2 und 3 gilt abweichend von den dort vorgesehenen Höchstbeträgen, im Falle eines kleinen Midcap-Unternehmens, der jeweils niedrigere Betrag.
+(3) Soweit die Strafbehörden gemäß § 30 den Jahresumsatz oder die Einnahmen nicht ermitteln oder berechnen können, haben sie diese zu schätzen. Die im jeweiligen Verwaltungsstrafverfahren beteiligten Akteurinnen oder Akteure haben bei der Umsatz- bzw. Einnahmenermittlung mitzuwirken und der Behörde auf deren Verlangen die erforderlichen Informationen in angemessener Frist zu übermitteln.
+Strafbehörden
+§ 30.
+(1) Die in § 28 genannten Verwaltungsübertretungen sind von der Datenschutzbehördeund der FMA in ihrem jeweiligen Zuständigkeitsbereich als Marktüberwachungsbehörde sowie von der KommAustria in ihrem Zuständigkeitsbereich zu ahnden. Im Rahmen ihrer Zuständigkeit obliegt den genannten Verwaltungsstrafbehörden die Verhängung von Geldbußen gegenüber natürlichen und juristischen Personen.
+(2) Im Verwaltungsstrafverfahren auf Grundlage dieses Bundesgesetzes hat die für die jeweilige Produktkategorie oder den jeweiligen Bereich zuständige Marktüberwachungsbehörde oder die KommAustria und, sofern Strafen gegen Konformitätsbewertungsstellen oder notifizierte Stellen verhängt werden sollen, die notifizierende Behörde Parteistellung, sofern diese Parteistellung nicht bereits durch Abs. 1 geregelt wird. Sie ist berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der von ihnen wahrzunehmenden öffentlichen Interessen dienen, geltend zu machen und ist beschwerdelegitimiert an das Verwaltungsgericht.
+(3) In Strafbescheiden der Bezirksverwaltungsbehörden können Gegenstände, insbesondere Datenträger, Programme sowie Bildübertragungs‑ und Bildaufzeichnungsgeräte, nach Maßgabe der §§ 10, 17 und 18 VStG für verfallen erklärt werden, sofern diese mit einer in § 28 genannten Verwaltungsübertretung in Zusammenhang stehen. Nach derselben Maßgabe kann im Strafbescheid die dauerhafte Löschung oder Vernichtung eines mit der einer in § 28 genannten Verwaltungsübertretung in Zusammenhang stehenden KI-Systems angeordnet werden. Der Strafbescheid umfasst sowohl Straferkenntnisse als auch Strafverfügungen begrifflich.
+9. Abschnitt
+Schlussbestimmungen
+Kosten der FMA
+§ 31.
+Die Kosten der FMA aus dem Vollzug der KI-Verordnung sind
+1.
+demjenigen Rechnungskreis gemäß § 19 FMABG oder,
+2.
+soweit innerhalb des Rechnungskreises gemäß Bundesgesetz Subrechnungskreise einzurichten sind, demjenigen Subrechnungskreis
+zuzuordnen, dem die Wahrnehmung von Aufsichtsaufgaben nach den in § 2 FMABG angeführten Aufsichtsgesetzen über Tätigkeiten zuzuordnen sind, in deren Rahmen die KI-Systeme verwendet werden.
+Verweisungen und Bezeichnungen
+§ 32.
+(1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Die in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten für alle Geschlechter.
+Vollziehung
+§ 33.
+Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+1.
+hinsichtlich der §§ 6, 11 und 12 sowie 14 die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister im Einvernehmen mit der sachlich zuständigen Bundesministerin oder dem sachlich zuständigen Bundesminister,
+2.
+hinsichtlich der §§ 9 und 15 Abs 5 die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister im Einvernehmen mit der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen;
+3.
+hinsichtlich der §§ 19 bis 21 die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister im Einvernehmen mit der Bundesministerin für Wohnen, Kunst, Kultur, Medien und Sport oder dem Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport;
+4.
+hinsichtlich des § 31 die Bundesministerin für Finanzen oder der Bundesminister für Finanzen;
+5.
+hinsichtlich der übrigen Bestimmungen die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister.
+Inkrafttreten
+§ 34.
+(1) (Verfassungsbestimmung) § 1 tritt mit 1. April 2027 in Kraft.
+(2) § 2 bis § 5 sowie der 6., 7. und 9. Abschnitt treten mit 1. April 2027 in Kraft. Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Juli 2027 in Kraft. Die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister hat spätestens zwei Jahre nach diesem Zeitpunkt einen Bericht über das Ergebnis der Evaluierung zu erstellen und den sachlich zuständigen Bundesministerinnen und Bundesministern vorzulegen. Dieser Bericht ist von der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder dem für Angelegenheiten der Digitalisierung zuständigen Bundesministerder Bundesregierung und in der Folge dem Nationalrat und dem Bundesrat vorzulegen und von der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder dem für Angelegenheiten der Digitalisierung zuständigen Bundesminister öffentlich zugänglich zu machen.
+(3) Die für die Aufnahme der Tätigkeit der Marktüberwachungsbehörden, der KommAustria und der notifizierenden Behörde in Angelegenheiten der KI-Verordnung und dieses Bundesgesetzes notwendigen organisatorischen und personellen Maßnahmen sowie vorbereitende Tätigkeiten können bereits vor Inkrafttreten dieser Bestimmungen getroffen werden.
+Artikel 2
+Änderung des KommAustria-Gesetzes
+Das KommAustria-Gesetz – KOG, BGBl. I Nr. 32/2001, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 108/2026, wird wie folgt geändert:
+1. In § 2 Abs. 1 werden das Wort „und“ am Ende der Z 19 und der Punkt am Ende der Z 20 durch einen Beistrich ersetzt und folgende Z 21 angefügt:
+„21.
+Wahrnehmung der Aufgaben nach dem Künstliche Intelligenz Durchführungsgesetz – KIDG, BGBl. I Nr. xxx/2027.“
+2. In § 9 Abs. 3 Z 3 wird nach dem Wort „den“ die Wortfolge „die Berichtsteile der Einzelmitglieder beinhaltenden und zusammenfassenden“ eingefügt.
+3. In § 13 Abs. 4 Z 1 wird das Wort „audiovisuelle“ durch das Wort „audiovisuellen“ ersetzt.
+4. § 13 Abs. 4 Z 1 lit. o wird das Wort „Urheberrechtsgesetzgesetzes“ durch das Wort „Urheberrechtsgesetzes“ ersetzt.
+5. In § 13 Abs. 4 wird folgende Z 7 angefügt:
+„7.
+Aufgaben nach dem Künstliche Intelligenz Durchführungsgesetz.“
+6. In § 14 Abs. 6 wird das Wort „heranziehen“ durch das Wort „heranzuziehen“ ersetzt.
+7. In § 20 Abs. 1 wird das Wort „Rundfunk“ durch das Wort „Medien“ ersetzt.
+8. In § 20 Abs. 2 wird am Ende der Z 3 der Punkt durch einen Beistrich ersetzt und folgende Z 4 angefügt:
+„4.
+Bereitstellung von KI-Informationen im Medienbereich für die interessierte Öffentlichkeit und die Mediendiensteanbieter einschließlich der Erstellung und Veröffentlichung von Publikationen sowie der Planung und Durchführung von Fachveranstaltungen zu Fragen der KI im Medienbereich.“
+9. § 20c samt Überschrift entfällt.
+10. In § 23 Abs. 2 wird die Abkürzung „PrTV-G“ durch die Abkürzung „AMD-G“ ersetzt.
+11. In § 35 wird nach Abs. 1i folgender Abs. 1j angefügt:
+„(1j) Zur Finanzierung des in Erfüllung der Aufgaben nach dem KIDG entstehenden Aufwandes der KommAustria und des in Erfüllung der Aufgaben der Unterstützung der KommAustria in diesen Angelegenheiten entstehenden Aufwandes der RTR-GmbH stellt der Bund beginnend mit dem Jahr 2027 jährlich einen Betrag von insgesamt 155 000 Euro zur Verfügung. Diese Mittel sind der RTR-GmbH jeweils per 31. Jänner zu überweisen.“
+12. Dem § 44 wird folgender Abs. 43 angefügt:
+„(43) § 2 Abs. 1 Z 19 bis 21, § 9 Abs. 3 Z 3, § 13 Abs. 4 Z 1 und Z 1 lit. o, § 13 Abs. 4 Z 7, § 14 Abs. 6, § 20 Abs. 1, § 20 Abs. 2 Z 3 und 4, § 23 Abs. 2, § 35 Abs. 1j sowie § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2027 treten mit 1. xxx 2027 in Kraft. Gleichzeitig tritt § 20c außer Kraft. Die für die Aufnahme der Tätigkeit der KommAustria und der RTR-GmbH in dem durch das genannte Bundesgesetz hinzutretenden Aufgabenbereich nach dem KIDG notwendigen organisatorischen und personellen Maßnahmen können bereits vor dem Inkrafttreten getroffen werden.“
+13. In § 46 entfällt der letzte Satz.
+Artikel 3
+Änderung des Telekommunikationsgesetzes 2021
+Das Telekommunikationsgesetz 2021 (TKG 2021), BGBl. I Nr. 190/2021, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 94/2025, wird wie folgt geändert:
+1. § 194a samt Überschrift entfällt.
+2. Dem § 217 wird folgender Abs. 6 angefügt:
+„(6) § 194a samt Überschrift tritt mit Ablauf des 30. März 2027 außer Kraft.“
+Artikel 4
+Änderung des Finanzmarktaufsichtsbehördengesetzes
+Das Finanzmarktaufsichtsbehördengesetz – FMABG, BGBl. I Nr. 97/2001, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 93/2026, wird wie folgt geändert:
+1. In § 2 Abs. 1 wird folgende Z 27 angefügt:
+„27.
+Verordnung (EU) 2024/1689 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU) 2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828 (Verordnung über künstliche Intelligenz), ABl. Nr. L 2024/1689 vom 12.07.2024, und im Künstliche Intelligenz Durchführungsgesetz – KIDG, BGBl. I Nr. XX/202X betreffend die Marktüberwachungsbehörde,“
+2. In § 2 Abs. 2 wird folgende Z 13 angefügt:
+„13.
+in der Verordnung (EU) 2024/1689 und im KIDG betreffend die Marktüberwachungsbehörde,“
+3. In § 2 Abs. 3 wird folgende Z 28 angefügt:
+„28.
+in der Verordnung (EU) 2024/1689 und im KIDG betreffend die Marktüberwachungsbehörde,“
+4. In § 2 Abs. 4 wird folgende Z 6 angefügt:
+„6.
+in der Verordnung (EU) 2024/1689 und im KIDG betreffend die Marktüberwachungsbehörde,“

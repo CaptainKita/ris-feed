@@ -1,0 +1,55 @@
+RIS Dokument BUNDESGESETZBLATT
+FÜR DIE REPUBLIK ÖSTERREICH
+Jahrgang 2026
+Ausgegeben am 17. Dezember 2026
+Teil II
+368. Verordnung:
+Forschungs- und Demonstrationsprojekte-Ausnahmeverordnung
+368. Verordnung der Regulierungskommission der E-Control über Ausnahmen von Systemnutzungsentgelten für Forschungs- und Demonstrationsprojekte (Forschungs- und Demonstrationsprojekte-Ausnahmeverordnung – FDA-V)
+Aufgrund des § 133 Abs. 2 des Elektrizitätswirtschaftsgesetzes, BGBl. I Nr. 91/2025, wird verordnet:
+Regelungsgegenstand
+§ 1.
+Diese Verordnung legt Ziele fest, die ein Forschungs- und Demonstrationsprojekt verfolgen muss, um eine Ausnahme von Systemnutzungsentgelten gemäß § 133 Abs. 1 des Elektrizitätswirtschaftsgesetzes (ElWG) beantragen zu können. Zudem werden weitere Anforderungen bestimmt, die das Projekt zu erfüllen hat.
+Begriffsbestimmungen
+§ 2.
+(1) Im Sinne dieser Verordnung bedeutet „tarifliche Forschungsfrage“ eine im Rahmen eines Forschungs- und Demonstrationsprojekts aufgestellte wissenschaftliche Hypothese oder Fragestellung, die in einem unmittelbaren systematischen Zusammenhang mit der Struktur, der Bemessungsgrundlage oder der Einhebung von Systemnutzungsentgelten steht. Zur Beantwortung dieser Fragestellung muss die Gewährung einer Abweichung von den gemäß § 135 Abs. 1 und 2 ElWG verordneten Systemnutzungsentgelten erforderlich sein.
+(2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 6 ElWG.
+Ziele eines Forschungs- und Demonstrationsprojekts
+§ 3.
+(1) Eine Ausnahme von den Systemnutzungsentgelten darf nur gewährt werden, wenn das Projektvorhaben zur Erreichung der in Abs. 2 und 3 genannten Ziele beiträgt.
+(2) Das Projekt muss der Erkenntnisgewinnung und Beantwortung zumindest einer tariflichen Forschungsfrage gemäß § 2 Abs. 1 dienen. Insbesondere Forschungsfragen, die ausschließlich auf die Verbesserung der Wirtschaftlichkeit oder die bloße Rentabilität der projektgegenständlichen Anlagen bei einem Entfall der Entgelte abzielen, gelten nicht als tarifliche Forschungsfragen.
+(3) Darüber hinaus muss das Forschungs- und Demonstrationsprojekt in seinen wesentlichen Projektinhalten mindestens eines der allgemeinen energiepolitischen Ziele gemäß § 5 ElWG verfolgen und einen Beitrag zu dessen Erreichung leisten.
+Sonstige Anforderungen an das Projekt und den Antrag
+§ 4.
+(1) Die Ausnahme von Systemnutzungsentgelten ist bei der Regulierungsbehörde schriftlich zu beantragen.
+(2) Anträge auf Erteilung einer Ausnahme gemäß § 133 Abs. 1 ElWG können nur Projektwerber stellen, deren Forschungs- und Demonstrationsprojekt über eine Förderungsentscheidung gemäß § 16 des Forschungs- und Technologieförderungsgesetzes (FTFG), BGBl. Nr. 434/1982, oder über eine Förderungsentscheidung im Rahmen eines äquivalenten Förderprogramms verfügt.
+(3) Die Äquivalenz eines Förderprogramms liegt vor, wenn das betreffende Förderprogramm die in § 3 genannten Ziele adressiert und denselben Standards und Anforderungen unterliegt, wie dies im Rahmen des Forschungs- und Technologieförderungsgesetzes und der darauf basierenden Förderrichtlinien für nationale Programme festgelegt ist.
+(4) Die Ausnahme von Systemnutzungsentgelten wird für die beantragte Dauer, maximal für die Dauer der Durchführung des Projekts, höchstens jedoch für fünf Jahre, gewährt.
+(5) Der Antrag hat jedenfalls folgende Angaben und Unterlagen zu enthalten:
+1.
+Name, Anschrift und Kontaktdaten des Projektwerbers sowie – bei Konsortien – aller Projektpartner;
+2.
+eine detaillierte Projektbeschreibung, einschließlich der Angabe der Projektlaufzeit und des Projektumfangs;
+3.
+die konkrete Formulierung und wissenschaftliche Begründung der tariflichen Forschungsfrage sowie die Darstellung der Methodik zu deren Beantwortung;
+4.
+eine nachvollziehbare Begründung, warum die Gewährung der Ausnahme von den Systemnutzungsentgelten im beantragten Umfang sowie in der beantragten Dauer für die Durchführung des Projekts und die Beantwortung der tariflichen Forschungsfrage erforderlich ist;
+5.
+die genaue Bezeichnung der Entgeltkomponenten, von denen eine Ausnahme begehrt wird, sowie den beantragten Zeitraum der Ausnahme;
+6.
+Angaben zu den erwarteten monetären Auswirkungen durch die Ausnahme von Systemnutzungsentgelten;
+7.
+Darstellung eines Daten- und Kommunikationskonzepts, aus dem hervorgeht, wie die Datenlieferung der Verrechnungswerte an den betroffenen Netzbetreiber sowie die kontinuierliche Informationsweitergabe an diesen während der gesamten Projektlaufzeit gewährleistet wird;
+8.
+Nachweis über die erfolgte Förderungsentscheidung gemäß § 16 des Forschungs- und Technologieförderungsgesetzes oder über die erfolgte Förderungsentscheidung im Rahmen eines äquivalenten Förderprogramms samt der hierfür erforderlichen Unterlagen sowie eine Bestätigung über die Äquivalenz des Förderprogramms und
+9.
+die Benennung der Anlagen und Zählpunktnummern, die vom Projekt umfasst sind.
+(6) Nach Abschluss des Forschungs- und Demonstrationsprojekts oder nach Ablauf der gewährten Ausnahmedauer, je nachdem, welcher Zeitpunkt früher eintritt, ist der Regulierungsbehörde binnen drei Monaten ein umfassender wissenschaftlicher Endbericht zu übermitteln. Der Bericht hat insbesondere die Ergebnisse der Forschung hinsichtlich der tariflichen Forschungsfrage detailliert darzulegen, die gewonnenen Erkenntnisse hinsichtlich der Auswirkungen auf das Stromnetz zu evaluieren und etwaige Schlussfolgerungen für die zukünftige Gestaltung von Systemnutzungsentgelten zu ziehen. Enthält der Bericht personenbezogene Daten oder Geschäfts- und Betriebsgeheimnisse, ist der Regulierungsbehörde zusätzlich eine Fassung zur Veröffentlichung zu übermitteln.
+Verweisungen
+§ 5.
+(1) Soweit in dieser Verordnung auf das ElWG verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2025 anzuwenden.
+(2) Soweit in dieser Verordnung auf das FTFG verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2023 anzuwenden.
+Inkrafttreten
+§ 6.
+Diese Verordnung tritt mit 1. Jänner 2027 in Kraft.
+Primus

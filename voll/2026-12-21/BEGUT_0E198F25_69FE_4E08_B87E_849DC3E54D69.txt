@@ -1,0 +1,273 @@
+RIS Dokument Entwurf
+Bundesgesetz, mit dem ein Bundesgesetz über das Verwaltungsstrafregister erlassen wird und das Verwaltungsstrafgesetz 1991 und das Einführungsgesetz zu den Verwaltungsverfahrensgesetzen 2008 geändert werden
+Der Nationalrat hat beschlossen:
+Artikel 1
+Bundesgesetz über das Verwaltungsstrafregister (Verwaltungsstrafregistergesetz – VStRG)
+Inhaltsverzeichnis
+§ 1.
+Gesetzgebung und Vollziehung
+§ 2.
+Begriffsbestimmungen und Anwendungsbereich
+§ 3.
+Inhalt
+§ 4.
+Verantwortliche und Auftragsverarbeiter
+§ 5.
+Betroffenenrechte
+§ 6.
+Abfragen
+§ 7.
+Abfrageberechtigungen
+§ 8.
+Zweckbindung
+§ 9.
+Datensicherheitsmaßnahmen
+§ 10.
+Speicherdauer
+§ 11.
+Übermittlung von Daten an die Bundesanstalt „Statistik Österreich“
+§ 12.
+Verarbeitung zu Forschungszwecken
+§ 13.
+Vorbereitende Maßnahmen und Aufnahme des Echtbetriebs
+§ 14.
+Strafbestimmung
+§ 15.
+Verweisungen
+§ 16.
+Sprachliche Gleichbehandlung
+§ 17.
+Vollziehung
+§ 18.
+Inkrafttreten
+Gesetzgebung und Vollziehung
+§ 1.
+(Verfassungsbestimmung) (1) Die Gesetzgebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das Bundes-Verfassungsgesetz – B-VG, BGBl. Nr. 1/1930, anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden besorgt werden. Dem Bund bleibt es vorbehalten, in diesen Angelegenheiten den Landeshauptmann mit der Vollziehung des Bundes zu beauftragen.
+(2) In den auf Grund des Abs. 1 ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen; hiebei ist Art. 15 Abs. 6 B-VG sinngemäß anzuwenden.
+Begriffsbestimmungen und Anwendungsbereich
+§ 2.
+(1) Im Sinne dieses Bundesgesetzes sind:
+1.
+„Behörden“: die Behörden im Sinne des Art. II Abs. 1 des Einführungsgesetzes zu den Verwaltungsverfahrensgesetzen 2008 – EGVG, BGBl. I Nr. 87/2008;
+2.
+„Verwaltungsvorschriften“: die Verwaltungsvorschriften im Sinne des Art. II Abs. 2 EGVG;
+3.
+„Verwaltungsübertretungen“: die Verwaltungsübertretungen im Sinne des Art. II Abs. 3 EGVG;
+4.
+„Daten“: personenbezogene Daten gemäß Art. 4 Z 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung – DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, Informationen, die sich auf juristische Personen beziehen, sowie Informationen betreffend die gemäß § 3 Abs. 1 im Verwaltungsstrafregister zu speichernden Entscheidungen.
+(2) Die Angelegenheiten, in denen die Verwaltungsverfahrensgesetze gemäß Art. I Abs. 3 EGVG nicht anzuwenden sind, sind auch vom Anwendungsbereich dieses Bundesgesetzes ausgenommen. Dies gilt nicht für das in diesen Angelegenheiten durchzuführende Strafverfahren, soweit darauf das Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52/1991, anzuwenden ist.
+Inhalt
+§ 3.
+(1) Im Verwaltungsstrafregister sind alle rechtskräftigen Bescheide der Behörden und alle rechtskräftigen Erkenntnisse der Verwaltungsgerichte und des Verwaltungsgerichtshofes zu speichern, mit denen eine Strafe verhängt oder eine Ermahnung gemäß § 45 Abs. 1 letzter Satz VStG erteilt wurde.
+(2) Die Speicherung ist durch die Behörde vorzunehmen, die die Strafe verhängt oder die Ermahnung erteilt hat. Erfolgt die Bestrafung oder Ermahnung durch Erkenntnis eines Verwaltungsgerichts oder des Verwaltungsgerichtshofes, ist die Speicherung durch die Behörde vorzunehmen, die den Bescheid erlassen hat oder zu dessen Erlassung verpflichtet war, sobald sie von der rechtskräftigen Strafe oder Ermahnung Kenntnis erlangt. Die Behörden sind zur unverzüglichen Speicherung verpflichtet.
+(3) Wurde eine natürliche Person bestraft oder ermahnt, sind folgende Daten zu speichern, soweit diese bekannt sind:
+1.
+Namen (§ 1 Abs. 5a des Meldegesetzes 1991 – MeldeG, BGBl. Nr. 9/1992), einschließlich aller früher geführten;
+2.
+Tag und Ort der Geburt;
+3.
+Geschlecht;
+4.
+Staatsangehörigkeiten;
+5.
+Wohnsitze (§ 1 Abs. 6 MeldeG) oder Abgabestellen (§ 2 Z 4 des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982);
+6.
+das bereichsspezifische Personenkennzeichen (bPK) „Verwaltungsstrafregister“;
+7.
+gegebenenfalls, ob die bestrafte oder ermahnte natürliche Person im Sinne des § 9 Abs. 1 VStG zur Vertretung nach außen berufen ist oder als verantwortlicher Beauftragter gemäß § 9 Abs. 2 oder 3 VStG oder gemäß den Verwaltungsvorschriften zum Verantwortlichen für die Einhaltung bestimmter Verwaltungsvorschriften durch die juristische Person, eingetragene Personengesellschaft oder Einzelunternehmer bestellt wurde;
+8.
+gegebenenfalls Rechtsform, Firma, Sitz und Stammzahl der juristischen Person, eingetragenen Personengesellschaft oder des Einzelunternehmers, für welche die bestrafte oder ermahnte natürliche Person zur Vertretung nach außen berufen ist oder als verantwortlicher Beauftragter bestellt wurde (Z 7).
+(4) Wurde eine juristische Person oder eingetragene Personengesellschaft bestraft oder ermahnt oder ist ihr die Bestrafung oder Ermahnung zuzurechnen, sind folgende Daten zu speichern, soweit diese bekannt sind:
+1.
+Rechtsform;
+2.
+Firma (§17 des Unternehmensgesetzbuches – UGB, dRGBl. S 219/1897);
+3.
+Sitz;
+4.
+Stammzahl (§ 6 Abs. 3 des E-Government-Gesetzes – E-GovG, BGBl. I Nr. 10/2004);
+5.
+gegebenenfalls Daten gemäß Abs. 3 Z 1 bis 6 jener natürlichen Person, die die Tat begangen hat.
+(5) Folgende Daten betreffend die Entscheidung, mit der die Strafe verhängt oder die Ermahnung erteilt wurde, sind zu speichern:
+1.
+die Bezeichnung der Behörde, des Verwaltungsgerichts oder des Verwaltungsgerichtshofes und deren Kontaktdaten, sowie eine allfällige Behördenkennzahl;
+2.
+das Aktenzeichen der Entscheidung;
+3.
+das Datum der Entscheidung;
+4.
+der Tag des Eintritts der Rechtskraft;
+5.
+der Tag des Eintritts der Tilgung (§ 55 Abs. 1 bis 3 VStG);
+6.
+die Verwaltungsvorschrift, die durch die Tat verletzt worden ist (§ 44a Z 2 VStG; § 48 Z 4 VStG);
+7.
+die verhängte Strafe und die angewendete Gesetzesbestimmung (§ 44a Z 3 VStG; § 48 Z 5 VStG) oder der Ausspruch der Ermahnung gemäß § 45 Abs. 1 letzter Satz VStG.
+(6) Folgende weitere Daten sind zu speichern:
+1.
+die Bezeichnung und allfällige Behördenkennzahl der Behörde, die die Speicherung gemäß Abs. 2 vorgenommen hat;
+2.
+der Tag und die Uhrzeit des Speichervorgangs.
+(7) Die Behörde, die die Speicherung gemäß Abs. 2 vorzunehmen hat, hat im Verwaltungsstrafregister zu vermerken, wenn
+1.
+die Wiederaufnahme des Verfahrens bewilligt oder verfügt wurde;
+2.
+die Wiedereinsetzung in den vorigen Stand bewilligt wurde;
+3.
+einer Revision beim Verwaltungsgerichtshof oder einer Beschwerde beim Verfassungsgerichtshof die aufschiebende Wirkung zuerkannt wurde;
+4.
+begründete Bedenken hinsichtlich der Rechtskraft der Entscheidung bestehen.
+(8) Gemäß Abs. 7 erfolgte Vermerke sind zu löschen, wenn der Grund für sie wegfällt.
+Verantwortliche und Auftragsverarbeiter
+§ 4.
+(1) Die Behörden sind gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 DSGVO. Sie sind ermächtigt, für Zwecke der Führung des Verwaltungsstrafregisters ihre Daten gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch zu jenen Daten im Dateisystem Zugang hat, die von den anderen Verantwortlichen gespeichert oder auf andere Weise verarbeitet wurden (Verwaltungsstrafregister).
+(2) Der Bundesminister für Inneres ist Auftragsverarbeiter gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO. Er ist berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen.
+(3) Der Auftragsverarbeiter hat zur Unterstützung der Verantwortlichen datenqualitätssichernde Maßnahmen, wie insbesondere die Vornahme einer Datenabfrage beim Zentralen Melderegister, zu treffen.
+Betroffenenrechte
+§ 5.
+(1) Hinsichtlich der Verarbeitung von Daten gemäß diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 DSGVO und kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO.
+(2) Die betroffene Person kann ihre Rechte gemäß den Art. 16 und 17 DSGVO gegenüber jeder Behörde geltend machen, die gemäß § 3 Abs. 2 zur Speicherung verpflichtet ist.
+(3) Die betroffene Person kann ihr Recht gemäß Art. 15 DSGVO gegenüber jeder Behörde wahrnehmen, die gemäß § 3 Abs. 2 zur Speicherung verpflichtet ist. Unter Verwendung der Funktion E-ID (§§ 4 ff des E-Government-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) kann das Recht auf Auskunft gemäß Art. 15 DSGVO auch mit „ID Austria“ wahrgenommen werden. Sind zur betreffenden Person keine Daten gespeichert, hat die Auskunft zu lauten: „Es sind keine Sie betreffenden Daten gespeichert.“
+(4) Jede Behörde, die gemäß § 3 Abs. 2 zur Speicherung verpflichtet ist, hat der betroffenen Person auf Antrag ein Dokument auszustellen, das mit einer Auskunft gemäß Abs. 3 letzter Satz ident ist.
+(5) Die Auskunft gemäß Abs. 3 ist frühestens nach Ablauf von 24 Stunden nach dem Einlangen des Auskunftsersuchens zu erteilen. Ihr ist ein Dokument gemäß Abs. 4 anzuschließen.
+(6) Im Anwendungsbereich dieses Bundesgesetzes stehen die Rechte gemäß den Art. 13 bis 17 DSGVO auch juristischen Personen und eingetragenen Personengesellschaften zu.
+Abfragen
+§ 6.
+(1) Eine Abfrage im Verwaltungsstrafregister darf nur dann durchgeführt werden, wenn die Identität der bestraften oder ermahnten natürlichen Person oder juristischen Person oder eingetragenen Personengesellschaft, die bestraft oder ermahnt worden ist oder der die Bestrafung oder Ermahnung zuzurechnen ist, eindeutig feststeht.
+(2) Zur Durchführung einer Abfrage betreffend eine natürliche Person ist vorrangig das bereichsspezifische Personenkennzeichen (bPK) „Verwaltungsstrafregister“ zu verwenden, sofern dieses bekannt ist.
+Abfrageberechtigungen
+§ 7.
+(1) Zum Zweck der Vornahme der Strafbemessung gemäß § 19 Abs. 2 VStG sowie zum Zweck der Vornahme der Beurteilung, welche Strafbestimmung anzuwenden ist, dürfen
+1.
+die Behörden,
+2.
+die Verwaltungsgerichte und
+3.
+der Verwaltungsgerichtshof und der Verfassungsgerichtshof
+die zu diesen Zwecken erforderlichen Daten im Verwaltungsstrafregister abfragen.
+(2) Hängt die im Verfahren zu treffende Entscheidung nach den Verwaltungsvorschriften davon ab, ob eine Person wegen Begehung von Verwaltungsübertretungen bestraft oder ermahnt worden ist, dürfen
+1.
+die Behörden,
+2.
+die Verwaltungsgerichte und
+3.
+der Verwaltungsgerichtshof und der Verfassungsgerichtshof
+die zu diesem Zweck erforderlichen Daten im Verwaltungsstrafregister abfragen. Die Verwaltungsvorschriften können dazu Ausführungsbestimmungen enthalten.
+(3) Zu Zwecken der Beantragung des Strafausmaßes und der Untersagung der Dienstleistung gemäß § 31 Abs. 1 des Lohn- und Sozialdumping-Bekämpfungsgesetzes – LSD-BG, BGBl. I Nr. 44/2016, sind jene Stellen zur Abfrage berechtigt, die durch die Verwaltungsvorschriften dazu ermächtigt werden. Es dürfen nur jene Daten im Verwaltungsstrafregister abgefragt werden, die sich auf Entscheidungen beziehen, die auf Grund des LSD-BG oder auf Grund des Ausländerbeschäftigungsgesetzes – AuslBG, BGBl. Nr. 218/1975, ergangen sind.
+(4) Zum Zweck der Erteilung von Auskünften an öffentliche Auftraggeber oder Sektorenauftraggeber gemäß dem Bundesvergabegesetz 2018 – BVergG 2018, BGBl. I Nr. 65/2018, dem Bundesvergabegesetz Konzessionen 2018 – BVergGKonz 2018, BGBl. I Nr. 65/2018, und dem Bundesvergabegesetz Verteidigung und Sicherheit 2012 – BVergGVS 2012, BGBl. I Nr. 10/2012, sind jene Stellen zur Abfrage berechtigt, die durch die vergaberechtlichen Vorschriften dazu ermächtigt werden. Es dürfen nur jene Daten im Verwaltungsstrafregister abgefragt werden, die zu diesem Zweck erforderlich sind.
+(5) Zum Zweck der Vornahme der Strafbemessung gemäß den §§ 32 bis 35 des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974, dürfen die ordentlichen Gerichte die für diesen Zweck erforderlichen Daten im Verwaltungsstrafregister abfragen.
+(6) Zum Zweck der Vornahme der Beurteilung des Vorliegens der Voraussetzungen gemäß den §§ 190, 191 und 198 der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, dürfen die Staatsanwaltschaften die für diese Zwecke erforderlichen Daten im Verwaltungsstrafregister abfragen.
+(7) Zum Zweck der Vornahme der Strafbemessung gemäß § 23 des Finanzstrafgesetzes – FinStrG., BGBl. Nr. 129/1958, dürfen die Finanzstrafbehörden die für diesen Zweck erforderlichen Daten im Verwaltungsstrafregister abfragen.
+(8) Abs. 2 ist sinngemäß anzuwenden:
+1.
+auf Fälle, in denen die Vornahme einer Amtshandlung außerhalb eines Verfahrens nach den maßgeblichen gesetzlichen Vorschriften davon abhängt, ob eine Person wegen Begehung von Verwaltungsübertretungen bestraft oder ermahnt worden ist;
+2.
+auf gesetzlich vorgesehene amtliche Überprüfungen der Vertrauenswürdigkeit, Verlässlichkeit, Zuverlässigkeit, Sicherheitsunbedenklichkeit und dergleichen, soweit für die Überprüfung von Bedeutung ist, ob eine Person wegen Begehung bestimmter Verwaltungsübertretungen bestraft oder ermahnt worden ist.
+(9) Zum Zweck der Erteilung einer Auskunft nach Art. 15 DSGVO dürfen die Behörden die für diesen Zweck erforderlichen Daten im Verwaltungsstrafregister abfragen.
+Zweckbindung
+§ 8.
+(1) Im Verwaltungsstrafregister gespeicherte Daten dürfen ausschließlich für die in diesem Bundesgesetz genannten Zwecke verarbeitet werden, soweit sich aus der DSGVO nicht anderes ergibt.
+(2) Soweit sich aus der DSGVO oder den Bundes- oder Landesgesetzen nicht anderes ergibt, ist es verboten, sich oder einem anderen Unbefugten vom Inhalt von im Verwaltungsstrafregister gespeicherten Daten Kenntnis zu verschaffen.
+Datensicherheitsmaßnahmen
+§ 9.
+Die Verantwortlichen und der Auftragsverarbeiter haben im Hinblick auf die automatisierte Verarbeitung geeignete technische und organisatorische Maßnahmen zu ergreifen, um folgende Zwecke zu erreichen:
+1.
+Verwehrung des Zugangs zu Verarbeitungsanlagen, mit denen die Verarbeitung durchgeführt wird, für Unbefugte (Zugangskontrolle);
+2.
+Verhinderung des unbefugten Lesens, Kopierens, Veränderns oder Entfernens von Datenträgern (Datenträgerkontrolle);
+3.
+Verhinderung der unbefugten Eingabe von Daten sowie der unbefugten Kenntnisnahme, Veränderung und Löschung von gespeicherten Daten (Speicherkontrolle);
+4.
+Verhinderung der Nutzung automatisierter Verarbeitungssysteme mit Hilfe von Einrichtungen zur Datenübertragung durch Unbefugte (Benutzerkontrolle);
+5.
+Gewährleistung, dass die zur Benutzung eines automatisierten Verarbeitungssystems Berechtigten ausschließlich zu den ihrer Zugangsberechtigung unterliegenden Daten Zugang haben (Zugriffskontrolle);
+6.
+Gewährleistung, dass überprüft und festgestellt werden kann, an welche Stellen Daten mit Hilfe von Einrichtungen zur Datenübertragung übermittelt oder zur Verfügung gestellt wurden oder werden können (Übertragungskontrolle);
+7.
+Gewährleistung, dass nachträglich überprüft und festgestellt werden kann, welche Daten zu welcher Zeit und von wem in automatisierte Verarbeitungssysteme eingegeben worden sind (Eingabekontrolle);
+8.
+Verhinderung, dass bei der Übermittlung von Daten sowie beim Transport von Datenträgern die Daten unbefugt gelesen, kopiert, verändert oder gelöscht werden können (Transportkontrolle);
+9.
+Gewährleistung, dass eingesetzte Systeme im Störungsfall wiederhergestellt werden können (Wiederherstellung);
+10.
+Gewährleistung, dass alle Funktionen des Systems zur Verfügung stehen, auftretende Fehlfunktionen gemeldet werden (Zuverlässigkeit) und gespeicherte Daten nicht durch Fehlfunktionen des Systems beschädigt werden können (Datenintegrität);
+11.
+Protokollierung aller erfolgten und versuchten Datenabfragen, aus denen erkennbar ist, welche Stelle welche Daten aus welchem Grund abgefragt hat. Aus diesen Protokolldaten müssen zumindest der Zweck, die verarbeiteten Daten, das Datum und die Uhrzeit der Verarbeitung, die Identifizierung der Person, die die Daten verarbeitet hat, sowie die Identität eines allfälligen Empfängers solcher Daten hervorgehen. Die Protokolle dürfen ausschließlich zur Überprüfung der Rechtmäßigkeit der Datenverarbeitung einschließlich der Eigenüberwachung, zur Gewährleistung von Integrität und Sicherheit der personenbezogenen Daten sowie in gerichtlichen Strafverfahren verwendet werden. Der Datenschutzbehörde sind die Protokolle auf ihr Verlangen zur Verfügung zu stellen (Protokollierungspflicht);
+12.
+Einhaltung des Datengeheimnisses gemäß § 6 des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999 (Datengeheimnis);
+13.
+Dokumentation über die gemäß den Z 1 bis 12 getroffenen Maßnahmen zur Erleichterung der Kontrolle und Beweissicherung.
+Speicherdauer
+§ 10.
+(1) Nach Eintritt der Tilgung (§ 55 Abs. 1 bis 3 VStG) sind alle gemäß § 3 Abs. 3 bis 6 gespeicherten Daten automatisiert zu löschen.
+(2) Protokolldaten (§ 9 Z 11) sind drei Jahre nach ihrer Generierung automatisiert zu löschen.
+Übermittlung von Daten an die Bundesanstalt „Statistik Österreich“
+§ 11.
+(1) Der Bundesminister für Inneres als Verantwortlicher hat die Daten des Verwaltungsstrafregisters mit dem verschlüsselten bereichsspezifischen Personenkennzeichen „Amtliche Statistik (vbPK-AS)“ auszustatten und innerhalb der ersten sechs Monate jedes Kalenderjahres der Bundesanstalt „Statistik Österreich“ die zum Zweck der Erstellung einer Verwaltungsstrafstatistik erforderlichen, mit dem verschlüsselten bereichsspezifischen Personenkennzeichen „Amtliche Statistik (vbPK-AS)“ versehenen, pseudonymisierten Daten des Verwaltungsstrafregisters zu übermitteln.
+(2) Die Bundesanstalt „Statistik Österreich“ hat die gemäß Abs. 1 übermittelten Daten statistisch aufzubereiten.
+Verarbeitung zu Forschungszwecken
+§ 12.
+Die Verarbeitung von im Verwaltungsstrafregister gespeicherten anonymisierten Daten ist zu im öffentlichen Interesse liegenden wissenschaftlichen oder historischen Forschungszwecken zulässig, wenn sie von wissenschaftlichen Einrichtungen im Sinne des § 2b Z 12 des Forschungsorganisationsgesetzes – FOG, BGBl. Nr. 341/1981, vorgenommen wird. Sind Daten von mehr als einem Verantwortlichen zu übermitteln, kommt diese Aufgabe dem Bundesminister für Inneres als Verantwortlichem zu.
+Vorbereitende Maßnahmen und Aufnahme des Echtbetriebs
+§ 13.
+(1) Von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an sind alle Maßnahmen zu setzen, die für die Wahrnehmung der Aufgaben nach diesem Bundesgesetz erforderlich sind.
+(2) Von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an und sobald dies technisch möglich ist, können Speicherungen der in § 3 genannten Daten von den in § 3 genannten Behörden zum Zweck der Vorbereitung des Echtbetriebs nach Maßgabe der §§ 4 und 10 im Verwaltungsstrafregister vorgenommen werden.
+(3) Der Zeitpunkt des Vorliegens der technischen und organisatorischen Voraussetzungen für den Echtbetrieb des Verwaltungsstrafregisters ist vom Bundesminister für Inneres im Bundesgesetzblatt kundzumachen.
+Strafbestimmung
+§ 14.
+Wer dem Verbot des § 8 Abs. 2 vorsätzlich zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von 300 Euro bis 5000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe von 72 Stunden bis zu sechs Wochen, zu bestrafen. Die betroffene Person unterliegt nicht der auf diese Übertretung gesetzten Strafe. Auch der Versuch ist strafbar.
+Verweisungen
+§ 15.
+Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+Sprachliche Gleichbehandlung
+§ 16.
+Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form unabhängig vom Geschlecht. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+Vollziehung
+§ 17.
+(1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 1 ist die Bundesregierung betraut.
+(2) (Verfassungsbestimmung) Mit der Vollziehung des § 1 ist die Bundesregierung betraut.
+Inkrafttreten
+§ 18.
+(1) Es treten in Kraft:
+1.
+die §§ 13, 16 und 17 Abs. 1 samt Überschriften mit Ablauf des Tages der Kundmachung;
+2.
+die sonstigen Bestimmungen mit Ausnahme des § 1 samt Überschrift und des § 17 Abs. 2 mit xx. xxxxxx 202x.
+(2) (Verfassungsbestimmung) § 1 samt Überschrift und § 17 Abs. 2 treten mit xx. xxxxxx 202x in Kraft.
+Artikel 2
+Änderung des Verwaltungsstrafgesetzes 1991
+Das Verwaltungsstrafgesetz 1991 – VStG, BGBl. Nr. 52/1991, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. xxx/202x, wird wie folgt geändert:
+1. Nach § 44b wird folgender § 44c eingefügt:
+„ § 44c.
+(1) Jedes Straferkenntnis hat – auch gegenüber juristischen Personen – zu enthalten:
+1.
+eine Belehrung darüber, dass mit Eintritt der Rechtskraft eine Speicherung des Straferkenntnisses im Verwaltungsstrafregister erfolgen wird;
+2.
+einen Hinweis auf Art. 13 und 14 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung – DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, und eine Belehrung darüber, dass hinsichtlich der Verarbeitung von Daten gemäß dem Verwaltungsstrafregistergesetz kein Widerspruchsrecht gemäß Art. 21 DSGVO und kein Recht auf Einschränkung gemäß Art. 18 DSGVO besteht;
+3.
+Angaben darüber, wo nähere Informationen abgerufen werden können.
+(2) Die gemäß Art. 13 und 14 DSGVO mitzuteilenden Informationen werden zentral bereitgestellt.“
+2. § 48 wird folgender Satz angefügt:
+„§ 44c Abs. 2 ist sinngemäß anzuwenden.“
+3. § 55 samt Überschrift lautet:
+„ Tilgung der Strafe
+§ 55.
+(1) Eine wegen einer Verwaltungsübertretung verhängte Strafverfügung, eine Ermahnung nach § 45 Abs. 1 letzter Satz, in den Verwaltungsvorschriften vorgesehene andere Strafarten und ein wegen einer Verwaltungsübertretung verhängtes Straferkenntnis, wenn der Bestrafte zur Tatzeit Jugendlicher war, ziehen keinerlei Straffolgen nach sich und gelten mit Ablauf von 18 Monaten nach Eintritt der Rechtskraft als getilgt.
+(2) Ein wegen einer Verwaltungsübertretung verhängtes Straferkenntnis zieht keinerlei Straffolgen nach sich und gilt mit Ablauf der folgenden Fristen als getilgt:
+1.
+zwei Jahre nach Eintritt der Rechtskraft, wenn eine Geldstrafe von bis zu 600 Euro oder eine Freiheitsstrafe von bis zu zwei Wochen verhängt wurde;
+2.
+vier Jahre nach Eintritt der Rechtskraft, wenn eine Geldstrafe von mehr als 600 Euro bis zu 15 000 Euro oder eine Freiheitsstrafe von mehr als zwei Wochen bis zu vier Wochen verhängt wurde;
+3.
+fünf Jahre nach Eintritt der Rechtskraft, wenn eine Geldstrafe von mehr als 15 000 Euro oder eine Freiheitsstrafe von mehr als vier Wochen verhängt wurde.
+(3) Wenn nach Maßgabe der Verwaltungsvorschriften Geldstrafen und Freiheitsstrafen nebeneinander verhängt wurden, ist für die Fristen nach Abs. 2 die Geldstrafe maßgeblich.
+(4) Getilgte Verwaltungsstrafen dürfen in amtlichen Auskünften für Zwecke eines Strafverfahrens nicht erwähnt und bei der Strafbemessung im Verwaltungsstrafverfahren nicht berücksichtigt werden.“
+4. Dem § 69 wird folgender Abs. 25 angefügt:
+„(25) § 44c, § 48 zweiter Satz und § 55 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/202x treten mit xx. xxxxxx 202x in Kraft.“
+Artikel 3
+Änderung des Einführungsgesetzes zu den Verwaltungsverfahrensgesetzen 2008
+Das Einführungsgesetz zu den Verwaltungsverfahrensgesetzen 2008 – EGVG, BGBl. I Nr. 87/2008, zuletzt geändert durch die Verbotsgesetz-Novelle 2023, BGBl. I Nr. 177/2023, wird wie folgt geändert:
+1. In Art. I Abs. 3 Z 1 wird nach dem Zitat „§ 78 AVG“ folgende Wortfolge eingefügt:
+„und des in diesen Angelegenheiten durchzuführenden Strafverfahrens, soweit für dessen Durchführung nicht eine Finanzstrafbehörde des Bundes zuständig ist“
+2. Dem Art. V wird folgender Abs. 10 angefügt:
+„(10) Art. I Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/202x tritt mit xx. xxxxxx 202x in Kraft.“

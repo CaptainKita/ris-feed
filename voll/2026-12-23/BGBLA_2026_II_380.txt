@@ -1,0 +1,165 @@
+RIS Dokument BUNDESGESETZBLATT
+FÜR DIE REPUBLIK ÖSTERREICH
+Jahrgang 2026
+Ausgegeben am 22. Dezember 2026
+Teil II
+380. Verordnung:
+Änderung der Gas-Systemnutzungsentgelte-Verordnung 2013
+380. Verordnung der Regulierungskommission der E-Control, mit der die Gas-Systemnutzungsentgelte-Verordnung 2013 geändert wird
+Aufgrund des § 70 des Gaswirtschaftsgesetzes 2011 – GWG 2011, BGBl. I Nr. 107/2011, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 98/2026, in Verbindung mit § 12 Abs. 2 Z 1 des Energie-Control-Gesetzes – E-ControlG, BGBl. I Nr. 110/2010, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 13/2026, wird verordnet:
+Die Verordnung der Regulierungskommission der E-Control, mit der die Entgelte für die Systemnutzung in der Gaswirtschaft bestimmt werden (Gas-Systemnutzungsentgelte-Verordnung 2013 – GSNE-VO 2013), BGBl. II Nr. 309/2012, zuletzt geändert durch die Verordnung BGBl. II Nr. 131/2026, wird wie folgt geändert:
+1. In § 4 wird nach Abs. 2a folgender Abs. 2b eingefügt:
+„(2b) Das mengenbasierte Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz aus Speicheranlagen beträgt für alle Arten der Kapazität 0,03322 EUR/MWh.“
+2. Dem § 7 wird folgender Abs. 3 angefügt:
+„(3) Erzielt ein Fernleitungsnetzbetreiber Einnahmen aus Kapazitäten, die aus der Inanspruchnahme des Kapazitätstauschdienstes gemäß § 6a der GMMO-VO 2020 resultieren, ist der sich hieraus ergebende monetäre Wert im folgenden Monat dem jeweils anderen Fernleitungsnetzbetreiber in voller Höhe zu erstatten.“
+3. § 10 Abs. 8 Z 1 und 2 lautet:
+„1.
+Netznutzungsentgelt für die Netzebene 2:
+2.
+Netznutzungsentgelt für die Netzebene 3:
+4. § 10 Abs. 8 Z 3 lit. a und b lautet:
+„a)
+Pauschale
+3 733 Euro/Jahr;
+b)
+Arbeitspreis:
+0,5599 Cent/kWh.“
+5. § 11 Abs. 2 Z 1 bis 3 lautet:
+„1.
+Freilassing: 2,76;
+2.
+Laa: 2,76;
+3.
+Hochfilzen: 2,76.“
+6. § 11 Abs. 3 Z 1 bis 8 lautet:
+„1.
+Laa: 3,88;
+2.
+Simbach: 4,87;
+3.
+Laufen: 6,30;
+4.
+Freilassing: 6,27;
+5.
+Hochfilzen: 6,27;
+6.
+Gries am Brenner: 4,40;
+7.
+Ruggell: 11,79;
+8.
+Höchst: 11,79.“
+7. In § 12 Abs. 2 wird die Zahl „1,47“ durch die Zahl „1,59“ ersetzt.
+8. In § 12 Abs. 4 wird die Zahl „1,04“ durch die Zahl „0,86“ ersetzt.
+9. In § 12 Abs. 7 wird die Zahl „20,14“ durch die Zahl „21,78“ ersetzt.
+10. § 13 Abs. 2 Z 1 bis 4 lautet:
+„1.
+Einspeisung aus Produktion im Netzbereich Niederösterreich:
+1,22;
+2.
+Einspeisung aus Produktion im Netzbereich Oberösterreich:
+4,22;
+3.
+Einspeisung aus Produktion im Netzbereich Salzburg:
+3,50;
+4.
+Einspeisung aus Erzeugung von erneuerbaren Gasen in allen Netzbereichen:
+0,0337.“
+11. In § 13 Abs. 3 wird die Zahl „23,20“ durch die Zahl „40,82“ ersetzt.
+12. § 14 Abs. 7 Z 1 lautet:
+„1.
+Marktgebiet Ost:
+Austrian Gas Grid
+Management AG
+Gas Connect Austria GmbH
+a) WIENER NETZE GmbH zahlt:
+34.483,9
+3.920,5
+b) Netz Niederösterreich GmbH zahlt:
+15.010,5
+1.805,0
+c) Netz Burgenland GmbH zahlt:
+2.947,3
+340,2
+d) Energienetze Steiermark GmbH zahlt:
+16.389,0
+1.891,7
+e) Netz Oberösterreich GmbH zahlt:
+26.032,8
+3.155,2
+f) KNG-Kärnten Netz GmbH zahlt:
+2.864,9
+330,7
+g) Salzburg Netz GmbH zahlt:
+2.147,8
+247,9“
+13. § 14 Abs. 7 Z 2 lit. a und b sowie Z 3 lautet:
+„a)
+TIGAS-Wärme Tirol GmbH zahlt an Austrian Gas Grid Management AG
+7.280,6;
+b)
+Elektrizitätswerke Reutte AG zahlt an Austrian Gas Grid Management AG
+303,4.
+3.
+Marktgebiet Vorarlberg: Vorarlberger Energienetze GmbH zahlt an Austrian Gas Grid Management AG
+7.398,7.“
+14. § 17 Abs. 2 bis Abs. 6 lautet:
+„(2) Für den Netzbereich Kärnten werden folgende Ausgleichszahlungen festgelegt: Energie Klagenfurt GmbH zahlt an KNG-Kärnten Netz GmbH 109,7.
+(3) Für den Netzbereich Oberösterreich werden folgende Ausgleichszahlungen festgelegt:
+Empfänger
+Zahler
+Linz Netz GmbH
+eww ag
+Energie Ried GmbH
+Netz Oberösterreich GmbH zahlt an
+6.641,9
+2.099,2
+622,2
+Stadtbetriebe Steyr GmbH zahlt an
+166,3
+52,6
+15,6
+(4) Für den Netzbereich Steiermark werden folgende Ausgleichszahlungen festgelegt:
+Empfänger
+Zahler
+Stadtwerke Kapfenberg GmbH
+Energie Graz GmbH
+Stadtwerke Leoben e.U
+Energienetze Steiermark GmbH zahlt an
+99,8
+515,4
+110,5
+(5) Für den Netzbereich Tirol werden folgende Ausgleichszahlungen festgelegt: TIGAS-Wärme Tirol GmbH zahlt an Elektrizitätswerke Reutte AG 1.681,7.
+(6) Für den Netzbereich Vorarlberg werden folgende Ausgleichszahlungen festgelegt: Stadtwerke Bregenz GmbH zahlt an Vorarlberger Energienetze GmbH 993,3.“
+15. In § 18 Abs. 1 Z 2 lit. d wird die Zahl „1 500“ durch die Zahl „2 500“ ersetzt.
+16. § 19 Z 1 bis 3 lautet:
+„1. Verteilergebiet Ost:
+a)
+für den Netzbereich Oberösterreich die Netz Oberösterreich GmbH:
+3.350,1
+b)
+für den Netzbereich Niederösterreich die Netz Niederösterreich GmbH:
+2.007,1
+c)
+für den Netzbereich Steiermark die Energienetze Steiermark GmbH:
+2.284,0
+d)
+für den Netzbereich Burgenland die Netz Burgenland GmbH:
+291,3
+e)
+für den Netzbereich Kärnten die KNG-Kärnten Netz GmbH:
+263,9
+f)
+für den Netzbereich Salzburg die Salzburg Netz GmbH:
+475,0
+g)
+für den Netzbereich Wien die WIENER NETZE GmbH:
+2.950,1
+2. Verteilergebiet Tirol:
+für den Netzbereich Tirol die TIGAS-Erdgas Tirol GmbH:
+867,0
+3. Verteilergebiet Vorarlberg:
+für den Netzbereich Vorarlberg die Vorarlberger Energienetze GmbH:
+464,5“
+17. Dem § 21 wird folgender Abs. 32 angefügt:
+„(32) § 4 Abs. 2b, § 7 Abs. 3, § 10 Abs. 8 Z 1 bis 3, § 11 Abs. 2 und 3, § 12 Abs. 2, 4 und 7, § 13 Abs. 2 und 3, § 14 Abs. 7 Z 1 bis 3, § 17 Abs. 2 bis 6, § 18 Abs. 1 Z 2 lit. d sowie § 19 Z 1 bis 3, in der Fassung der Verordnung BGBl. II Nr. 380/2026, treten mit Beginn des Gastages 1. Jänner 2027 in Kraft.“
+Primus

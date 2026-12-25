@@ -1,0 +1,214 @@
+RIS Dokument Entwurf
+Bundesgesetz, mit dem das Bundesgesetz über die Bewertung Digitaler Gesundheitsanwendungen (Digitale Gesundheitsanwendungen-Gesetz – DiGA-G) erlassen und das Gesundheits- und Ernährungssicherheitsgesetz, das Allgemeine Sozialversicherungsgesetz, das Gewerbliche Sozialversicherungsgesetz, das Bauern-Sozialversicherungsgesetz und das Beamten-Kranken- und Unfallversicherungsgesetz geändert werden (DiGA-Gesetz)
+Der Nationalrat hat beschlossen:
+Inhaltsverzeichnis
+Artikel 1Bundesgesetz über die Bewertung Digitaler Gesundheitsanwendungen (Digitale
+Gesundheitsanwendungen-Gesetz – DiGA-G)
+Artikel 2
+Änderung des Gesundheits- und Ernährungssicherheitsgesetzes
+Artikel 3
+Änderung des Allgemeinen Sozialversicherungsgesetzes
+Artikel 4
+Änderung des Gewerblichen Sozialversicherungsgesetzes
+Artikel 5
+Änderung des Bauern-Sozialversicherungsgesetzes
+Artikel 6
+Änderung des Beamten-Kranken- und Unfallversicherungsgesetzes
+Artikel 1
+Bundesgesetz über die Bewertung Digitaler Gesundheitsanwendungen (Digitale Gesundheitsanwendungen-Gesetz – DiGA-G)
+Gegenstand
+§ 1.
+(1) Gegenstand dieses Bundesgesetzes ist die Bewertung „Digitaler Gesundheitsanwendungen (DiGAs)“ (§ 2 Abs. 1) im Hinblick auf Produktsicherheit, Datensicherheit, Datenschutz, Benutzerfreundlichkeit, Barrierefreiheit, Interoperabilität und ausreichende Belege über den therapeutischen Mehrwert für den Einsatz im österreichischen Gesundheitswesen.
+(2) Bewertungen, die im Rahmen dieses Bundesgesetzes durchgeführten werden, bauen auf der medizinproduktrechtlichen CE-Kennzeichnung auf und lassen die Vorgaben
+1.
+der Verordnung (EU) 745/2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) 178/2002 und der Verordnung (EG) 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates, ABl. Nr. L 117 vom 05.05.2017, S. 1,
+2.
+der Verordnung (EU) 746/2017 über In-vitro-Diagnostika und zur Aufhebung der Richtlinie 98/79/EG und des Beschlusses 2010/227/EU der Kommission, ABl. Nr. L 117 vom 05.05.2017, S. 176,
+3.
+des Medizinproduktegesetzes 2021 (MPG 2021), BGBl I Nr. 122/2021 sowie
+4.
+der auf Grundlage dieses Gesetzes erlassenen Verordnungen
+unberührt.
+Digitale Gesundheitsanwendungen
+§ 2.
+(1) „Digitale Gesundheitsanwendungen“ im Sinne dieses Bundesgesetzes sind Medizinprodukte gemäß Art. 2 Z 1 der Verordnung (EU) 745/2017,
+1.
+die über eine gültige CE-Kennzeichnung im Sinne des Art. 2. Z 43 der Verordnung (EU) Nr. 745/2017 verfügen,
+2.
+die in Form einer mobilen App, einer Desktop-Software oder einer Web-Anwendung bedienbar sind,
+3.
+die von Patienten und Patientinnen alleine oder von Patienten und Patientinnen sowie Leistungserbringern und Leistungserbringerinnen gemeinsam genutzt werden und
+4.
+deren Hauptfunktion, nämlich die Herstellung des medizinischen Nutzens, durch die Software selbst erbracht wird.
+(2) Keine Digitalen Gesundheitsanwendungen sind insbesondere 1. Software, die lediglich dem Auslesen oder Steuern eines Geräts dient, sowie 2. Telemedizin-Anwendungen, die rein der Telekonsultation, dem Telemonitoring oder anderen reinen Kommunikationszwecken dienen.
+Beratungstermin
+§ 3.
+(1) Das Bundesamt für Sicherheit im Gesundheitswesen (im Folgenden: BASG) hat Herstellern und Herstellerinnen Digitaler Gesundheitsanwendungen oder deren bevollmächtigten Vertretern und Vertreterinnen vor Antragstellung auf Verlangen einen Beratungstermin zum geplanten Antragsgegenstand zu ermöglichen.
+(2) Das BASG kann bei der Durchführung der Beratungstermine Vertreter und Vertreterinnen der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH (im Folgenden: AGES) und des Dachverbands der Sozialversicherungsträger (im Folgenden: Dachverband) hinzuziehen.
+(3) Die im Beratungstermin erteilten Auskünfte dienen ausschließlich der Information zu erforderlichen Antragsinhalten und der Information zur prozeduralen Abwicklung, sie sind unverbindlich und entfalten keine rechtliche Bindungswirkung.
+Antrag auf Bewertung
+§ 4.
+(1) Hersteller und Herstellerinnen gemäß Art. 2 Z 30 der Verordnung (EU) Nr. 745/2017 oder deren bevollmächtigte Vertreter und Vertreterinnen sind berechtigt, beim BASG die Bewertung von Digitale Gesundheitsanwendungen im Sinne des § 1 Abs. 1 zu beantragen. Dieser Antrag hat Angaben
+1.
+zu Hersteller- und Produktinformationen,
+2.
+zur Qualifikation des antragsgegenständlichen Medizinprodukts als Digitale Gesundheitsanwendung gemäß § 2 Abs. 1 sowie
+3.
+zur Erfüllung der Bewertungskriterien gemäß § 5 zu enthalten.
+(2) Der Nachweis der ausreichenden Produktsicherheit gemäß § 5 Abs. 1 Z 1 gilt durch die CE-Kennzeichnung des Medizinproduktes grundsätzlich als erbracht. In den Fällen des Art. 52 Abs. 7 der Verordnung (EU) Nr. 745/2017 sind dem BASG jedoch auf dessen Verlangen, soweit dies für die Prüfung erforderlich ist, die dem Konformitätsbewertungsverfahren zugrunde liegenden Unterlagen, insbesondere die für das Konformitätsbewertungsverfahren notwendigen Erklärungen und Bescheinigungen, zur vertieften Prüfung vorzulegen.
+(3) Der Antrag sowie alle weiteren Eingaben sind beim BASG in elektronischer Form einzubringen und haben entsprechend den Vorgaben der Verordnung des Bundesamtes für Sicherheit im Gesundheitswesen über die elektronische Übermittlung von Anträgen und Meldungen (Elektronische Einreichverordnung 2011 – EEVO) zu erfolgen.
+Bewertungskriterien
+§ 5.
+Das BASG hat auf Antrag gemäß § 4 festzustellen, ob ein Medizinprodukt
+1.
+die erforderliche Produktsicherheit gemäß der Verordnung (EU) Nr. 745/2017 und dem MPG 2021 aufweist,
+2.
+die Anforderungen nach der Verordnung (EU) 2024/1689 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU) 2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828 (Verordnung über künstliche Intelligenz), ABl. L 144 S. 1 vom 12.7.2024, S. 1, erfüllt, soweit diese Verordnung anwendbar ist,
+3.
+eine ausreichende Benutzerfreundlichkeit und Barrierefreiheit aufweist, die anhand von in einer Verordnung gemäß § 9 Z 1 festzulegenden Nachweisen zu beurteilen sind,
+4.
+die Anforderungen an den Datenschutz gemäß der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 074 vom 04.03.2021 S. 35, (im Folgenden: DSGVO), und dem Gesundheitstelematikgesetz 2012, BGBl. I Nr. 111/2012, erfüllt
+5.
+eine dem Stand der Technik entsprechende Datensicherheit aufweist, die anhand von in einer Verordnung gemäß § 9 Z 1 festzulegenden Nachweisen zu beurteilen sind,
+6.
+unbeschadet der klinischen Bewertung gemäß Art. 61 der Verordnung (EU) Nr. 745/2017 durch dem Stand der Wissenschaft entsprechende Unterlagen zum therapeutischen und ökonomischen Mehrwert belegt ist, die den formalen und qualitativen Anforderungen der nach § 9 Z 2 zu erlassenden Verordnung entsprechen.
+Bewertungsverfahren
+§ 6.
+(1) Das BASG hat
+1.
+auf Grundlage des § 6a Abs. 5 des Gesundheits- und Ernährungssicherheitsgesetzes (GESG), BGBl. I Nr. 63/2002, bei der AGES Stellungnahmen darüber einzuholen, ob das antragsgegenständliche Produkt die Anforderungen gemäß § 5 Z 1 bis 5 erfüllt,
+2.
+beim Dachverband eine Stellungnahme darüber einzuholen, ob im Hinblick auf das antragsgegenständliche Produkt die Anforderung gemäß § 5 Z 6 erfüllt werden.
+(2) Die AGES und der Dachverband haben dem BASG die Stellungnahmen gemäß Abs. 1 binnen drei Monaten ab Aufforderung an das BASG zu übermitteln. Liegen die Stellungnahmen nicht fristgerecht vor, hat das BASG nach der Aktenlage zu entscheiden.
+(3) Über Anträge gemäß § 4 hat das BASG mittels Bescheid zu entscheiden.
+DiGA-Register
+§ 7.
+(1) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat ein Register (DiGA-Register) über alle Digitalen Gesundheitsanwendungen zu führen, hinsichtlich derer die Erfüllung der Bewertungskriterien des § 5 rechtskräftig festgestellt wurde.
+(2) Im DiGA-Register sind insbesondere folgende Daten zu verarbeiten:
+1.
+Name und Hersteller oder Herstellerin der Digitalen Gesundheitsanwendung,
+2.
+Versionierung,
+3.
+medizinische Zweckbestimmung,
+4.
+Datum der Aufnahme ins DiGA-Register sowie
+5.
+die in einer Verordnung gemäß § 9 Z 3 genannten weiterführenden Hinweise zum Produkt.
+(3) Das BASG hat alle für die Zwecke der Registerführung erforderlichen Daten an den für das Gesundheitswesen zuständigen Bundesminister oder die zuständige Bundesministerin zu übermitteln.
+(4) Digitale Gesundheitsanwendungen sind aus dem DiGA-Register zu löschen, wenn
+1.
+die Hersteller und Herstellerinnen der Digitalen Gesundheitsanwendungen oder deren bevollmächtigte Vertreter und Vertreterinnen ihrer Meldepflicht gemäß § 8 Abs. 1 nicht nachkommen und auch die vom BASG gesetzte Nachfrist ungenutzt verstreicht oder
+2.
+eine Neubewertung gemäß § 8 Abs. 2 ergibt, dass nicht mehr alle Bewertungskriterien gemäß § 5 erfüllt sind.
+(5) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat in geeigneter Weise eine Übersicht über die im DiGA-Register eingetragenen Digitalen Gesundheitsanwendungen zu veröffentlichen.
+Meldepflicht und Neubewertung
+§ 8.
+(1) Hersteller und Herstellerinnen von den im DiGA-Register geführten Digitalen Gesundheitsanwendungen oder deren bevollmächtigte Vertreter und Vertreterinnen sind verpflichtet, dem BASG Änderungen der Digitalen Gesundheitswendung zu melden:
+1.
+Änderungen
+a)
+der Zweckbestimmung oder der Verwendungsbedingungen gemäß Anhang X Abschnitt 5.3 der Verordnung (EU) Nr. 745/2017,
+b)
+gemäß Anhang IX Kapitel II Abschnitt 4.10 und Anhang X Abschnitt 5.2 der Verordnung (EU) Nr. 745/2017 sowie
+c)
+der in § 7 Abs. 2 genannten Angaben
+sind innerhalb eines Monats ab Kenntnisnahme schriftlich anzuzeigen,
+2.
+sonstige Änderungen oder Meldungen über das Nichtvorliegen von Änderungen („Leermeldungen“) sind einmal jährlich bis spätestens 15. Juni für das vorangegangene Kalenderjahr in Form eines Berichts zur Kenntnis zu bringen, wobei die erstmalige Übermittlung des Berichts im auf die Zustellung des Bescheides gemäß § 6 Abs. 4 folgenden Kalenderjahr zu erfolgen hat.
+Kommen die Hersteller und Herstellerinnen von Digitalen Gesundheitsanwendungen oder ihre bevollmächtigten Vertreter und Vertreterinnen ihrer Meldepflicht nicht nach, so hat das BASG unter Androhung der Löschung der Digitalen Gesundheitsanwendung aus dem DiGA-Register eine angemessene Nachfrist zur Erfüllung der Meldepflicht zu setzen. Wird die Meldepflicht während der Nachfrist erfüllt, gilt die Meldung als ursprünglich fristgerecht erbracht.
+(2) Hat das BASG aufgrund der gemäß Abs. 1 gemeldeten Änderungen oder aufgrund anderer Hinweise Grund zur Annahme, dass eines oder mehrere der Bewertungskriterien gemäß § 5 nicht mehr erfüllt sind, hat es von Amts wegen ein neuerliches Bewertungsverfahren (§ 6), einzuleiten, wobei nur Stellungnahmen für jene Bewertungskriterien einzuholen sind, die Gegenstand der Neubewertung sind. Die Hersteller und Herstellerinnen der Digitalen Gesundheitsanwendungen oder deren bevollmächtigte Vertreter und Vertreterinnen sind verpflichtet, an der Neubewertung mitzuwirken.
+Verordnungsermächtigungen
+§ 9.
+Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat unter Bedachtnahme auf den Stand der Wissenschaft und den Stand der Technik mit Verordnung Folgendes festzulegen:
+1.
+nähere Bestimmungen zu den nach § 5 Z 1 bis 5 zu erfüllenden Anforderungen für eine Bewertung, einschließlich der zum Nachweis ihrer Erfüllung vorzulegenden Unterlagen sowie deren Qualität und Form,
+2.
+nähere Bestimmungen zu den nach § 5 Z 6 zu erfüllenden formalen und qualitativen Anforderungen,
+3.
+nähere Bestimmungen zum Ablauf des Bewertungsverfahrens gemäß § 6 einschließlich der inhaltlichen Ausgestaltung der Stellungnahmen und deren Übermittlung,
+4.
+nähere Bestimmungen zur Führung und den Inhalten des DiGA-Registers sowie zur Art der Veröffentlichung sowie
+5.
+nähere Bestimmungen zu den Mindestinhalten und der Form für den Bericht gemäß § 7 Abs. 1 Z 2.
+Gebühren
+§ 10.
+(1) Für Bewertungsverfahren und Meldungen nach diesem Gesetz hat der Hersteller oder die Herstellerin der Digitalen Gesundheitsanwendung oder dessen bevollmächtigter Vertreter und deren bevollmächtigte Vertreterin jeweils eine Gebühr zu entrichten, die sowohl die im Durchschnitt hierbei erwachsenden Kosten des BASG abdeckt, als auch einen Beitrag zu den Kosten der Organisationen und Einrichtungen, die gemäß § 6 Abs. 1 mit dem Verfassen einer Stellungnahme betraut werden.
+(2) Die Gebühren sind durch Verordnung des BASG in einem Tarif (§ 57 des Allgemeines Verwaltungsverfahrensgesetz 1991[AVG], BGBl. I Nr. 51/1991) festzulegen. § 6a Abs. 8 GESG ist anzuwenden.
+(3) Der Gebührentarif bedarf der Zustimmung des für das Gesundheitswesen zuständigen Bundesministers oder der zuständigen Bundesministerin sowie des für das Finanzwesen zuständigen Bundesministers oder der zuständigen Bundesministerin. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Vorlage kein schriftlicher Widerspruch erfolgt.
+(4) In dem gemäß Abs. 2 festzulegenden Tarif sind auch Vorschriften über die Einhebung der Gebühren zu treffen. Werden die Gebühren nicht entrichtet, sind sie mit Bescheid durch das Bundesamt für Sicherheit im Gesundheitswesen vorzuschreiben.
+Inkrafttreten
+§ 11.
+Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+Erlassung und Inkrafttreten von Verordnungen
+§ 12.
+Verordnungen aufgrund dieses Bundesgesetzes dürfen bereits von dem Tag an erlassen werden, der der Kundmachung der durchzuführenden Gesetzesbestimmungen folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
+Verweisungen
+§ 13.
+Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+Vollziehung
+§ 14.
+Mit der Vollziehung dieses Bundesgesetzes ist der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin betraut.
+Artikel 2
+Änderung des Gesundheits- und Ernährungssicherheitsgesetzes
+Das Gesundheits- und Ernährungssicherheitsgesetz – GESG, BGBl. I Nr. 63/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. […], wird wie folgt geändert:
+1. In § 6a Abs. 1 Z 11 wird der Punkt am Ende der Z 11 durch einen Beistrich ersetzt und folgende Z 12 angefügt:
+„12.
+Vollziehung des Bundesgesetzes über die Bewertung Digitaler Gesundheitsanwendungen, BGBl. I Nr. xxx/202x, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt.“
+2. Dem § 21 wird folgender Abs. 16 angefügt:
+„(16) § 6a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/202x, tritt mit dem der Kundmachung folgenden Tag in Kraft.“
+Artikel 3
+Änderung des Allgemeinen Sozialversicherungsgesetzes
+Das Allgemeine Sozialversicherungsgesetz – ASVG, BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. […]/2026, wird wie folgt geändert:
+1. In den §§ 117 Z 2, 328, 332 Abs. 4 und 334 Abs. 2 wird jeweils die Zahl „137“ durch die Zahl „137a“ ersetzt.
+2. Nach § 137 wird folgender § 137a samt Überschrift eingefügt:
+„Digitale Gesundheitsanwendungen
+§ 137a.
+(1) Digitale Gesundheitsanwendungen im Sinne des § 2 Digitale Gesundheitsanwendungen-Gesetz (DiGA-G), BGBl. I Nr. xxx/202x sind nur dann als Heilbehelfe nach Maßgabe des § 137 und der nachfolgenden Bestimmungen zu gewähren, wenn sie im DiGA-Register nach § 7 DiGA-G angeführt sind.
+(2) Der Versicherungsträger kann durch die Satzung die Höhe des Kostenanteils festsetzen, sowie bestimmen, dass die Kosten für die Nutzung einer Digitalen Gesundheitsanwendung entweder einmalig oder für bestimmte Verwendungszeiträume übernommen werden. Darüber hinaus können weitere Voraussetzungen für die Übernahme der Kosten festgelegt werden; insbesondere Anforderungen an den Stand der medizinischen Wissenschaft und Technik, Zurverfügungstellen der Nutzungsdaten, ökonomischer und therapeutischer Mehrwert der Digitalen Gesundheitsanwendung sowie die Integrierbarkeit in Versorgungs- bzw. Patientenpfade.“
+3. Im § 160 Abs. 1 wird der Ausdruck „§§ 136 und 137“ durch den Ausdruck „§§ 136 bis 137a“ ersetzt.
+4. Nach § 8XX wird folgender § 8xx samt Überschrift angefügt:
+„Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. xxx/2026
+§ xxx. (1) Die §§ 117 Z 2, 137a samt Überschrift, 160 Abs. 1, 328, 332 Abs. 4 und 334 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Die Voraussetzungen des § 137a sind bei der Gewährung von Digitalen Gesundheitsanwendungen, die einer Versicherten oder einem Versicherten erstmals bereits vor Inkrafttreten des § 137a gewährt wurden, nicht anzuwenden, solange es sich um ein und denselben Versicherungsfall handelt.“
+Artikel 4
+Änderung des Gewerblichen Sozialversicherungsgesetzes
+Das Gewerbliche Sozialversicherungsgesetz – GSVG, BGBl. Nr. 560/1978, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. […]/2026, wird wie folgt geändert:
+1. In den §§ 79 Abs. 1 Z 2 und 90 Abs. 1 lit. a wird jeweils die Zahl „93“ durch die Zahl „93a“ ersetzt.
+2. Nach § 93 wird folgender § 93a samt Überschrift eingefügt:
+„Digitale Gesundheitsanwendungen
+§ 93a.
+(1) Digitale Gesundheitsanwendungen im Sinne des § 2 Digitale Gesundheitsanwendungen-Gesetz (DiGA-G), BGBl. I Nr. xxx/202x sind nur dann als Heilbehelfe nach Maßgabe des § 93 und der nachfolgenden Bestimmungen zu gewähren, wenn sie im DiGA-Register nach § 7 DiGA-G angeführt sind.
+(2) Der Versicherungsträger kann durch die Satzung die Höhe des Kostenanteils festsetzen, sowie bestimmen, dass die Kosten für die Nutzung einer Digitalen Gesundheitsanwendung entweder einmalig oder für bestimmte Verwendungszeiträume übernommen werden. Darüber hinaus können weitere Voraussetzungen für die Übernahme der Kosten festgelegt werden; insbesondere Anforderungen an den Stand der medizinischen Wissenschaft und Technik, Zurverfügungstellen der Nutzungsdaten, ökonomischer und therapeutischer Mehrwert der Digitalen Gesundheitsanwendung sowie die Integrierbarkeit in Versorgungs- bzw. Patientenpfade.“
+3. Im § 102 Abs. 3 wird der Ausdruck „§§ 92 und 93“ durch den Ausdruck „§§ 92 bis 93a“ ersetzt.
+4. Nach § xxx wird folgender § xxx samt Überschrift angefügt:
+„Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. xxx/2026
+§ xxx . (1) Die §§ 79 Abs. 1 Z 2, 90 Abs. 1 lit. a, 93a samt Überschrift und 102 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Die Voraussetzungen des § 93a sind bei der Gewährung von Digitalen Gesundheitsanwendungen, die einer Versicherten oder einem Versicherten erstmals bereits vor Inkrafttreten des § 93a gewährt wurden, nicht anzuwenden, solange es sich um ein und denselben Versicherungsfall handelt.“
+Artikel 5
+Änderung des Bauern-Sozialversicherungsgesetzes
+Das Bauern-Sozialversicherungsgesetz – BSVG, BGBl. Nr. 559/1978, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. […]/2026, wird wie folgt geändert:
+1. Im § 75 Z 2 wird der Klammerausdruck „(§§ 83 bis 87)“ durch den Klammerausdruck „(§§ 83 bis 87a)“ ersetzt.
+2. Nach § 87 wird folgender § 87a samt Überschrift eingefügt:
+„Digitale Gesundheitsanwendungen
+§ 87a.
+(1) Digitale Gesundheitsanwendungen im Sinne des § 2 Digitale Gesundheitsanwendungen-Gesetz (DiGA-G), BGBl. I Nr. xxx/202x sind nur dann als Heilbehelfe nach Maßgabe des § 87 und der nachfolgenden Bestimmungen zu gewähren, wenn sie im DiGA-Register nach § 7 DiGA-G angeführt sind.
+(2) Der Versicherungsträger kann durch die Satzung die Höhe des Kostenanteils festsetzen, sowie bestimmen, dass die Kosten für die Nutzung einer Digitalen Gesundheitsanwendung entweder einmalig oder für bestimmte Verwendungszeiträume übernommen werden. Darüber hinaus können weitere Voraussetzungen für die Übernahme der Kosten festgelegt werden; insbesondere Anforderungen an den Stand der medizinischen Wissenschaft und Technik, Zurverfügungstellen der Nutzungsdaten, ökonomischer und therapeutischer Mehrwert der Digitalen Gesundheitsanwendung sowie die Integrierbarkeit in Versorgungs- bzw. Patientenpfade.“
+3. Nach § xxx wird folgender § xxx samt Überschrift angefügt:
+„Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. xxx/2026
+§ xxx . (1) Die §§ 75 Z 2 und 87a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Die Voraussetzungen des § 87a sind bei der Gewährung von Digitalen Gesundheitsanwendungen, die einer Versicherten oder einem Versicherten erstmals bereits vor Inkrafttreten des § 87a gewährt wurden, nicht anzuwenden, solange es sich um ein und denselben Versicherungsfall handelt.“
+Artikel 6
+Änderung des Beamten-Kranken- und Unfallversicherungsgesetzes
+Das Beamten-Kranken- und Unfallversicherungsgesetz – B-KUVG, BGBl. Nr. 200/1967, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. […]/2026, wird wie folgt geändert:
+1. Im § 52 Z 2 wird der Ausdruck „§§ 62 bis 65“ durch den Ausdruck „§§ 62 bis 65 und 65c“ ersetzt.
+2. Nach § 65b wird folgender § 65c samt Überschrift eingefügt:
+„Digitale Gesundheitsanwendungen
+§ 65c.
+(1) Digitale Gesundheitsanwendungen im Sinne des § 2 Digitale Gesundheitsanwendungen-Gesetz (DiGA-G), BGBl. I Nr. xxx/202x sind nur dann als Heilbehelfe nach Maßgabe des § 65 und der nachfolgenden Bestimmungen zu gewähren, wenn sie im DiGA-Register nach § 7 DiGA-G angeführt sind.
+(2) Die Versicherungsanstalt kann durch die Satzung die Höhe des Kostenanteils festsetzen, sowie bestimmen, dass die Kosten für die Nutzung einer Digitalen Gesundheitsanwendung entweder einmalig oder für bestimmte Verwendungszeiträume übernommen werden. Darüber hinaus können weitere Voraussetzungen für die Übernahme der Kosten festgelegt werden; insbesondere Anforderungen an den Stand der medizinischen Wissenschaft und Technik, Zurverfügungstellen der Nutzungsdaten, ökonomischer und therapeutischer Mehrwert der Digitalen Gesundheitsanwendung sowie die Integrierbarkeit in Versorgungs- bzw. Patientenpfade.“
+3. Im § 77 Abs. 1 wird der Ausdruck „§§ 64 und 65“ durch den Ausdruck „§§ 64, 65 und 65c“ ersetzt.
+4. Nach § xxx wird folgender § xxx samt Überschrift angefügt:
+„Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. xxx/2026
+§ xxx . (1) Die §§ 52 Z 2, 65c samt Überschrift und 77 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Die Voraussetzungen des § 65c sind bei der Gewährung von Digitalen Gesundheitsanwendungen, die einer Versicherten oder einem Versicherten erstmals bereits vor Inkrafttreten des § 65c gewährt wurden, nicht anzuwenden, solange es sich um ein und denselben Versicherungsfall handelt.“

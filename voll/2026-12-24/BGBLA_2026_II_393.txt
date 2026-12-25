@@ -1,0 +1,23 @@
+RIS Dokument BUNDESGESETZBLATT
+FÜR DIE REPUBLIK ÖSTERREICH
+Jahrgang 2026
+Ausgegeben am 23. Dezember 2026
+Teil II
+393. Verordnung:
+ELGA-Implementierungsleitfäden-Novelle 2026
+393. Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der die ELGA-Verordnung 2015 geändert wird (ELGA-Implementierungsleitfäden-Novelle 2026)
+Auf Grund des § 28a des Gesundheitstelematikgesetzes 2012, BGBl. I Nr. 111/2012, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 67/2026, wird verordnet:
+Die ELGA-Verordnung 2015 (ELGA-VO 2015), BGBl. II Nr. 106/2015, zuletzt geändert durch die Gesundheitstelematik-Anpassungsverordnung 2025, BGBl. II Nr. 11/2025, wird wie folgt geändert:
+1. § 16 Abs. 1 Z 3 entfällt.
+2. § 16 Abs. 1 Z 8 entfällt.
+3. In § 16 Abs. 1 wird in Z 10 das Wort „sowie“ durch einen Beistrich und in Z 11 der Punkt durch einen Beistrich ersetzt; es werden folgende Z 12 und Z 13 angefügt:
+„12.
+Implementierungsleitfaden Pflegebericht (Version 3) sowie
+13.
+Implementierungsleitfaden Gesundheitsberatung 1450 (Version 1).“
+4. In § 16 Abs. 5 wird nach der Wortfolge „Abs. 1 Z 1 bis 8“ die Wortfolge „sowie Z 12 und Z 13“ eingefügt.
+5. Dem § 32 wird ein neuer Abs. 1g angefügt:
+„(1g) In der Fassung der Verordnung BGBl. II Nr. 393/2026 tritt § 16 Abs. 1 Z 10 bis Z 13 und Abs. 5 mit dem der Kundmachung folgenden Tag in Kraft. § 16 Abs. 1 Z 3 und Z 8 tritt 18 Monate auf den der Kundmachung folgenden Tag außer Kraft.“
+6. Dem § 33 wird folgender Abs. 4 angefügt:
+„(4) Die Verordnung BGBl. II Nr. 393/2026 wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2026/512/AT).“
+Schumann

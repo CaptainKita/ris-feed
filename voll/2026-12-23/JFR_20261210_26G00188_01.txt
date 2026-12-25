@@ -1,0 +1,15 @@
+RIS Dokument Gericht
+Verfassungsgerichtshof
+Entscheidungsdatum
+10.12.2026
+Geschäftszahl
+G188/2026
+Leitsatz
+Verstoß gegen den Gleichheitsgrundsatz sowie gegen das Verbot der Diskriminierung von Menschen mit Behinderung durch eine Wortfolge der StPO betreffend den Ausschluss des teilweisen Ersatzes der Verteidigungskosten auf Grund eines Freispruchs oder einer Einstellung im Hauptverfahrens wegen Zurechnungsunfähigkeit des Angeklagten; keine sachliche Rechtfertigung für die undifferenzierte Erfassung aller Fälle der – auch ohne Zutun oder Verschulden des Betroffenen entstandenen – Zurechnungsunfähigkeit
+Rechtssatz
+Aufhebung der Wortfolge "weil der Angeklagte die Tat im Zustand der Zurechnungsunfähigkeit begangen hat oder" in §393a Abs3 erster Satz Strafprozeßordnung 1975 (StPO) idF BGBl I 96/2024.
+§393a Abs3 StPO geht auf die Novelle BGBl 168/1983 zurück, deren Materialien aber bloß zu entnehmen ist, dass der Ausschlussgrund der Verfahrensbeendigung wegen Zurechnungsunfähigkeit dem §3 litc Strafrechtliches Entschädigungsgesetz, BGBl 270/1969, nachgebildet sei. Dessen Erläuterungen führen wiederum aus, dass jemand, der nur wegen Zurechnungsunfähigkeit straflos bleibe, einem aus anderen Gründen außer Verfolgung Gesetzten "nicht schlechthin gleichzustellen" sei, weil in diesen Fällen künftig die Anhaltung in einer Anstalt für geistig abnorme Rechtsbrecher möglich sein solle. Ferner werde die strafgerichtliche Anhaltung eines zurechnungsunfähigen Rechtsbrechers zumeist ohnehin nur die sonstige zwangsweise Anhaltung nach den §§49 ff KrankenanstaltenG, BGBl 1/1957, vorwegnehmen.
+Diese Erwägungen sind auf den Fall des Freispruchs des Angeklagten oder der Einstellung des Hauptverfahrens nicht übertragbar. Liegen die Voraussetzungen für die Unterbringung eines zurechnungsunfähigen Täters in einem forensisch-therapeutischen Zentrum nach §21 Abs1 StGB vor, kommen diese Arten der Verfahrensbeendigung nämlich gerade nicht in Betracht: Die Staatsanwaltschaft hat in einem solchen Fall einen Antrag auf Unterbringung nach §434 StPO zu stellen, für den die Bestimmungen über die Anklageschrift sinngemäß gelten. Das Verfahren ist also selbst bei gleichzeitigem Rücktritt von der Anklage nicht einzustellen. Auch das Gericht hat einen zurechnungsunfähigen Angeklagten bei Vorliegen der Voraussetzungen für eine Unterbringung nicht freizusprechen oder das Verfahren einzustellen, sondern die Unterbringung anzuordnen.
+Es ist auch nicht zu sehen, inwiefern die – von einem Strafverfahren unabhängige – Möglichkeit der Unterbringung psychisch kranker Personen in einer psychiatrischen Abteilung den Ausschluss des Kostenbeitrags nach Freispruch des Angeklagten oder Einstellung des Hauptverfahrens rechtfertigen könnte, denn die Bestimmungen des Unterbringungsgesetzes verfolgen andere Zwecke und weisen andere Voraussetzungen auf als ein Strafverfahren.
+European Case Law Identifier
+ECLI:AT:VFGH:2026:G188.2026

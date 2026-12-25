@@ -1,0 +1,216 @@
+{
+ "erzeugt": "2026-12-23T05:30:01+01:00",
+ "fenster": "EinerWoche",
+ "quellen": {
+  "Bundesrecht/BgblAuth": {
+   "neu": 7,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/Begut": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/RegV": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Justiz": {
+   "neu": 2,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vfgh": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vwgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Lvwg": {
+   "neu": 1,
+   "abgeschnitten": false
+  }
+ },
+ "fehler": [],
+ "dokumente": [
+  {
+   "id": "BGBLA_2026_II_381",
+   "app": "BgblAuth",
+   "Kurztitel": "Systemnutzungsentgelte-Tarife-Verordnung 2027",
+   "Titel": "Verordnung der Regulierungskommission der E-Control über die Entgelte für die Systemnutzung (Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027)",
+   "Ausgabedatum": "2026-12-22",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_381/BGBLA_2026_II_381.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_381",
+   "text_datei": "voll/2026-12-23/BGBLA_2026_II_381.txt",
+   "zeichen": 25571,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 22. Dezember 2026\nTeil II\n381. Verordnung:\nSystemnutzungsentgelte-Tarife-Verordnung 2027\n381. Verordnung der Regulierungskommission der E-Control über die Entgelte für die Systemnutzung (Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027)\nAufgrund des § 135 Abs. 2 des Elektrizitätswirtschaftsgesetzes (ElWG), BGBl. I Nr. 91/2025, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 98/2026, wird verordnet:\nRegelungsgegenstand\n§ 1.\nDiese Verordnung regelt, basierend auf den Vorschriften der Systemnutzungsentgelte-Grundsatzverordnung (SNE-G-V), BGBl. II Nr. 299/2026, und unter Berücksichtigung einer Kostenwälzung auf Basis der gemäß § 134 Abs. 1 ElWG festgestellten Mengengerüste und Kosten, die Höhe der Systemnutzungsentgelte gemäß § 127 Abs. 2 Z 1 bis 5 ElWG für Entnehmer und Einspeiser von Strom und für die Bilanzgruppenverantwortlichen für alle Netzbereiche sowie Netzebenen, an die die Anlagen angeschlossen sind. Weiters werden Ausgleichszahlungen zwischen den Netzbetreibern eines Netzbereiches bestimmt und Festlegungen zum Verfahren der Kostenwälzung für das Höchstspannungsnetz und für die Netzebenen gemäß § 106 Abs. 1 Z 3 bis 7 ElWG sowie zur Brutto- und Nettobetrachtung normiert.\nBegriffsbestimmungen\n§ 2.\n(1) Im Sinne dieser Verordnung bezeichnet der Ausdruck\n1.\n„Arbeitspreis (AP)“ die auf die elektrische Arbeitseinheit (kWh) angelegten Preisansätze;\n2.\n„Blindstromzählung“ die M [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_380",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der Gas-Systemnutzungsentgelte-Verordnung 2013",
+   "Titel": "Verordnung der Regulierungskommission der E-Control, mit der die Gas-Systemnutzungsentgelte-Verordnung 2013 geändert wird",
+   "Ausgabedatum": "2026-12-22",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_380/BGBLA_2026_II_380.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_380",
+   "text_datei": "voll/2026-12-23/BGBLA_2026_II_380.txt",
+   "zeichen": 5518,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 22. Dezember 2026\nTeil II\n380. Verordnung:\nÄnderung der Gas-Systemnutzungsentgelte-Verordnung 2013\n380. Verordnung der Regulierungskommission der E-Control, mit der die Gas-Systemnutzungsentgelte-Verordnung 2013 geändert wird\nAufgrund des § 70 des Gaswirtschaftsgesetzes 2011 – GWG 2011, BGBl. I Nr. 107/2011, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 98/2026, in Verbindung mit § 12 Abs. 2 Z 1 des Energie-Control-Gesetzes – E-ControlG, BGBl. I Nr. 110/2010, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 13/2026, wird verordnet:\nDie Verordnung der Regulierungskommission der E-Control, mit der die Entgelte für die Systemnutzung in der Gaswirtschaft bestimmt werden (Gas-Systemnutzungsentgelte-Verordnung 2013 – GSNE-VO 2013), BGBl. II Nr. 309/2012, zuletzt geändert durch die Verordnung BGBl. II Nr. 131/2026, wird wie folgt geändert:\n1. In § 4 wird nach Abs. 2a folgender Abs. 2b eingefügt:\n„(2b) Das mengenbasierte Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz aus Speicheranlagen beträgt für alle Arten der Kapazität 0,03322 EUR/MWh.“\n2. Dem § 7 wird folgender Abs. 3 angefügt:\n„(3) Erzielt ein Fernleitungsnetzbetreiber Einnahmen aus Kapazitäten, die aus der Inanspruchnahme des Kapazitätstauschdienstes gemäß § 6a der GMMO-VO 2020 resultieren, ist der sich hieraus ergebende monetäre Wert im folgenden Monat dem jeweils anderen Fernleitungsnetzbetreiber in voller Höhe zu [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_379",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der Verordnung über die Durchführung der Krankenversicherung für die gemäß § 9 ASVG in die Krankenversicherung einbezogenen Personen",
+   "Titel": "Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der die Verordnung über die Durchführung der Krankenversicherung für die gemäß § 9 ASVG in die Krankenversicherung einbezogenen Personen geändert wird",
+   "Ausgabedatum": "2026-12-22",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_379/BGBLA_2026_II_379.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_379",
+   "text_datei": "voll/2026-12-23/BGBLA_2026_II_379.txt",
+   "zeichen": 1514,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 22. Dezember 2026\nTeil II\n379. Verordnung:\nÄnderung der Verordnung über die Durchführung der Krankenversicherung für die gemäß § 9 ASVG in die Krankenversicherung einbezogenen Personen\n379. Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der die Verordnung über die Durchführung der Krankenversicherung für die gemäß § 9 ASVG in die Krankenversicherung einbezogenen Personen geändert wird\nAuf Grund der §§ 9 und 75 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 96/2026, wird mit Zustimmung des Hauptausschusses des Nationalrates verordnet:\nDie Verordnung des Bundesministers für soziale Verwaltung über die Durchführung der Krankenversicherung für die gemäß § 9 ASVG in die Krankenversicherung einbezogenen Personen, BGBl. Nr. 420/1969, zuletzt geändert durch die Verordnung BGBl. II Nr. 319/2025, wird wie folgt geändert:\n1. § 1 Z 20 lautet:\n„20.\nBezieherinnen und Bezieher einer Leistung der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung nach den Sozialhilfe- oder Mindestsicherungsgesetzen der Länder mit Ausnahme der nach § 19a ASVG selbstversicherten Personen sowie der anspruchsberechtigten Angehörigen einer nach einer anderen Bestimmung pflichtversicherten Person.“\n2. Im § 8 Abs. 3 wird der Ausdruck „31. Dezember 2026“ durch den Ausdruck „31. Dezember 2027“ ers [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_378",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der VwGH-elektronischer-Verkehr-Verordnung",
+   "Titel": "Verordnung des Präsidenten des Verwaltungsgerichtshofes mit der die Verordnung des Präsidenten des Verwaltungsgerichtshofes über die elektronische Einbringung von Schriftsätzen und Übermittlung von Ausfertigungen von Erledigungen des Verwaltungsgerichtshofes (VwGH-elektronischer-Verkehr-Verordnung – VwGH-EVV) geändert wird",
+   "Ausgabedatum": "2026-12-22",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_378/BGBLA_2026_II_378.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_378",
+   "text_datei": "voll/2026-12-23/BGBLA_2026_II_378.txt",
+   "zeichen": 1651,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 22. Dezember 2026\nTeil II\n378. Verordnung:\nÄnderung der VwGH-elektronischer-Verkehr-Verordnung\n378. Verordnung des Präsidenten des Verwaltungsgerichtshofes mit der die Verordnung des Präsidenten des Verwaltungsgerichtshofes über die elektronische Einbringung von Schriftsätzen und Übermittlung von Ausfertigungen von Erledigungen des Verwaltungsgerichtshofes (VwGH-elektronischer-Verkehr-Verordnung – VwGH-EVV) geändert wird\nAuf Grund der §§ 24a und 73 Verwaltungsgerichtshofgesetz 1985 – VwGG, BGBl. Nr. 10/1985 in der Fassung BGBl. I Nr. 50/2025 wird nach Anhörung der Vollversammlung des Verwaltungsgerichtshofes verordnet:\nDie VwGH-elektronischer-Verkehr-Verordnung – VwGH-EVV, BGBl. II Nr. 360/2014, zuletzt geändert durch BGBl. II Nr. 5/2022, wird wie folgt geändert:\n1. § 1 Abs. 1 Z 2 lautet: „über elektronische Zustelldienste nach den Bestimmungen des 3. Abschnittes des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982, in der jeweils geltenden Fassung;“\n2. § 1 Abs. 4 lautet: „Schriftsätze von Behörden sind mit einer Amtssignatur (§ 19 des E-Government-Gesetzes - E-GovG, BGBl. I Nr. 10/2004, in der jeweils geltenden Fassung) zu versehen.“\n3. § 1 Abs. 9 lautet: „Schriftsätze und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) eingebracht werden, haben den Anschriftcode der Einbringerin oder des Einbringers zu enthalten. § 8 der Verordnung der Bundesministerin für [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_377",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der Mindestinhalts-, Veröffentlichungs- und Sprachenverordnung 2019",
+   "Titel": "Verordnung der Finanzmarktaufsichtsbehörde (FMA), mit der die Mindestinhalts-, Veröffentlichungs- und Sprachenverordnung 2019 geändert wird",
+   "Ausgabedatum": "2026-12-22",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_377/BGBLA_2026_II_377.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_377",
+   "text_datei": "voll/2026-12-23/BGBLA_2026_II_377.txt",
+   "zeichen": 1756,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 22. Dezember 2026\nTeil II\n377. Verordnung:\nÄnderung der Mindestinhalts-, Veröffentlichungs- und Sprachenverordnung 2019\n377. Verordnung der Finanzmarktaufsichtsbehörde (FMA), mit der die Mindestinhalts-, Veröffentlichungs- und Sprachenverordnung 2019 geändert wird\nAuf Grund von § 13 Abs. 4 des Kapitalmarktgesetzes 2019 – KMG 2019, BGBl. I Nr. 62/2019, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 27/2026, wird verordnet:\nDie Mindestinhalts-, Veröffentlichungs- und Sprachenverordnung 2019 – MVSV 2019, BGBl. II Nr. 222/2019, zuletzt geändert durch die Verordnung BGBl. II Nr. 220/2023, wird wie folgt geändert:\n1. In § 5 Abs. 1 wird der Verweis „des Art. 27 der Verordnung (EU) 2017/1129“ durch den Verweis „der Art. 1 Abs. 4 zweiter Unterabsatz, Art. 1 Abs. 5 dritter Unterabsatz und Art. 27 der Verordnung (EU) 2017/1129“ ersetzt.\n2. § 6 lautet:\n„ § 6.\n(1) Soweit in dieser Verordnung auf das Kapitalmarktgesetz 2019 – KMG 2019, BGBl. I Nr. 62/2019, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2026 anzuwenden.\n(2) Soweit in dieser Verordnung auf die Verordnung (EU) 2017/1129 verwiesen wird, ist die Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12, in der Fa [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_376",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der FMA-Incoming-Plattformverordnung",
+   "Titel": "Verordnung der Finanzmarktaufsichtsbehörde (FMA), mit der die FMA-Incoming-Plattformverordnung geändert wird",
+   "Ausgabedatum": "2026-12-22",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_376/BGBLA_2026_II_376.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_376",
+   "text_datei": "voll/2026-12-23/BGBLA_2026_II_376.txt",
+   "zeichen": 5403,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 22. Dezember 2026\nTeil II\n376. Verordnung:\nÄnderung der FMA-Incoming-Plattformverordnung\n376. Verordnung der Finanzmarktaufsichtsbehörde (FMA), mit der die FMA-Incoming-Plattformverordnung geändert wird\nAuf Grund\n1.\ndes § 44 Abs. 1 und 5 in Verbindung mit § 44 Abs. 7 und des § 73a des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 93/2026;\n2.\ndes § 28 Abs. 3 des Sparkassengesetzes – SpG, BGBl. Nr. 64/1979, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 93/2026;\n3.\ndes § 153 Abs. 1 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 93/2026;\n4.\ndes § 2 Abs. 14 des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 57/2026;\n5.\ndes § 94 Abs. 11 des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 59/2026;\n6.\ndes § 36a Abs. 1 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 88/2026;\n5.\ndes § 91 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 93/2026;\n6.\ndes § 47 Abs. 3 des Wertpapierfirmengesetzes – WPFG, BGBl. I Nr. 237/2022, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 93/2026;\n7.\ndes § 58 des Alterna [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_375",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der FMA-Gebührenverordnung",
+   "Titel": "Verordnung der Finanzmarktaufsichtsbehörde (FMA), mit der die FMA-Gebührenverordnung geändert wird",
+   "Ausgabedatum": "2026-12-22",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_375/BGBLA_2026_II_375.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_375",
+   "text_datei": "voll/2026-12-23/BGBLA_2026_II_375.txt",
+   "zeichen": 7127,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 22. Dezember 2026\nTeil II\n375. Verordnung:\nÄnderung der FMA-Gebührenverordnung\n375. Verordnung der Finanzmarktaufsichtsbehörde (FMA), mit der die FMA-Gebührenverordnung geändert wird\nAuf Grund des § 19 Abs. 10 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 93/2026, wird verordnet:\nDie FMA-Gebührenverordnung – FMA-GebV, BGBl. II Nr. 230/2004, zuletzt geändert durch die Verordnung BGBl. II Nr. 130/2026, wird wie folgt geändert:\n1. Dem § 6 wird folgender Abs. 26 angefügt:\n„(26) Der 2. Teil 2. Hauptstück 1. Abschnitt TP I.A.7., TP I.A.11., TP I.A.12., TP I.A.18., TP I.A.97. und TP I.A.98., sowie 3. Abschnitt TP III.B.5., TP III.C.25., TP III.E.5., TP III.E.12., TP III.E.30., TP III.E.31., TP III.H.4. bis TP III.H.6. und TP III.H.15. in der Fassung der Verordnung BGBl. II Nr. 375/2026 tritt mit 1. Jänner 2027 in Kraft. Der 2. Teil 2. Hauptstück 3. Abschnitt TP III.C.11. in der Fassung der Verordnung BGBl. II Nr. 130/2026 tritt mit Ablauf des 31. Dezember 2026 außer Kraft.“\n2. Im 2. Teil 2. Hauptstück 1. Abschnitt lautet TP I.A.7.:\n„I.A.7.\nBefreiung von der Konzessionspflicht\na)\nfür Unternehmen gemäß Art. 4 Abs. 1 Nr. 1 Buchstabe b der Verordnung (EU) Nr. 575/2013 als ausnahmsweise Gestattung zum Betrieb von Wertpapiergeschäften im Rahmen einer bestehenden, auf § 3 WAG 2018 gestützten Konzession gemäß § 4 Abs. 1b BWG\n1 25 [...]"
+  },
+  {
+   "id": "BEGUT_7FA52E71_B5FE_4477_9AA7_594E5CBF1F6B",
+   "app": "Begut",
+   "Kurztitel": "BVergG-Einmeldeverordnung",
+   "Titel": "Verordnung der Bundesministerin für Justiz betreffend die zentrale elektronische Einmeldung von statistischen Daten im Anwendungsbereich des Bundesvergabegesetzes 2018 (BVergG-Einmeldeverordnung)",
+   "Geaendert": "2026-12-22",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7FA52E71_B5FE_4477_9AA7_594E5CBF1F6B/BEGUT_7FA52E71_B5FE_4477_9AA7_594E5CBF1F6B.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_7FA52E71_B5FE_4477_9AA7_594E5CBF1F6B",
+   "text_datei": "voll/2026-12-23/BEGUT_7FA52E71_B5FE_4477_9AA7_594E5CBF1F6B.txt",
+   "zeichen": 1326,
+   "text": "RIS Dokument Entwurf\nVerordnung der Bundesministerin für Justiz betreffend die zentrale elektronische Einmeldung von statistischen Daten im Anwendungsbereich des Bundesvergabegesetzes 2018 (BVergG-Einmeldeverordnung)\nAufgrund des § 360 Abs. 5 des Bundesgesetzes über die Vergabe von Aufträgen (Bundesvergabegesetz 2018 – BVergG 2018), BGBl. I Nr. 65/2018, zuletzt geändert durch das Vergaberechtsgesetz 2026, BGBl. I Nr. 8/2026, wird verordnet:\nVorschreibung der zentralen elektronischen Einmeldung\n§ 1.\n(1) Die Bundesministerin für Justiz hat auf JustizOnline (justizonline.gv.at) ein zentrales elektronisches Einmeldesystem samt elektronisch ausfüllbaren Formularen für die elektronische Einmeldung der Daten gemäß § 360 Abs. 1 iVm Abs. 5 des Bundesvergabegesetzes 2018 (BVergG 2018), BGBl. I Nr. 65/2018, einzurichten und zur Verfügung zu stellen.\n(2) Jeder gemäß § 360 Abs. 1 BVergG 2018, berichtspflichtige Auftraggeber hat die Einmeldung der Daten gemäß § 360 Abs. 5 BVergG 2018 abweichend zu § 360 Abs. 1 BVergG 2018 ausschließlich unter Verwendung des gemäß Abs. 1 auf JustizOnline (justizonline.gv.at) eingerichteten elektronischen Einmeldesystems direkt an die Bundesministerin für Justiz vorzunehmen.\nInkrafttreten\n§ 2.\nDiese Verordnung tritt mit dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft."
+  },
+  {
+   "id": "JJR_20261028_OGH0002_0120OS00098_26T0000_000",
+   "app": "Justiz",
+   "Geschaeftszahl": "12Os98/26t",
+   "Entscheidungsdatum": "2026-10-28",
+   "Veroeffentlicht": "2026-12-22",
+   "Geaendert": "2026-12-22",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "OGH",
+   "Normen": "StGB §126a",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Justiz/JJR_20261028_OGH0002_0120OS00098_26T0000_000/JJR_20261028_OGH0002_0120OS00098_26T0000_000.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJR_20261028_OGH0002_0120OS00098_26T0000_000",
+   "text_datei": "voll/2026-12-23/JJR_20261028_OGH0002_0120OS00098_26T0000_000.txt",
+   "zeichen": 576,
+   "text": "RIS Dokument Gericht\nOGH\nRechtssatznummer\nRS0153244\nEntscheidungsdatum\n28.10.2026\nGeschäftszahl\n12Os98/26t\nNorm\nStGB §126a\nRechtssatz\nDas Vergehen der Datenbeschädigung nach § 126a Abs 1 StGB verlangt, dass der Täter einen anderen (durch die Tathandlung) schädigt. Geschütztes Rechtsgut ist fremdes Vermögen, konkret der Vermögenswert des Bestands und der Verfügbarkeit von Daten; nicht jedoch auch das bloße Interesse am Fortbestand und der Verfügbarkeit der Daten.\nEntscheidungstexte\nTE OGH 2026-10-28 12 Os 98/26t\nEuropean Case Law Identifier\nECLI:AT:OGH0002:2026:RS0153244"
+  },
+  {
+   "id": "JJR_20261028_OGH0002_0120OS00098_26T0000_001",
+   "app": "Justiz",
+   "Geschaeftszahl": "12Os98/26t",
+   "Entscheidungsdatum": "2026-10-28",
+   "Veroeffentlicht": "2026-12-22",
+   "Geaendert": "2026-12-22",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "OGH",
+   "Normen": "StGB §126a",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Justiz/JJR_20261028_OGH0002_0120OS00098_26T0000_001/JJR_20261028_OGH0002_0120OS00098_26T0000_001.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJR_20261028_OGH0002_0120OS00098_26T0000_001",
+   "text_datei": "voll/2026-12-23/JJR_20261028_OGH0002_0120OS00098_26T0000_001.txt",
+   "zeichen": 444,
+   "text": "RIS Dokument Gericht\nOGH\nRechtssatznummer\nRS0153245\nEntscheidungsdatum\n28.10.2026\nGeschäftszahl\n12Os98/26t\nNorm\nStGB §126a\nRechtssatz\nDie beschädigten Daten müssen demnach einen messbaren wirtschaftlichen Wert haben; Taterfolg ist der Schaden am Vermögen des Datenberechtigten, worauf sich auch der Schädigungsvorsatz zu beziehen hat.\nEntscheidungstexte\nTE OGH 2026-10-28 12 Os 98/26t\nEuropean Case Law Identifier\nECLI:AT:OGH0002:2026:RS0153245"
+  },
+  {
+   "id": "JFR_20261210_26G00188_01",
+   "app": "Vfgh",
+   "Geschaeftszahl": "G188/2026",
+   "Entscheidungsdatum": "2026-12-10",
+   "Geaendert": "2026-12-22",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verfassungsgerichtshof (VfGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "B-VG Art7 Abs1 Satz3",
+    "B-VG Art140 Abs1 Z1 lita",
+    "StGG Art2",
+    "StPO §196a, §210, §227, §393, §393a Abs3, §434, §434b",
+    "StGB §11, §21",
+    "StEG §3",
+    "KAG §49",
+    "UnterbringungsG §3",
+    "VfGG §7 Abs1"
+   ],
+   "Schlagworte": "Strafprozessrecht, Strafrecht, Verteidigung, Kostentragung, Behinderte, Hauptverfahren, Zurechnung, Anklage, Unterbringung, Schuld, Kosten, Staatsanwaltschaft",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vfgh/JFR_20261210_26G00188_01/JFR_20261210_26G00188_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vfgh&Dokumentnummer=JFR_20261210_26G00188_01",
+   "text_datei": "voll/2026-12-23/JFR_20261210_26G00188_01.txt",
+   "zeichen": 2923,
+   "text": "RIS Dokument Gericht\nVerfassungsgerichtshof\nEntscheidungsdatum\n10.12.2026\nGeschäftszahl\nG188/2026\nLeitsatz\nVerstoß gegen den Gleichheitsgrundsatz sowie gegen das Verbot der Diskriminierung von Menschen mit Behinderung durch eine Wortfolge der StPO betreffend den Ausschluss des teilweisen Ersatzes der Verteidigungskosten auf Grund eines Freispruchs oder einer Einstellung im Hauptverfahrens wegen Zurechnungsunfähigkeit des Angeklagten; keine sachliche Rechtfertigung für die undifferenzierte Erfassung aller Fälle der – auch ohne Zutun oder Verschulden des Betroffenen entstandenen – Zurechnungsunfähigkeit\nRechtssatz\nAufhebung der Wortfolge \"weil der Angeklagte die Tat im Zustand der Zurechnungsunfähigkeit begangen hat oder\" in §393a Abs3 erster Satz Strafprozeßordnung 1975 (StPO) idF BGBl I 96/2024.\n§393a Abs3 StPO geht auf die Novelle BGBl 168/1983 zurück, deren Materialien aber bloß zu entnehmen ist, dass der Ausschlussgrund der Verfahrensbeendigung wegen Zurechnungsunfähigkeit dem §3 litc Strafrechtliches Entschädigungsgesetz, BGBl 270/1969, nachgebildet sei. Dessen Erläuterungen führen wiederum aus, dass jemand, der nur wegen Zurechnungsunfähigkeit straflos bleibe, einem aus anderen Gründen außer Verfolgung Gesetzten \"nicht schlechthin gleichzustellen\" sei, weil in diesen Fällen künftig die Anhaltung in einer Anstalt für geistig abnorme Rechtsbrecher möglich sein solle. Ferner werde die strafgerichtliche Anhaltung eines zurechnungsunfähigen Rechtsbrechers zumeist ohnehin nur  [...]"
+  },
+  {
+   "id": "LVWGT_NI_20261202_LVwG_S_2082_001_2025_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-S-2082/001-2025",
+   "Entscheidungsdatum": "2026-12-02",
+   "Geaendert": "2026-12-22",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": "FPG 2005 §120 Abs1a",
+   "Schlagworte": "Fremden- und Aufenthaltsrecht; Verwaltungsstrafe; rechtswidriger Aufenthalt; Durchreise; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261202_LVwG_S_2082_001_2025_00/LVWGT_NI_20261202_LVwG_S_2082_001_2025_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261202_LVwG_S_2082_001_2025_00",
+   "text_datei": "voll/2026-12-23/LVWGT_NI_20261202_LVwG_S_2082_001_2025_00.txt",
+   "zeichen": 30628,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n02.12.2026\nGeschäftszahl\nLVwG-S-2082/001-2025\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich erkennt durch Dr. Köchle als Einzelrichterin über die Beschwerde der A, geb. ***, StA. Albanien, ***, ***, Spanien, gegen das Straferkenntnis der Landespolizeidirektion Niederösterreich, PK ***, vom 29.09.2025, Zl. ***, betreffend Bestrafung nach dem Fremdenpolizeigesetz (FPG), zu Recht:\n1.\nDer Beschwerde wird gemäß § 50 Verwaltungsgerichtsverfahrensgesetz (VwGVG) Folge gegeben. Das Straferkenntnis wird gemäß § 45 Abs. 1 Z 1 VStG aufgehoben und das Verwaltungsstrafverfahren eingestellt.\n2.\nGegen dieses Erkenntnis ist gemäß § 25a Verwaltungsgerichtshofgesetz (VwGG) eine ordentliche Revision an den Verwaltungsgerichtshof gemäß Art. 133 Abs. 4 Bundes-Verfassungsgesetz (B-VG) nicht zulässig.\nEntscheidungsgründe:\n1.\nVerfahrensgang und Verfahrensgegenstand:\n1.1. Mit Straferkenntnis der Landespolizeidirektion Niederösterreich, PK *** (im Folgenden: belangte Behörde) 29.09.2025, Zl. ***, wurde Frau A (im Folgenden: die Beschwerdeführerin) Folgendes angelastet:\n„Es wird Ihnen zur Last gelegt, folgende Verwaltungsübertretung(en) begangen zu haben:\n[…] Datum/Zeit: 07.08.2025, 20:20 Uhr\nOrt: ***, Flughafen ***,\nTerminal ***, Internationale Ausreisekontrolle Sky\nSie haben sich als Fremde am 07.08.2025 im Schengenraum aufgehalten, obwohl Sie keinen von der Behörde eines Vertragsstaates erteil [...]"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+RIS Dokument Entwurf
+Bundesgesetz, mit dem das Ärztegesetz 1998 geändert wird
+Der Nationalrat hat beschlossen:
+Das Ärztegesetz 1998 – ÄrzteG 1998, BGBl. I Nr. 169/1998, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 65/2026, wird wie folgt geändert:
+1. § 27 Abs. 1 lautet:
+„ § 27.
+(1) Die Österreichische Ärztekammer als Verantwortliche gemäß Art. 4 Z 7 DSGVO hat die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine elektronische Liste der zur Berufsausübung berechtigten Ärztinnen/Ärzte sowie Gruppenpraxen (Ärzteliste) jedenfalls mit folgenden Daten zu führen:
+1.
+Eintragungsnummer,
+2.
+Vorname(-n) und Zuname, gegebenenfalls Geburtsname,
+3.
+Geschlecht,
+4.
+Datum und Ort der Geburt,
+5.
+Staatsangehörigkeit,
+6.
+akademische Grade,
+7.
+Hauptwohnsitz bzw. gewöhnlicher Aufenthalt,
+8.
+Zustelladresse,
+9.
+Berufssitze und Dienstorte (einschließlich ärztlicher Nebenbeschäftigungen und Art der Nebenbeschäftigung),
+10.
+bei Ärztinnen/Ärzten gemäß § 47 der Wohnsitz oder Ort sowie die Art der beabsichtigten Tätigkeit,
+11.
+Berufsbezeichnungen samt allfälligen amtlich verliehenen Titeln und Zusätzen gemäß § 43 Abs. 4,
+12.
+Diplome der Österreichischen Ärztekammer oder der Ärztekammern in den Bundesländern,
+13.
+Ausbildungsbezeichnungen gemäß § 44 Abs. 2,
+14.
+Hinweis auf Berufstätigkeit mit partiellem Berufszugang (§ 5a Abs. 1a),
+15.
+hinsichtlich freiberuflich tätiger Ärztinnen/Ärzte, die über eine Ordinationsstätte verfügen:
+a.
+Hinweis auf Verträge mit Sozialversicherungsträgern und Krankenfürsorgeanstalten,
+b.
+Ordinationsöffnungszeiten,
+c.
+Angaben zur Barrierefreiheit,
+d.
+Telefonnummer,
+e.
+E-Mail-Adresse,
+f.
+Website (fakultativ),
+16.
+Hinweise auf Aufnahme und Ende einer Tätigkeit gemäß § 45 Abs. 3,
+17.
+Hinweise auf die Berufsausübung in Fremdsprachen (fakultativ),
+18.
+Hinweise auf Einstellung, Verzicht, Wiederaufnahme und Untersagung der Berufsausübung und Erlöschen der Berufsberechtigung,
+19.
+Hinweise auf Eröffnung, Erweiterung und Schließung von Ordinationsstätten, Ordinations- und Apparategemeinschaften sowie Hinweise auf Beginn und Ende der Beteiligung an einer solchen,
+20.
+Hinweise auf Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen,
+21.
+Hinweise auf die Bewilligung zur Haltung einer Hausapotheke gemäß § 29 des Apothekengesetzes (ApoG), RGBl. Nr. 5/1907, sowie
+22.
+im Falle der Berufsausübung in einem Anstellungsverhältnis das vereinbarte Stundenausmaß.
+Die Liste ist hinsichtlich der Daten gemäß den Z 1, 2, 6, 8 bis 15 sowie 17 bis 21 öffentlich, wobei in Ärzteverzeichnissen und bei Auskünften aus der Ärzteliste von den Ärztinnen/Ärzten bekannt gegebene medizinische Tätigkeitsbereiche ebenfalls veröffentlicht werden dürfen. Der öffentliche Teil der Liste ist von der Österreichischen Ärztekammer in geeigneter Weise im Internet allgemein zugänglich zu machen.“
+2. § 27 Abs. 13 lautet:
+„(13) Gleichzeitig mit den Meldungen pflichtversicherter Personen durch die Träger der Sozialversicherung haben die Dienstgeber zum Zwecke der ordnungsgemäßen Führung der Ärzteliste die für die Eintragung in die Ärzteliste erforderlichen Daten (Abs. 1 Z 2 bis 7, 9 und 11) der bei ihnen als Dienstnehmer beschäftigten Ärztinnen/Ärzte der Österreichischen Ärztekammer bekannt zu geben.“
+3. In § 27a Abs. 2 Z 13 entfällt die Wortfolge „von Kassenärztinnen/Kassenärzten“ ; in Z 16 wird das Wort „Ordinationen“ durch das Wort „Ordinationsstätten“ , in Z 17 wird das Wort „sowie“ durch einen Beistrich und in Z 18 wird der Punkt durch das Wort „sowie“ ersetzt; folgende Z 19 wird angefügt:
+„19.
+im Falle der Berufsausübung in einem Anstellungsverhältnis das vereinbarte Stundenausmaß.“
+4. In § 27b Abs. 2 Z 13 entfällt die Wortfolge „von Kassenärztinnen/Kassenärzten“ ; in Z 16 wird das Wort „Ordinationen“ durch das Wort „Ordinationsstätten“ , in Z 17 wird das Wort „sowie“ durch einen Beistrich und in Z 18 wird der Punkt durch das Wort „sowie“ ersetzt; folgende Z 19 wird angefügt:
+„19.
+im Falle der Berufsausübung in einem Anstellungsverhältnis das vereinbarte Stundenausmaß.“
+5. § 29 Abs. 1 lautet:
+„ § 29.
+(1) Der Österreichischen Ärztekammer sind von der Ärztin/vom Arzt binnen einer Woche folgende schriftliche Meldungen zu erstatten:
+1.
+jede Namensänderung;
+2.
+jede Eröffnung bzw. Auflassung eines Berufssitzes oder Dienstortes sowie jede Verlegung eines Berufssitzes oder Dienstortes unter Angabe der Adresse, eine zeitlich befristete Verlegung jedoch nur dann, wenn sie voraussichtlich drei Monate übersteigt;
+3.
+jeder Wechsel des ordentlichen Wohnsitzes oder des gewöhnlichen Aufenthalts (Adresse);
+4.
+sofern es sich um freiberuflich tätige Ärztinnen/Ärzte handelt, die über eine Ordinationsstätte verfügen:
+a.
+jede Änderung eines Vertrags mit Sozialversicherungsträgern und Krankenfürsorgeanstalten,
+b.
+jede Änderung der Ordinationsöffnungszeiten,
+c.
+jede Änderung der Angaben zur Barrierefreiheit,
+d.
+jede Änderung der Telefonnummer,
+e.
+jede Änderung der E-Mail-Adresse,
+5.
+jeder Verzicht auf die Berufsausübung sowie die Einstellung der ärztlichen Tätigkeit für länger als drei Monate;
+6.
+die Aufnahme einer ärztlichen Berufstätigkeit außerhalb des ersten Berufssitzes (§ 45 Abs. 3 erster Satz) sowie die Beendigung einer solchen Tätigkeit;
+7.
+die Aufnahme und Beendigung einer ärztlichen Nebentätigkeit;
+8.
+jede Eröffnung, Erweiterung und Schließung von Ordinations- und Apparategemeinschaften und/oder Gruppenpraxen sowie den Beginn und das Ende der Beteiligung an solchen;
+9.
+die Wiederaufnahme der Berufsausübung gemäß § 59 Abs. 5;
+10.
+bei Ausübung einer ärztlichen Tätigkeit gemäß § 59 Abs. 7 der Hauptwohnsitz und
+11.
+im Falle der Berufsausübung in einem Anstellungsverhältnis und bei Änderung seit der vorherigen Meldung das zum 1. Jänner und 1. Juli eines jeden Kalenderjahres vereinbarte Stundenausmaß.“
+6. Dem § 30 wird folgender Abs. 7 angefügt:
+„(7) Die/Der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister ist berechtigt, zum Zweck der Erfüllung der Aufgaben nach diesem Bundesgesetz in das Binnenmarktinformationssystem (IMI) Einsicht zu nehmen.“
+7. In § 47a wird nach Abs. 3 folgender Abs. 3a eingefügt:
+„(3a) Abweichend von Abs. 3 erster Satz dürfen
+1.
+Fachärztinnen/Fachärzte für Frauenheilkunde und Geburtshilfe,
+2.
+Fachärztinnen/Fachärzte für Kinder- und Jugendheilkunde und
+3.
+Ärztinnen/Ärzte für Allgemeinmedizin und Fachärztinnen/Fachärzte für Allgemeinmedizin und Familienmedizin
+in Ordinationsstätten oder Gruppenpraxen von Ärztinnen/Ärzten gemäß Z 1 bis 3 auch außerhalb des Fachgebiets der Ordinationsstätteninhaberin/des Ordinationsstätteninhabers oder der Gesellschafterinnen/Gesellschafter der Gruppenpraxis angestellt werden, sofern es sich um eine Ordinationsstätte einer Vertragsärztin/eines Vertragsarztes oder eine Vertragsgruppenpraxis handelt.“
+8 . In § 49 Abs. 7 entfallen die Wortfolge „entsprechend den technischen mit verhältnismäßigem Aufwand verbundenen Voraussetzungen“ und der Schlusssatz.
+9. § 53 Abs. 2 lautet:
+„(2) Es ist verboten, direkte oder indirekte Vorteile für die Zuweisung von Personen zum Zweck ärztlicher Tätigkeiten anzubieten, zu geben, entgegenzunehmen oder sich zusichern zu lassen. Rechtsgeschäfte, die gegen dieses Verbot verstoßen, sind nichtig. Leistungen aus solchen Rechtsgeschäften können zurückgefordert werden.“
+10. § 53 Abs. 3 entfällt; Abs. 4 erhält die Absatzbezeichnung „(3) “.
+11. Nach § 53 wird folgender § 53a samt Überschrift eingefügt:
+„Besondere Informationspflichten
+§ 53a.
+(1) Freiberuflich tätige Ärztinnen/Ärzte und solche, die bei diesen angestellt sind, haben, für den Fall, dass sie die nachfolgenden Leistungen anbieten und einen Auftritt im Internet betreiben, dort die folgenden Informationen in geeigneter und barrierefreier Weise allgemein zugänglich zu machen:
+1.
+bei Leistungen, die nicht als Sachleistungen durch Vertragsärztinnen/Vertragsärzte oder Vertragsgruppenpraxen erbracht werden, die zu erwartenden Kosten,
+2.
+bei komplementär- oder alternativmedizinischen Leistungen den Hinweis, dass für diese kein wissenschaftlicher Wirksamkeitsnachweis vorliegt und
+3.
+bei telemedizinischen Leistungen den Hinweis, dass diese eine persönliche Untersuchung nicht in allen Fällen ersetzen können.
+(2) Ungeachtet der Verpflichtung nach Abs. 1 sind die Informationen zu den in Abs. 1 genannten Leistungen den Patientinnen/Patienten in der Ordinationsstätte in leicht ersichtlicher Form zugänglich zu machen.“
+12. Der Einleitungsteil von § 56 Abs. 1 lautet:
+„ § 56.
+(1) Die Ärztin/Der Arzt ist verpflichtet, seine/ihre Ordinationsstätte“
+13. § 56 Abs. 4 erhält die Absatzbezeichnung „(6)“ ; § 56 Abs. 2 bis 5 lautet:
+„(2) Die Bezirksverwaltungsbehörde hat die Ordinationsstätte zu überprüfen, wenn der Verdacht besteht, dass sie den Voraussetzungen gemäß Abs. 1 Z 1 nicht entspricht. Das Bundesinstitut für Qualität im Gesundheitswesen (BIQG) ist über den Termin der Überprüfung zu informieren und hat das Recht zur Teilnahme. Der Überprüfung ist eine Vertreterin/ein Vertreter der Österreichischen Ärztekammer beizuziehen. Wenn die Ordinationsstätte nicht den Voraussetzungen gemäß Abs. 1 Z 1 entspricht, hat die Bezirksverwaltungsbehörde der Ärztin/dem Arzt die Behebung der Mängel innerhalb einer angemessenen Frist aufzutragen.
+(3) Das BIQG hat die Ordinationsstätte zu überprüfen, wenn der Verdacht besteht, dass sie den Voraussetzungen gemäß Abs. 1 Z 2 nicht entspricht. Die Bezirksverwaltungsbehörde und die Österreichische Ärztekammer sind über den Termin der Überprüfung zu informieren und haben das Recht zur Teilnahme. Wenn die Ordinationsstätte nicht den Voraussetzungen gemäß Abs. 1 Z 2 entspricht, ist nach den Bestimmungen der Verordnung zur Qualitätssicherung der gesundheitsberuflichen Versorgung gemäß § 9b GQG vorzugehen. Das BIQG hat die Bezirksverwaltungsbehörde darüber zu informieren.
+(4) Treten bei einer Überprüfung gemäß Abs. 2 oder 3 Missstände hygienischer oder fachspezifischer Art hervor, die das Leben oder die Gesundheit von Patientinnen/Patienten gefährden können, hat die Bezirksverwaltungsbehörde die Ordinationsstätte für die Dauer der Behebung dieser Missstände zu sperren.
+(5) Ist die Sperre auf fachspezifische Missstände zurückzuführen, hat die Bezirksverwaltungsbehörde das BIQG darüber zu informieren. Das BIQG hat die Bezirksverwaltungsbehörde über den Umstand zu informieren, dass die Ärztin/der Arzt dem Mängelbehebungsauftrag nachgekommen ist. In diesem Fall hat die Bezirksverwaltungsbehörde die Sperre aufzuheben und das BIQG darüber zu informieren.“
+14. In § 96 Abs. 3 wird nach dem Wort „Kammerangehörigen “ die Wort- und Zeichenfolge „ und deren Hinterbliebenen, ehemaligen Kammerangehörigen und deren Hinterbliebenen sowie den Kindern von Empfängerinnen/Empfängern einer Alters- oder Invaliditätsversorgung “ eingefügt.
+15. § 97 Abs. 1 Z 4 lautet:
+„4.
+an ehemalige Kammerangehörige und deren Hinterbliebene, soweit deren Beiträge weder an eine andere Ärztekammer überwiesen noch dem Kammerangehörigen rückerstattet worden sind (§ 115), wobei die bei der Berechnung des Überweisungsbetrages gemäß § 115 Abs. 1 zweiter Satz bis zum 1. Juni 2029 (Stichtag) nicht zu berücksichtigenden Beitragsteile keinen Leistungsanspruch begründen.“
+16. In § 98 Abs. 2 wird die Wort- und Zeichenfolge „3, 4 lit. a und b “ durch die Wort- und Zeichenfolge „3 und 4 “ ersetzt.
+17. In § 98 Abs. 3 entfällt die Wort- und Zeichenfolge „ Z 1 bis 3, 4 lit. a und b “.
+18. In § 98 Abs. 5 wird die Zeichenfolge „Z 1 bis 3, 4 lit. a und b“ durch die Wortfolge „in Summe“ ersetzt.
+19. In § 98 Abs. 6 wird das Wort „Hundersatz“ durch das Wort „Hundertsatz“ ersetzt; folgender Satz wird angefügt:
+„Dies gilt nicht für Versorgungsleistungen, die die/der Leistungsberechtigte von unterschiedlichen Ärztekammern bezieht. Sofern in der Satzung eine Mindestdauer an Beitragszeit als Voraussetzung für die Zuerkennung einer Leistung nach Abs. 1 oder 1a vorgesehen ist, sind in einer anderen Ärztekammer oder einem berufsständischen Versorgungswerk im Gebiet einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum geleistete Beitragszeiten zu berücksichtigen.“
+20. § 100 Abs. 1 lautet:
+„(1) Invaliditätsversorgung ist zu gewähren, wenn
+1.
+die/der Kammerangehörige oder eine ehemalige Kammerangehörige/ein ehemaliger Kammerangehöriger, die/der Beiträge zur Altersversorgung geleistet hat, die nicht an eine andere Ärztekammer überwiesen oder der/dem Kammerangehörigen rückerstattet worden sind (§ 115), in Folge körperlicher oder geistiger Gebrechen zur Ausübung des ärztlichen oder zahnärztlichen Berufes dauernd oder vorübergehend unfähig ist und
+2.
+noch kein Anspruch auf eine Altersversorgung (§ 99) besteht.
+Die Satzung kann festlegen, ab welchem Zeitraum der Berufsunfähigkeit eine vorübergehende Invaliditätsversorgung zu gewähren ist. Der Verwaltungsausschuss ist berechtigt, zur Feststellung der Voraussetzungen eine vertrauensärztliche Untersuchung anzuordnen. Für den Fall, dass Versorgungsleistungen aus verschiedenen Wohlfahrtsfonds gebühren, besteht keine Bindung an die Entscheidung des Verwaltungsausschusses eines anderen Wohlfahrtsfonds.“
+21. § 100 Abs. 3 lautet:
+„(3) Die näheren Voraussetzungen für den Bezug der Invaliditätsversorgung sind in der Satzung zu regeln. Die Satzung kann bei Zuerkennung einer Invaliditätsversorgung beitragsfreie Zurechnungen vorsehen. Die Satzung kann auch vorsehen, dass diese beitragsfreie Zurechnung bei einer Anspruchsberechtigung gegenüber mehreren Wohlfahrtsfonds in jenem Verhältnis gekürzt wird, das den Beitragszeiten beim jeweiligen Wohlfahrtsfonds im Verhältnis zu den gesamten Beitragszeiten bei allen Wohlfahrtsfonds entspricht.“
+22. Dem § 101 wird folgender Abs. 5 angefügt:
+„(5) Die Satzung kann vorsehen, dass die Kinderunterstützung bei einer Anspruchsberechtigung gegenüber mehreren Wohlfahrtsfonds in jenem Verhältnis gekürzt wird, das den Beitragszeiten beim jeweiligen Wohlfahrtsfonds im Verhältnis zu den gesamten Beitragszeiten bei allen Wohlfahrtsfonds entspricht.“
+23. Dem § 102 werden folgende Abs. 8 und 9 angefügt:
+„(8) Die Satzung kann bei Tod einer/eines Kammerangehörigen oder einer/eines ehemaligen Kammerangehörigen, die/der Beiträge zur Altersversorgung geleistet hat, die nicht an eine andere Ärztekammer überwiesen oder der/dem Kammerangehörigen rückerstattet worden sind (§ 115), beitragsfreie Zuschläge bei der Berechnung der Hinterbliebenenversorgung vorsehen.
+(9) Für die Witwe/den Witwer, die frühere Ehegattin/den früheren Ehegatten oder die frühere eingetragene Partnerin/den früher eingetragenen Partner einer/eines ehemaligen Kammerangehörigen, die/der Beiträge zur Altersversorgung geleistet hat, die nicht an eine andere Ärztekammer überwiesen oder der/dem Kammerangehörigen rückerstattet worden sind (§ 115), gelten die Abs. 1 bis 9. Besteht ein Anspruch auf Hinterbliebenenversorgung gegenüber mehreren Wohlfahrtsfonds, ist § 100 Abs. 4 anzuwenden.“
+24. Dem § 103 wird folgender Abs. 3 angefügt:
+„(3) Die Satzung kann vorsehen, dass die Waisenversorgung bei einer Anspruchsberechtigung gegenüber mehreren Wohlfahrtsfonds in jenem Verhältnis gekürzt wird, das den Beitragszeiten beim jeweiligen Wohlfahrtsfonds im Verhältnis zu den gesamten Beitragszeiten bei allen Wohlfahrtsfonds entspricht.“
+25. In § 104 Abs. 1 werden die Wortfolge „eines Kammerangehörigen oder eines Empfängers “ durch die Wort- und Zeichenfolge „einer/eines Kammerangehörigen, einer/eines ehemaligen Kammerangehörigen oder einer Empfängerin/eines Empfängers “ und die Wortfolge „Kammerangehörigen oder Empfängern “ durch die Wort- und Zeichenfolge „Kammerangehörigen, ehemaligen Kammerangehörigen oder Empfängerinnen/Empfängern “ ersetzt.
+26. In § 104 wird nach Abs. 1 folgender Abs. 1a eingefügt:
+„(1a) Der Leistungsanspruch nach einer/einem ehemaligen Kammerangehörigen entsteht nur dann, wenn diese/dieser nach dem 1. Juni 2029 (Stichtag) verstirbt und – soweit es sich um eine Empfängerin/einen Empfänger einer Alters- oder Invaliditätspension handelt – eine solche von mehreren Ärztekammern bezieht. Kein Leistungsanspruch entsteht bei Tod einer/eines ehemaligen Kammerangehörigen, wenn dieser/diesem wegen Streichung aus der Ärzteliste nach § 115 Beiträge rückerstattet wurden, selbst wenn die Beiträge für die Bestattungsbeihilfe und Hinterbliebenenunterstützung dabei außer Betracht blieben.“
+27. Dem § 104 Abs. 2 wird folgender Satz angefügt:
+„Die Satzung kann auch vorsehen, dass der Leistungsanspruch nach Verstorbenen, die Mitglieder in mehreren Wohlfahrtsfonds waren, ab dem 1. Juni 2029 (Stichtag) in jenem Verhältnis gekürzt wird, das der Beitragszeit beim jeweiligen Wohlfahrtsfonds im Verhältnis zur gesamten Zeit der Kammerangehörigkeit im Bundesgebiet entspricht.“
+28. In § 112 Abs. 3 wird die Wort und Zeichenfolge „Kammerangehörige, die“ durch die Wort- und Zeichenfolge „Kammerangehörige oder ehemalige Kammerangehörige, die“ ersetzt; folgender Satz wird angefügt:
+„Diese Nachzahlungsverpflichtung entfällt außerdem für jene Zeiträume, in denen die/der Kammerangehörige im Wohlfahrtsfonds einer anderen Ärztekammer beitragspflichtig war.“
+29. In § 112 Abs. 6 entfällt der letzte Satz.
+30. § 115 Abs. 1 und 2 lautet:
+„ § 115.
+(1) Verlegt eine Kammerangehörige/ein Kammerangehöriger vor dem 1. Juni 2029 (Stichtag) ihren/seinen Berufssitz (Dienstort) dauernd in den Bereich einer anderen Ärztekammer oder Landeszahnärztekammer, ist ein Betrag in der Höhe von mindestens 70 % der von ihr/ihm zum Wohlfahrtsfonds der bisher zuständigen Ärztekammer entrichteten Beiträge der nunmehr zuständigen Ärztekammer zu überweisen. Die für bestimmte Zwecke, insbesondere Bestattungsbeihilfe, Hinterbliebenenunterstützung und Krankenunterstützung, satzungsgemäß vorgesehenen Beitragsteile bleiben bei der Berechnung des Überweisungsbetrages außer Betracht. Bei Streichung einer/eines Kammerangehörigen aus der Ärzteliste (§ 59 Abs. 3) oder Zahnärzteliste (§ 45 Abs. 1 und 2 ZÄG sowie § 60 ZÄG) gebührt ihr/ihm unter Bedachtnahme auf die versicherungsmathematischen Erfordernisse der Rückersatz in Anwendung der vorstehenden Bestimmungen in Höhe von mindestens 50 % der von ihr/ihm zu den Wohlfahrtsfonds der bisher zuständigen Ärztekammern entrichteten Beiträge. Erfolgt die Streichung gemäß § 59 Abs. 1 Z 3 oder 6 oder gemäß §§ 43 und 44 ZÄG, gebührt dieser Rückersatz nach Ablauf von drei Jahren ab dem Verzicht oder der Einstellung der Berufsausübung, sofern nicht zwischenzeitlich eine neuerliche Eintragung in die Ärzteliste oder Zahnärzteliste erfolgt oder ein Anspruch auf Leistungen aus dem Wohlfahrtsfonds besteht.
+(2) Während der Zeit der Ausbildung einer/eines Kammerangehörigen zur Ärztin/zum Arzt für Allgemeinmedizin oder zur Fachärztin/zum Facharzt hat auch über den 1. Juni 2029 (Stichtag) hinaus keine Überweisung zu erfolgen. Die geleisteten Beiträge sind nach Eintragung in die Ärzteliste als Ärztin/Arzt für Allgemeinmedizin oder Fachärztin/Facharzt an die Ärztekammer zu überweisen, in deren Bereich die erstmalige Eintragung als Ärztin/Arzt für Allgemeinmedizin oder Fachärztin/Facharzt erfolgt. In diesem Fall erhöht sich der Überweisungsbetrag auf 100 %.“
+31. Der bisherige Text des § 186 erhält die Absatzbezeichnung „(1)“ ; folgende Abs. 2 bis 4 werden angefügt:
+„(2) Ferner hat die Österreichische Ärztekammer über jedes in Rechtskraft erwachsene Disziplinarerkenntnis, mit dem eine Disziplinarstrafe über eine Vertragsärztin/einen Vertragsarzt eines gesetzlichen Sozialversicherungsträgers oder einer Krankenfürsorgeanstalt verhängt wurde, den zuständigen Träger oder die zuständige Krankenfürsorgeanstalt zu informieren.
+(3) Die Verständigung gemäß Abs. 2 hat
+1.
+den/die Vorname(-n) und Zunamen, gegebenenfalls den Geburtsnamen,
+2.
+die Eintragungsnummer in der Ärzteliste,
+3.
+die verhängte Disziplinarstrafe sowie das Datum der Rechtskraft und
+4.
+den dem Erkenntnis zugrunde liegenden Sachverhalt in seinen wesentlichen Zügen, soweit dies zur Wahrnehmung der Aufgaben des zuständigen Trägers oder der zuständigen Krankenfürsorgeanstalt erforderlich ist,
+zu enthalten.
+(4) Der gesetzliche Sozialversicherungsträger oder die Krankenfürsorgeanstalt darf die nach Abs. 2 und 3 übermittelten personenbezogenen Daten ausschließlich zur Wahrnehmung seiner/ihrer gesetzlichen Aufgaben verarbeiten.“
+32. In § 199 Abs. 1 erster Satz werden die Wort- und Zeichenfolge „den §§ 2 Abs. 2 und 3 umschriebene Tätigkeit“ durch die Wort- und Zeichenfolge „§ 2 Abs. 2 und 3 umschriebene Tätigkeit oder eine nicht auf medizinisch-wissenschaftlichen Erkenntnissen begründete Tätigkeit“ und die Wort- und Zeichenfolge „3 630 Euro“ durch die Wort- und Zeichenfolge „5 080 Euro, im Wiederholungsfall 10 160 Euro“ ersetzt.
+33. In § 199 Abs. 2 wird die Wort- und Zeichenfolge „21 800 Euro“ durch die Wort- und Zeichenfolge „36 300 Euro, im Wiederholungsfall 72 600 Euro“ ersetzt.
+34. In § 199 Abs. 3 wird nach der Zeichenfolge „§ 53 Abs. 1 bis 3,“ die Zeichenfolge „§ 53a,“ eingefügt.
+35. In § 199 Abs. 3 und 4 wird jeweils die Wort- und Zeichenfolge „2 180 Euro“ durch die Wort- und Zeichenfolge „3 630 Euro, im Wiederholungsfall 7 260 Euro“ ersetzt.
+36. In § 199 Abs. 4 wird die Wort- und Zeichenfolge „Wer den Anordnungen zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind,“ durch die Wort- und Zeichenfolge „Wer behördlichen Anordnungen oder solchen einer auf Grundlage dieses Bundesgesetzes erlassenen Verordnung zuwiderhandelt“ ersetzt.
+37. Nach § 254c wird folgender § 254d samt Überschrift eingefügt:
+„Inkrafttretensbestimmung des Bundesgesetzes BGBl. I Nr. xxx/2027
+§ 254d.
+(1) § 27 Abs. 1 und 13, § 27a Abs. 2, § 27b Abs. 2, § 29 Abs. 1, § 30 Abs. 7, § 47a Abs. 3a, § 53 Abs. 2 und 3, § 53a samt Überschrift, § 56, § 96 Abs. 3, § 97 Abs. 1 Z 4, § 98 Abs. 2, 3, 5 und 6, § 100 Abs. 1 und 3, § 101 Abs. 5, § 102 Abs. 8 und 9, § 103 Abs. 1, § 104 Abs. 1, 1a und 2, § 112 Abs. 3, § 115 Abs. 1 und 2, § 186 sowie § 199 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2027 treten mit xxx in Kraft; gleichzeitig tritt § 53 Abs. 4 außer Kraft.
+(2) § 49 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/2027 tritt mit 1. Oktober 2028 in Kraft.“

@@ -1,0 +1,148 @@
+RIS Dokument BUNDESGESETZBLATT
+FÜR DIE REPUBLIK ÖSTERREICH
+Jahrgang 2026
+Ausgegeben am 18. Dezember 2026
+Teil II
+371. Verordnung:
+Kapazitätsberechnungsmethoden-Verordnung 2027
+371. Verordnung des Vorstands der E-Control über die Methode zur Berechnung der Netzanschlusskapazitäten (Kapazitätsberechnungsmethoden-Verordnung 2027 – KBM-V 2027)
+Aufgrund des § 99 Abs. 3 des Elektrizitätswirtschaftsgesetzes (ElWG), BGBl. I Nr. 91/2025, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 98/2026, wird verordnet:
+Regelungsgegenstand
+§ 1.
+In dieser Verordnung wird die Methode für die Berechnung und ein einheitliches Format für die Darstellung der verfügbaren, zulässigen, genutzten, freizuhaltenden und gebuchten Netzanschlusskapazitäten für Verbrauchs- und Energiespeicheranlagen sowie für Stromerzeugungsanlagen festgesetzt.
+Begriffsbestimmungen
+§ 2.
+(1) Im Sinne dieser Verordnung bezeichnet der Begriff
+1.
+„Ausnahmelast” die netzwirksame Leistung von Verbrauchsanlagen, die ausschließlich der Gefahrenabwehr, der Notfallvorsorge oder der Aufrechterhaltung der öffentlichen Sicherheit dienen, deren Betrieb auf seltene, nicht vorhersehbare Schadensfälle oder kurzzeitige Testläufe beschränkt ist und deren Leistungsinanspruchnahme daher bauart- oder betriebsbedingt nicht in der genutzten Kapazität repräsentiert ist;
+2.
+„Bezugskapazität” die Netzanschlusskapazität zur Netznutzung für Lastflüsse von der höheren in die niedrigere Spannungsebene des jeweiligen Umspannwerkes;
+3.
+„Dauerlinie” die absteigend sortierten, innerhalb der dem Betrachtungszeitpunkt vorangegangenen zwölf Kalendermonate (Zwölfmonatszeitraum) an einem Umspannwerk unter normalen Betriebszuständen messtechnisch erfassten Wirkleistungswerte, wobei Lastflüsse von der niedrigeren in die höhere Spannungsebene mit einem negativen Vorzeichen und Lastflüsse von der höheren in die niedrigere Spannungsebene mit einem positiven Vorzeichen versehen sind. Die zeitliche Auflösung der Messwerte hat zumindest 15 Minuten zu betragen;
+4.
+„Einschränkbarkeit” eine Kennzahl für das auf jährlicher Basis vertraglich vereinbarte maximale Ausmaß der Einschränkung eines systemdienlichen Speichers durch den Netzbetreiber gemäß Systemnutzungsentgelte-Grundsatzverordnung (SNE-G-V), BGBl. II Nr. 299/2026; die Einschränkbarkeit entspricht bei symmetrisch vereinbarter netzwirksamer Leistung der Summe der Einschränkungen innerhalb eines Kalenderjahres, welche je Monat auf stündlicher Basis als Prozentwert der netzwirksamen Leistung festgelegt werden, dividiert durch die zweifache Gesamtzahl der Stunden des Kalenderjahres;
+5.
+„Einspeisekapazität” die Netzanschlusskapazität zur Netznutzung für Lastflüsse von der niedrigeren in die höhere Spannungsebene des jeweiligen Umspannwerkes;
+6.
+„freizuhaltende Einspeise- bzw. Bezugskapazität”, für neue Netzanschlüsse nicht verfügbare Netzanschlusskapazität des jeweiligen Umspannwerkes, welche aus der netzwirksamen Leistung von Netzbenutzern mit bestehendem Netzzugang zu ermitteln ist, wenn diese ihren Netzzugang im Betrachtungszeitraum nicht genutzt haben;
+7.
+„gebuchte Kapazität“ die Summe der durch Anzahlung reservierten sowie vertraglich vereinbarten Netzanschlusskapazitäten (netzwirksame Leistung multipliziert mit einem Gleichzeitigkeitsfaktor) zum Erhebungszeitpunkt, bezogen auf den betroffenen Netzbereich;
+8.
+„gebuchte Kapazität systemdienlicher Speicher” die Summe der durch Anzahlung reservierten sowie vertraglich vereinbarten Netzanschlusskapazitäten systemdienlicher Speicher je Umspannwerk;
+9.
+„genutzte Einspeiseflexibilität bzw. Bezugsflexibilität” die vom Netzbetreiber im Rahmen der Instrumente gemäß § 20 Verteilernetzentwicklungsplanverordnung (VNEP-V), BGBl. II Nr. 156/2026, veranlasste Wirkleistungsänderung oder -beschränkung, um welche die genutzte Einspeise- bzw. Bezugskapazität im jeweiligen Messintervall effektiv vermindert wurde;
+10.
+„genutzte Einspeise- bzw. Bezugskapazität“ die messtechnisch erfassten Wirkleistungswerte bei definierten Perzentilen der Dauerlinie des jeweiligen Umspannwerkes;
+11.
+„systemdienliche Speicher” Energiespeicheranlagen im Sinne von § 24 SNE-G-V;
+12.
+„systemdienliche Stromerzeugungsanlage” eine Stromerzeugungsanlage mit einer Engpassleistung von zumindest 1 MW, welche Netzanschlusskapazitäten eines Umspannwerks nutzt, dessen verfügbare Einspeisekapazität größer oder gleich der zulässigen Einspeisekapazität ist;
+13.
+„verfügbare Einspeiseflexibilität bzw. Bezugsflexibilität” jene Wirkleistungsänderung an einem Umspannwerk der Netzebene 4, die durch den Netzbetreiber mittels Anwendung der Instrumente gemäß § 20 VNEP-V effektiv erfolgen kann und um welche der jeweilige Lastfluss zu Zeiten hoher Netzauslastung gesichert vermindert werden kann;
+14.
+„verfügbare Einspeise- bzw. Bezugskapazität“ die Summe der netzwirksamen Leistung differenziert nach Einspeise- und Entnahmerichtung für Stromerzeugungs-, Verbrauchs- und Energiespeicheranlagen, die zum Erhebungszeitpunkt unter normalen Betriebszuständen zusätzlich zum Bestand an das dem Umspannwerk nachgelagerte Netz sowie an der Sammelschiene des Umspannwerks angeschlossen werden kann;
+15.
+„vorübergehend ungenutzte Einspeise- bzw. Bezugskapazität” die netzwirksame Leistung von Netzbenutzern auf den Netzebenen 4 bis 7, die während des gesamten für die Ermittlung der Dauerlinie des jeweiligen Umspannwerkes relevanten Zeitraums aufgrund besonderer Umstände wie Anlagenrevisionen oder Bautätigkeiten im Wesentlichen ungenutzt verbleibt;
+16.
+„zulässige Einspeise- bzw. Bezugskapazität“ die Übertragungsleistungen von Netzanlagen bzw. energietechnischen Einrichtungen unter normalen Betriebszuständen zum Erhebungszeitpunkt.
+(2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 6 ElWG sowie § 2 SNE-G-V.
+Berechnungsmethode der verfügbaren Netzanschlusskapazität auf Netzebene 4
+§ 3.
+(1) Zur Bestimmung der verfügbaren Einspeisekapazitäten (in MW) je Umspannwerk der Netzebene 4 (unterspannungsseitig) sind von der zulässigen Einspeisekapazität die genutzte Einspeisekapazität, die gebuchte Einspeisekapazität, die freizuhaltende Einspeisekapazität sowie die genutzte Einspeiseflexibilität abzuziehen und die verfügbare Einspeiseflexibilität zu addieren.
+(2) Zur Bestimmung der verfügbaren Bezugskapazitäten (in MW) je Umspannwerk der Netzebene 4 (unterspannungsseitig) sind von der zulässigen Bezugskapazität die genutzte Bezugskapazität, die gebuchte Bezugskapazität, die freizuhaltende Bezugskapazität sowie die genutzte Bezugsflexibilität abzuziehen und die verfügbare Bezugsflexibilität zu addieren.
+Bestimmung der zulässigen Kapazität auf Netzebene 4
+§ 4.
+(1) Die zulässige Kapazität (in MW) entspricht der Summe der Bemessungsscheinleistungen (in MVA) der Umspanner der Netzebene 4 des jeweiligen Umspannwerks zum Erhebungszeitpunkt.
+(2) Weicht die unterspannungsseitige Betriebsspannung nachweislich dauerhaft um mehr als 10% von der Bemessungsspannung eines Umspanners der Netzebene 4 ab, ist für die Ermittlung der zulässigen Kapazität des Umspanners in Abweichung zu Abs. 1 die folgende Berechnungsformel anzuwenden:
+(3) Für Umspannwerke auf Netzebene 4, die der Versorgung von Endverbrauchern des öffentlichen Netzes dienen, ist, sofern dies nach den elektrizitätsrechtlichen Bestimmungen vorgeschrieben ist, in der Festlegung der zulässigen Kapazität kapazitätsmindernd zu berücksichtigen, dass Netzbetreiber bei Ausfall eines Umspanners der Netzebene 4 unter normalen Betriebszuständen in der Lage sein müssen, die Versorgung von Endverbrauchern aufrecht zu erhalten, ohne betriebliche Sicherheitsgrenzwerte zu überschreiten. Diese Aufrechterhaltung der Versorgung von Endverbrauchern kann ebenfalls durch zumutbare Maßnahmen, wie Umschaltungen in Ringnetzen, gewährleistet sein. Stromerzeugungsanlagen, deren Wirkleistung bei Ausfall eines Umspanners der Netzebene 4 direkt begrenzt werden kann, sind diesbezüglich nicht zu berücksichtigen.
+(4) Wirken andere Betriebsmittel als der Umspanner, wie insbesondere Stromwandler oder Sammelschienen, im Umspannwerk auf Netzebene 4 nachweislich kapazitätsbeschränkend, ist dies bei der Festlegung der zulässigen Kapazität kapazitätsmindernd zu berücksichtigen.
+(5) Nachweisbare dauerhafte technische oder vertragliche Kapazitätsbeschränkungen überlagerter Netzebenen sind bei der Festlegung der zulässigen Kapazität kapazitätsmindernd zu berücksichtigen, solange das limitierende Netzelement, wie insbesondere im Falle einer Stichleitung, direkt einem Umspannwerk der Netzebene 4 zugeordnet werden kann. Etwaige technische oder vertragliche Kapazitätsbeschränkungen überlagerter Netzebenen, die sich auf mehrere Umspannwerke der Netzebene 4 auswirken, sind in der Festlegung der zulässigen Kapazität nicht zu berücksichtigen, sind jedoch mit einer Angabe der verfügbaren Kapazität des limitierenden Netzelements kenntlich zu machen. Die verfügbare Kapazität des technisch oder vertraglich limitierenden Netzelements ist dabei, soweit möglich, analog zu jener für Umspannwerke der Netzebene 4 gemäß § 3 zu ermitteln, wobei im Fall einer vertraglichen Kapazitätsbeschränkung die vertraglich vereinbarte Leistung als zulässige Kapazität heranzuziehen ist. Die Vernachlässigung der freizuhaltenden Kapazität, der genutzten Flexibilität und der verfügbaren Flexibilität ist dabei zulässig.
+Bestimmung der genutzten Kapazität auf Netzebene 4
+§ 5.
+(1) Die Ermittlung der genutzten Kapazitäten (in MW) hat quartalsweise für jedes Umspannwerk auf Netzebene 4 auf Basis der aktuellsten Dauerlinie des Umspannwerkes zu erfolgen. Wirkleistungsmesswerte, die während Sonderschaltzuständen und Umschaltvorgängen erfasst wurden, sind auszunehmen.
+(2) Sollten am betrachteten Umspannwerk mittelbar oder unmittelbar systemdienliche Speicher angeschlossen sein, sind vor der Bestimmung der relevanten Perzentile gemäß Abs. 4 von den Wirkleistungsmesswerten am Umspannwerk die Wirkleistungsmesswerte der Entnahme und Einspeisung der jeweiligen systemdienlichen Speicher zum jeweiligen Zeitpunkt zum Abzug zu bringen. Wirkleistungsmesswerte der Einspeisung sind dabei mit negativem Vorzeichen und Wirkleistungsmesswerte der Entnahme mit positivem Vorzeichen zu versehen.
+(3) Sollten mehr als 5% aller Wirkleistungsmesswerte der Dauerlinie während Sonderschaltzuständen oder Umschaltvorgängen erfasst worden sein oder sollte die aktuellste Dauerlinie nicht in ausreichender Qualität zur Verfügung stehen oder aus anderen Gründen nicht aussagekräftig sein, ist die zeitweilige (vorübergehende) Verwendung eines alternativen Zwölfmonatszeitraums innerhalb der vorangegangenen drei Kalenderjahre zulässig.
+(4) Die genutzte Bezugskapazität entspricht dem Wirkleistungsmesswert am 0,5-ten Perzentil der Dauerlinie. Die genutzte Einspeisekapazität entspricht dem Wirkleistungsmesswert am 99,5-ten Perzentil der Dauerlinie mit umgekehrtem Vorzeichen.
+(5) Sollte eine Bestimmung der genutzten Kapazitäten auf Basis einer Dauerlinie nicht möglich sein, können die genutzten Kapazitäten mit Lastflussberechnungen bestimmt werden. Die Methodik einer solchen Lastflussberechnung hat typische, nach Anlagentypen differenzierte Einspeise- und Bezugsprofile oder angemessene Gleichzeitigkeitsfaktoren zu berücksichtigen.
+Bestimmung der gebuchten Kapazität
+§ 6.
+(1) Die gebuchten Kapazitäten der Umspannwerke der Netzebene 4 werden aus den durch Anzahlung auf das (voraussichtliche) Netzanschlussentgelt reservierten Netzanschlusskapazitäten (netzwirksame Leistung gemäß § 99 Abs. 2 ElWG) bzw. den insbesondere im Vertrag über Netzanschluss und Netzzugang vereinbarten netzwirksamen Leistungen aller Stromerzeugungs-, Verbrauchs- und Energiespeicheranlagen, welche während des für die Bestimmung der genutzten Kapazität gemäß § 5 maßgeblichen Zwölfmonatszeitraums noch nicht in Betrieb waren, differenziert nach Einspeise- und Entnahmerichtung ermittelt. Die netzwirksamen Leistungen systemdienlicher Speicher werden dabei nicht berücksichtigt.
+(2) Zur Ermittlung der gebuchten Kapazitäten je Umspannwerk der Netzebene 4 werden zumindest quartalsweise sämtliche reservierten netzwirksamen Leistungen des jeweiligen Umspannwerks gemäß Abs. 1 unter Berücksichtigung des jeweiligen Gleichzeitigkeitsfaktors gemäß § 10 summiert.
+(3) Bei Erweiterungen von einspeisenden Anlagen auf den Netzebenen 4 bis 6 sind die allenfalls vom Netzbenutzer zusätzlich beanspruchte netzwirksame Leistung sowie die allenfalls aus einem erhöhten Gleichzeitigkeitsfaktor resultierende zusätzliche Leistung als gebuchte Kapazität zu berücksichtigen. Bei Erweiterungen von einspeisenden Anlagen auf Netzebene 7 erfolgt eine Berücksichtigung nur im Fall einer zusätzlich beanspruchten netzwirksamen Leistung.
+Bestimmung der freizuhaltenden Kapazität
+§ 7.
+(1) Die Bestimmung der freizuhaltenden Bezugskapazität (in MW) je Umspannwerk der Netzebene 4 hat quartalsweise zu erfolgen. Dazu sind Ausnahmelasten und vorübergehend ungenutzte Bezugskapazitäten unter Berücksichtigung angemessener Gleichzeitigkeitsfaktoren zu addieren.
+(2) Die Bestimmung der freizuhaltenden Einspeisekapazität (in MW) je Umspannwerk der Netzebene 4 hat quartalsweise zu erfolgen. Dazu sind vorübergehend ungenutzte Einspeisekapazitäten unter Berücksichtigung angemessener Gleichzeitigkeitsfaktoren zu addieren.
+(3) Die Berücksichtigung der netzwirksamen Leistung eines Netzbenutzers als vorübergehend ungenutzte Kapazität ist nur dann zulässig, wenn der Netzbetreiber Kenntnis über die besonderen Umstände und die voraussichtliche Dauer der Nichtinanspruchnahme der netzwirksamen Leistung hat.
+Bestimmung der genutzten Flexibilität
+§ 8.
+(1) Die Bestimmung der genutzten Flexibilität hat quartalsweise zu erfolgen. Dazu sind alle Instrumente gemäß § 20 VNEP-V, mit denen der Netzbetreiber in dem für die Bestimmung der genutzten Kapazität gemäß § 5 relevanten Messintervall die Wirkleistung am Umspannwerk beeinflusst hat, zu berücksichtigen. Für die Auswirkungen von Leistungsbeschränkungen, insbesondere durch Spitzenkappung gemäß § 101 ElWG und Einschränkungen von Netzbenutzern mit unterbrechbarer oder regelbarer Leistung gemäß § 128 Abs. 4 ElWG, sind Schätzungen zulässig. Bei angeordneten Leistungsänderungen, insbesondere bei gemäß § 139 ElWG beschafften Flexibilitätsleistungen, kann die tatsächlich erzielte Reduktion des Lastflusses am Umspannwerk mit angemessenen Abschlagsfaktoren auf die angeordnete Wirkleistungsänderung abgeschätzt werden.
+(2) Bei Anwendung einer Lastflussberechnung gemäß § 5 Abs. 5 ist die genutzte Flexibilität aus den der Lastflussberechnung zugrundeliegenden Modellannahmen zu ermitteln.
+Bestimmung der verfügbaren Flexibilität
+§ 9.
+(1) Die Bestimmung der verfügbaren Flexibilität hat quartalsweise zu erfolgen. Dazu sind alle Instrumente gemäß § 20 VNEP-V zu berücksichtigen, soweit die damit erzielbare Wirkleistungsänderung vertraglich oder technisch gesichert ist. Allfälligen Unsicherheiten bezüglich der Verfügbarkeit von Flexibilität und der mit diesen Instrumenten tatsächlich erzielbaren Wirkleistungsreduktionen am Umspannwerk kann mit angemessenen Abschlagsfaktoren auf die theoretisch zur Verfügung stehende Flexibilität Rechnung getragen werden. Bezüglich der Auswirkungen von Leistungsbeschränkungen gelten die Bestimmungen gemäß § 8 Abs. 1 sinngemäß.
+(2) Die Abschlagsfaktoren gemäß Abs. 1 und § 8 Abs. 1 sind der Regulierungsbehörde auf Aufforderung darzulegen und zu begründen.
+Gleichzeitigkeitsfaktoren
+§ 10.
+(1) Die verfügbaren Einspeisekapazitäten für Stromerzeugungs- und Energiespeicheranlagen sind unter Bekanntgabe der für die jeweilige Technologie bzw. den jeweiligen Anlagetypen anzusetzenden Gleichzeitigkeitsfaktoren auszuweisen, die gemäß § 6 Abs. 2 zur Umrechnung der jeweiligen netzwirksamen Leistung in gebuchte Kapazität heranzuziehen sind. Die Gleichzeitigkeitsfaktoren für Kapazitäten in Einspeiserichtung betragen:
+1.
+Photovoltaik: 0,88;
+2.
+Windkraft: 0,95;
+3.
+Laufwasserkraftwerke: 1;
+4.
+Pump-Speicherkraftwerke: 1;
+5.
+Sonstige elektrische Energiespeicher sowie erneuerbare Hybridanlagen: 1;
+6.
+Thermische Kraftwerke: 1;
+7.
+Alle übrigen Anlagen: 1.
+(2) Die verfügbaren Bezugskapazitäten für Verbrauchs- und Energiespeicheranlagen sind unter Bekanntgabe der nach Technologien bzw. Netzebenen differenzierten Gleichzeitigkeitsfaktoren auszuweisen. Die Gleichzeitigkeitsfaktoren für Kapazitäten in Entnahmerichtung betragen:
+1.
+Pumpspeicherkraftwerke: 1;
+2.
+Sonstige elektrische Energiespeicher sowie erneuerbare Hybridanlagen: 1;
+3.
+Verbrauchsanlagen mit oder ohne Eigenerzeugung sowie mit oder ohne elektrische Energiespeicher auf den Netzebenen 4 bis 5: 1;
+4.
+Verbrauchsanlagen mit oder ohne Eigenerzeugung sowie mit oder ohne elektrische Energiespeicher auf der Netzebene 6: 0,8;
+5.
+Verbrauchsanlagen mit oder ohne Eigenerzeugung sowie mit oder ohne elektrische Energiespeicher auf der Netzebene 7: 0,15.
+Netzanschlusskapazitäten für systemdienliche Speicher
+§ 11.
+(1) Für Umspannwerke der Netzebene 4, welche die Kriterien gemäß § 24 Abs. 1 Z 2 SNE-G-V erfüllen, hat die Ermittlung der Netzanschlusskapazitäten für systemdienliche Speicher sowie die Festlegung der maximalen Einschränkung als Prozentwert der netzwirksamen Leistung auf stündlicher Basis, differenziert nach Monaten, zu erfolgen. Netzanschlusskapazitäten für systemdienliche Speicher sind in Einspeise- und Entnahmerichtung symmetrisch zu ermitteln; die Netzanschlusskapazität hat in Einspeise- und Entnahmerichtung ident zu sein.
+(2) Die Vereinbarung von Netzanschlusskapazität kann auf Wunsch des Speicherbetreibers asymmetrisch für die Entnahme- und Einspeiserichtung erfolgen. Als gebuchte Netzanschlusskapazität für systemdienliche Speicher gilt in diesem Fall die höhere der beiden vereinbarten netzwirksamen Leistungen.
+(3) Für Umspannwerke gemäß Abs. 1 mit einer Windkraft-Verhältnisleistung von mehr als 0,85 MW pro MVA sind die Netzanschlusskapazitäten für systemdienliche Speicher mit der genutzten Einspeisekapazität gemäß § 5 Abs. 4 begrenzt. Die Einschränkbarkeit beträgt 100%; das Ausmaß der Einschränkung ist für diese Netzanschlusskapazitäten in beide Energierichtungen zeitlich und der Höhe nach unbegrenzt.
+(4) Für Umspannwerke gemäß Abs. 1 mit einer Photovoltaik-Verhältnisleistung von mehr als 0,3 MW pro MVA, auf welche Abs. 3 keine Anwendung findet, sind die Netzanschlusskapazitäten und das Ausmaß der Einschränkungen vom Netzbetreiber dergestalt festzulegen, dass die Einschränkbarkeit bei symmetrischer Vereinbarung zwischen 25% und 35% liegt und die bestehenden Netzkapazitäten maximal genutzt werden, jedoch der Betrieb des Speichers unter Zugrundelegung der Einschränkbarkeit und eines um die Lastflüsse aller systemdienlichen Speicher bereinigten Jahreslastgangs des Umspannwerkes zu keiner Erhöhung der genutzten Einspeise- oder Bezugskapazität führt. Bei asymmetrischer Vereinbarung von Netzanschlusskapazität bleibt die nicht einschränkbare Leistung, sofern sie geringer ist als die vereinbarte netzwirksame Leistung, gegenüber einer symmetrischen Vereinbarung unverändert.
+(5) Für die erstmalige Festlegung gemäß Abs. 4 ist der gemessene Lastgang des Kalenderjahres 2025 heranzuziehen. Eine Aktualisierung erfolgt in geraden Kalenderjahren, wobei jeweils die Daten des unmittelbar vorangegangenen Kalenderjahres herangezogen werden. Sollte der jeweilige Lastgang nicht in ausreichender Qualität zur Verfügung stehen oder sollte er für den Zweck der Ermittlung zulässiger Betriebsbereiche für systemdienliche Speicher ungeeignet sein, ist die Verwendung eines mithilfe eines Netzmodells erstellten Lastgangs zulässig.
+Netzanschlusskapazitäten für systemdienliche Stromerzeugungsanlagen
+§ 12.
+(1) Die Netzanschlusskapazität für systemdienliche Stromerzeugungsanlagen im Sinne des § 18 Abs. 7 SNE-G-V entspricht der verfügbaren Einspeisekapazität eines Umspannwerkes der Netzebene 4, sofern die verfügbare Einspeisekapazität größer oder gleich der zulässigen Einspeisekapazität ist. Andernfalls ist die Netzanschlusskapazität für systemdienliche Stromerzeugungsanlagen null.
+(2) Bei etwaigen technischen oder vertraglichen Kapazitätsbeschränkungen in den überlagerten Netzebenen eines Umspannwerks gemäß Abs. 1 kann die Netzanschlusskapazität für systemdienliche Stromerzeugungsanlagen auf die verfügbare Einspeisekapazität des limitierenden Netzelements reduziert werden. Für die Ermittlung der verfügbaren Einspeisekapazität des limitierenden Netzelements gelten die Bestimmungen gemäß § 4 Abs. 5 sinngemäß.
+Ausweisung und Veröffentlichung der Netzanschlusskapazitäten auf Netzebene 4
+§ 13.
+(1) Netzbetreiber haben die verfügbaren, zulässigen, genutzten, freizuhaltenden und gebuchten Einspeise- und Bezugskapazitäten sowie die genutzten und verfügbaren Einspeise- und Bezugsflexibilitäten zumindest quartalsweise und mit Angabe des Aktualisierungszeitpunktes und des zugrundeliegenden Zwölfmonatszeitraums zu veröffentlichen, wobei eine tagesaktuelle Aktualisierung der gebuchten und verfügbaren Kapazitäten anzustreben ist.
+(2) Netzbetreiber haben darüber hinaus die Zusammensetzung der genutzten und verfügbaren Einspeise- und Bezugsflexibilitäten nach Instrumenten gemäß § 20 Z 1 bis 6 VNEP-V darzulegen.
+(3) Sollten zulässige Einspeise- oder Bezugskapazitäten aufgrund dauerhafter Kapazitätsbeschränkungen überlagerter Netzebenen gemäß § 4 Abs. 5 reduziert werden, so sind die verfügbaren Kapazitäten sowohl mit als auch ohne Berücksichtigung dieser Kapazitätsbeschränkungen auszuweisen und die für die Beschränkung maßgeblichen Netzelemente sind zu benennen. Kapazitätsbeschränkungen überlagerter Netzebenen, die sich auf mehrere Umspannwerke der Netzebene 4 auswirken und gemäß § 4 Abs. 5 zweiter Satz nicht kapazitätsmindernd berücksichtigt werden, sind bei jedem betroffenen Umspannwerk unter Benennung des limitierenden Netzelements und unter Angabe der verfügbaren Kapazität auszuweisen.
+(4) Wurden für die Ermittlung der Dauerlinie eines Umspannwerkes gemäß § 5 Wirkleistungsmesswerte eines alternativen Zwölfmonatszeitraums verwendet oder wurde die genutzte Kapazität mittels einer Lastflussberechnung gemäß § 5 Abs. 5 ermittelt, ist die jeweilige Ermittlungsmethode bei den Angaben gemäß Abs. 1 zu vermerken, der Grund zu benennen und die angewendete Methode der Regulierungsbehörde auf Nachfrage transparent darzulegen.
+Ausweisung und Veröffentlichung der Informationen zu systemdienlichem Betrieb
+§ 14.
+(1) Netzbetreiber haben Umspannwerke der Netzebene 4, welche die Kriterien gemäß § 24 Abs. 1 Z 2 SNE-G-V erfüllen, als geeignete Standorte für den systemdienlichen Betrieb von Speichern auszuweisen. Für diese Umspannwerke haben Netzbetreiber die Netzanschlusskapazitäten für systemdienliche Speicher gemäß § 11, die Einschränkbarkeit, das jeweilige maximale Ausmaß der Einschränkung gemäß § 26 Abs. 1 SNE-G-V in Einspeise- und Entnahmerichtung sowie die zugrundeliegende Dauerlinie zu veröffentlichen.
+(2) Netzbetreiber haben die gebuchte Kapazität systemdienlicher Speicher je Umspannwerk sowie die Differenz zwischen der Netzanschlusskapazität für systemdienliche Speicher und der gebuchten Kapazität systemdienlicher Speicher unter Berücksichtigung der Bestimmungen gemäß § 26 Abs. 4 und 5 SNE-G-V laufend zu aktualisieren. Im Fall einer asymmetrischen Inanspruchnahme von Netzanschlusskapazität gemäß § 11 Abs. 2 gilt die höhere der beiden netzwirksamen Leistungen als gebuchte Kapazität des systemdienlichen Speichers.
+(3) Netzbetreiber haben Umspannwerke mit einer Netzanschlusskapazität für systemdienliche Stromerzeugungsanlagen größer null in der Veröffentlichung gemäß § 13 als für den systemdienlichen Betrieb von Stromerzeugungsanlagen geeignet auszuweisen bzw. entsprechend zu kennzeichnen. Sollte für ein Umspannwerk § 12 Abs. 2 zur Anwendung kommen, sind die für die Reduktion maßgebliche Netzebene sowie das limitierende Netzelement oder die limitierende vertragliche Beschränkung zu benennen.
+(4) Wurde für die Ermittlung der Netzanschlusskapazitäten und der Einschränkungen für systemdienliche Speicher gemäß § 11 Abs. 5 ein modellbasierter Lastgang herangezogen, ist dies bei den Angaben gemäß Abs. 1 zu vermerken, der Grund zu benennen und die angewendete Methode der Regulierungsbehörde auf Nachfrage transparent darzulegen. Sollten die Voraussetzungen für die Verwendung eines modellbasierten Lastgangs gemäß § 11 Abs. 5 nach Ansicht der Regulierungsbehörde nicht gegeben sein, ist die Regulierungsbehörde berechtigt, die Verwendung des gemessenen Lastgangs anzuordnen.
+Regelungen zur Darstellung der verfügbaren Kapazität auf Netzebene 6
+§ 15.
+Die Verteilernetzbetreiber haben der Regulierungsbehörde bis 1. September 2027 einen abgestimmten Vorschlag zur Berechnung und Darstellung der zulässigen, verfügbaren und gebuchten Netzanschlusskapazitäten für Stromerzeugungs-, Verbrauchs- und Energiespeicheranlagen je Transformatorstation (Netzebene 6) zu unterbreiten.
+Veröffentlichung
+§ 16.
+(1) Die Veröffentlichung hat auf der Unternehmenswebseite des jeweiligen Netzbetreibers und auf der gemeinsamen Internetplattform gemäß § 117 ElWG zu erfolgen.
+(2) Die Netzbetreiber haben der Regulierungsbehörde die erstmalige Veröffentlichung anzuzeigen.
+Inkrafttreten und Übergangsbestimmungen
+§ 17.
+(1) Diese Verordnung tritt, soweit Abs. 2 oder 3 nichts anderes bestimmen, mit 1. April 2027 in Kraft. Gleichzeitig tritt die Kapazitätsberechnungsmethoden-Verordnung 2022 (KBM-V 2022), BGBl. II Nr. 350/2022, außer Kraft.
+(2) Die Berechnung und Ausweisung der Netzanschlusskapazitäten für systemdienliche Speicher und systemdienliche Stromerzeugungsanlagen hat ab 1. Jänner 2027 nach den Bestimmungen dieser Verordnung zu erfolgen. Die Informationen gemäß § 14 sind erstmalig bis 1. März 2027 zu veröffentlichen und danach auf Aufforderung der Behörde oder unmittelbar nach Veröffentlichung eines Netzentwicklungsplans gemäß § 118 ElWG zu aktualisieren.
+(3) Die Ausweisung der genutzten und der verfügbaren Einspeise- und Bezugsflexibilität im Sinne des § 13 sowie deren Berücksichtigung bei der Berechnung der verfügbaren Kapazität gemäß § 3 hat ab 1. Jänner 2028 zu erfolgen.
+Haber Strebl

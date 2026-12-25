@@ -1,0 +1,431 @@
+{
+ "erzeugt": "2026-12-18T05:30:01+01:00",
+ "fenster": "EinerWoche",
+ "quellen": {
+  "Bundesrecht/BgblAuth": {
+   "neu": 5,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/Begut": {
+   "neu": 1,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/RegV": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Justiz": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vfgh": {
+   "neu": 2,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vwgh": {
+   "neu": 10,
+   "abgeschnitten": false
+  },
+  "Judikatur/Lvwg": {
+   "neu": 2,
+   "abgeschnitten": false
+  }
+ },
+ "fehler": [],
+ "dokumente": [
+  {
+   "id": "BGBLA_2026_II_370",
+   "app": "BgblAuth",
+   "Kurztitel": "Änderung der Austro Control-Gebührenverordnung",
+   "Titel": "Verordnung des Bundesministers für Innovation, Mobilität und Infrastruktur, mit der die Austro Control-Gebührenverordnung geändert wird",
+   "Ausgabedatum": "2026-12-17",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_370/BGBLA_2026_II_370.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_370",
+   "text_datei": "voll/2026-12-18/BGBLA_2026_II_370.txt",
+   "zeichen": 58514,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 17. Dezember 2026\nTeil II\n370. Verordnung:\nÄnderung der Austro Control-Gebührenverordnung\n370. Verordnung des Bundesministers für Innovation, Mobilität und Infrastruktur, mit der die Austro Control-Gebührenverordnung geändert wird\nAuf Grund des § 6 Abs. 2 und 3 des Bundesgesetzes über die Austro Control Gesellschaft mit beschränkter Haftung, BGBl. Nr. 898/1993, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 37/2018 und die Bundesministeriengesetz-Novelle 2025, BGBl. I Nr. 10/2025, wird im Einvernehmen mit dem Bundesminister für Finanzen verordnet:\nDie Austro Control-Gebührenverordnung (ACGV), BGBl. Nr. 2/1994, zuletzt geändert durch die Verordnung BGBl. II Nr. 65/2026, wird wie folgt geändert:\n1. Dem § 6 wird folgender Abs. 21 angefügt:\n„(21) Der II. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 370/2026 tritt mit 15. Jänner 2027 in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind die Gebühren in der Fassung vor der Verordnung BGBl. II Nr. 370/2026 anzuwenden.“\n2. Der II. Abschnitt samt Überschrift lautet:\n„II. Abschnitt\nGebühr in Euro\nI. Ziviles Luftfahrtpersonal (inklusive Flugmedizin)\n1.\nErteilung von Lizenzen und Berechtigungen (inklusive der gleichzeitig einzutragenden Klassen- und Musterberechtigungen und IR) / erstmalige Autorisierung\na)\nPPL gemäß Zivilluftfahrt-Personalverordnung 2006 – ZLPV 2006, BGBl. II Nr. 205/2006, in der jeweils geltenden Fassung\n [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_369",
+   "app": "BgblAuth",
+   "Kurztitel": "Registerforschungsverordnung BMF",
+   "Titel": "Verordnung der Bundesministerin für Frauen, Wissenschaft und Forschung zur Registerforschung im Wirkungsbereich des Bundesministeriums für Finanzen (Registerforschungsverordnung BMF – RFV BMF)",
+   "Ausgabedatum": "2026-12-17",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_369/BGBLA_2026_II_369.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_369",
+   "text_datei": "voll/2026-12-18/BGBLA_2026_II_369.txt",
+   "zeichen": 2354,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 17. Dezember 2026\nTeil II\n369. Verordnung:\nRegisterforschungsverordnung BMF\n369. Verordnung der Bundesministerin für Frauen, Wissenschaft und Forschung zur Registerforschung im Wirkungsbereich des Bundesministeriums für Finanzen (Registerforschungsverordnung BMF – RFV BMF)\nAuf Grund des § 38b des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 52/2023, wird im Einvernehmen mit dem Bundesminister für Finanzen verordnet:\nGeltungsbereich\n§ 1.\nGegenstand dieser Verordnung ist die Festlegung\n1.\nder bundesgesetzlich vorgesehenen Register, zu denen die Gewährung des Zugangs gemäß § 2d Abs. 2 Z 3 des Forschungsorganisationsgesetzes – FOG, BGBl. Nr. 341/1981, in der geltenden Fassung, den Zielsetzungen des Art. 23 Abs. 1 Buchstabe a bis j der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35, nicht zuwiderläuft („registerforschungstaugliche Register“) sowie\n2.\ndes für die Gewährung des Zugangs gemäß § 2d Abs. 2 Z 3 FOG anfallenden Kostenersatzes.\nRegisterforschungstaugliche Register\n§ 2.\nDie registerforschungstauglichen Register sind in der Anlage angeführt.\nKosten\n§ 3.\nFür die Gewährung des Zugangs gemäß § 2d Abs. 2 Z 3 FO [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_368",
+   "app": "BgblAuth",
+   "Kurztitel": "Forschungs- und Demonstrationsprojekte-Ausnahmeverordnung",
+   "Titel": "Verordnung der Regulierungskommission der E-Control über Ausnahmen von Systemnutzungsentgelten für Forschungs- und Demonstrationsprojekte (Forschungs- und Demonstrationsprojekte-Ausnahmeverordnung – FDA-V)",
+   "Ausgabedatum": "2026-12-17",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_368/BGBLA_2026_II_368.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_368",
+   "text_datei": "voll/2026-12-18/BGBLA_2026_II_368.txt",
+   "zeichen": 6006,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 17. Dezember 2026\nTeil II\n368. Verordnung:\nForschungs- und Demonstrationsprojekte-Ausnahmeverordnung\n368. Verordnung der Regulierungskommission der E-Control über Ausnahmen von Systemnutzungsentgelten für Forschungs- und Demonstrationsprojekte (Forschungs- und Demonstrationsprojekte-Ausnahmeverordnung – FDA-V)\nAufgrund des § 133 Abs. 2 des Elektrizitätswirtschaftsgesetzes, BGBl. I Nr. 91/2025, wird verordnet:\nRegelungsgegenstand\n§ 1.\nDiese Verordnung legt Ziele fest, die ein Forschungs- und Demonstrationsprojekt verfolgen muss, um eine Ausnahme von Systemnutzungsentgelten gemäß § 133 Abs. 1 des Elektrizitätswirtschaftsgesetzes (ElWG) beantragen zu können. Zudem werden weitere Anforderungen bestimmt, die das Projekt zu erfüllen hat.\nBegriffsbestimmungen\n§ 2.\n(1) Im Sinne dieser Verordnung bedeutet „tarifliche Forschungsfrage“ eine im Rahmen eines Forschungs- und Demonstrationsprojekts aufgestellte wissenschaftliche Hypothese oder Fragestellung, die in einem unmittelbaren systematischen Zusammenhang mit der Struktur, der Bemessungsgrundlage oder der Einhebung von Systemnutzungsentgelten steht. Zur Beantwortung dieser Fragestellung muss die Gewährung einer Abweichung von den gemäß § 135 Abs. 1 und 2 ElWG verordneten Systemnutzungsentgelten erforderlich sein.\n(2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 6 ElWG.\nZiele eines Forschungs- und Demonstrationsprojekts\n§ 3.\n(1) Eine Ausnahme  [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_367",
+   "app": "BgblAuth",
+   "Kurztitel": "Niederlassungsverordnung 2027",
+   "Titel": "Verordnung der Bundesregierung, mit der die Anzahl der quotenpflichtigen Aufenthaltstitel für das Jahr 2027 festgelegt wird (Niederlassungsverordnung 2027 – NLV 2027)",
+   "Ausgabedatum": "2026-12-17",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_367/BGBLA_2026_II_367.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_367",
+   "text_datei": "voll/2026-12-18/BGBLA_2026_II_367.txt",
+   "zeichen": 14762,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 17. Dezember 2026\nTeil II\n367. Verordnung:\nNiederlassungsverordnung 2027\n367. Verordnung der Bundesregierung, mit der die Anzahl der quotenpflichtigen Aufenthaltstitel für das Jahr 2027 festgelegt wird (Niederlassungsverordnung 2027 – NLV 2027)\nAuf Grund der §§ 13 und 81 Abs. 51 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 81/2026, wird im Einvernehmen mit dem Hauptausschuss des Nationalrates verordnet:\nGesamtzahl der quotenpflichtigen Aufenthaltstitel\n§ 1.\nIm Jahr 2027 dürfen höchstens 5 706 quotenpflichtige Aufenthaltstitel gemäß § 13 Abs. 2 und § 81 Abs. 51 NAG erteilt werden.\nQuotenpflichtige Aufenthaltstitel\n§ 2.\n(1) Im Jahr 2027 dürfen im Burgenland höchstens 62 quotenpflichtige Aufenthaltstitel erteilt werden, hievon\n1.\n39 Aufenthaltstitel für Familienangehörige von Drittstaatsangehörigen zum Zweck der Familienzusammenführung in den Fällen des § 46 Abs. 1 Z 2 NAG (§ 13 Abs. 2 Z 1 NAG);\n2.\n5 Niederlassungsbewilligungen für Drittstaatsangehörige und deren Familienangehörige, die sich ohne Erwerbsabsicht auf Dauer in Österreich niederlassen dürfen (§ 13 Abs. 2 Z 4 NAG);\n3.\n6 Niederlassungsbewilligungen für Drittstaatsangehörige, die im Besitz eines Aufenthaltstitels „Daueraufenthalt – EU“ eines anderen Mitgliedstaates der Europäischen Union sind und nach Österreich kommen wollen (§ 13 Abs. 2 Z 5 NAG), hievon [...]"
+  },
+  {
+   "id": "BGBLA_2026_II_366",
+   "app": "BgblAuth",
+   "Kurztitel": "Niederlassungsverordnung 2026",
+   "Titel": "Verordnung der Bundesregierung, mit der die Anzahl der quotenpflichtigen Aufenthaltstitel für das Jahr 2026 festgelegt wird (Niederlassungsverordnung 2026 – NLV 2026)",
+   "Ausgabedatum": "2026-12-17",
+   "Typ": "Verordnung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_366/BGBLA_2026_II_366.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2026_II_366",
+   "text_datei": "voll/2026-12-18/BGBLA_2026_II_366.txt",
+   "zeichen": 14761,
+   "text": "RIS Dokument BUNDESGESETZBLATT\nFÜR DIE REPUBLIK ÖSTERREICH\nJahrgang 2026\nAusgegeben am 17. Dezember 2026\nTeil II\n366. Verordnung:\nNiederlassungsverordnung 2026\n366. Verordnung der Bundesregierung, mit der die Anzahl der quotenpflichtigen Aufenthaltstitel für das Jahr 2026 festgelegt wird (Niederlassungsverordnung 2026 – NLV 2026)\nAuf Grund der §§ 13 und 81 Abs. 51 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 81/2026, wird im Einvernehmen mit dem Hauptausschuss des Nationalrates verordnet:\nGesamtzahl der quotenpflichtigen Aufenthaltstitel\n§ 1.\nIm Jahr 2026 dürfen höchstens 5 824 quotenpflichtige Aufenthaltstitel gemäß § 13 Abs. 2 und § 81 Abs. 51 NAG erteilt werden.\nQuotenpflichtige Aufenthaltstitel\n§ 2.\n(1) Im Jahr 2026 dürfen im Burgenland höchstens 61 quotenpflichtige Aufenthaltstitel erteilt werden, hievon\n1.\n39 Aufenthaltstitel für Familienangehörige von Drittstaatsangehörigen zum Zweck der Familienzusammenführung in den Fällen des § 46 Abs. 1 Z 2 NAG (§ 13 Abs. 2 Z 1 NAG);\n2.\n5 Niederlassungsbewilligungen für Drittstaatsangehörige und deren Familienangehörige, die sich ohne Erwerbsabsicht auf Dauer in Österreich niederlassen dürfen (§ 13 Abs. 2 Z 4 NAG);\n3.\n6 Niederlassungsbewilligungen für Drittstaatsangehörige, die im Besitz eines Aufenthaltstitels „Daueraufenthalt – EU“ eines anderen Mitgliedstaates der Europäischen Union sind und nach Österreich kommen wollen (§ 13 Abs. 2 Z 5 NAG), hievon [...]"
+  },
+  {
+   "id": "BEGUT_CFF942E0_0C4E_47E8_B179_03BAE3849E02",
+   "app": "Begut",
+   "Kurztitel": "Bundesgesetz, mit dem das Künstliche Intelligenz Durchführungsgesetz erlassen wird und das KommAustria-Gesetz, das Telekommunikationsgesetz 2021 und das Finanzmarktaufsichtsbehördengesetz geändert werden",
+   "Titel": "Bundesgesetz, mit dem das Künstliche Intelligenz Durchführungsgesetz erlassen wird und das KommAustria-Gesetz, das Telekommunikationsgesetz 2021 und das Finanzmarktaufsichtsbehördengesetz geändert werden",
+   "Geaendert": "2026-12-17",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_CFF942E0_0C4E_47E8_B179_03BAE3849E02/BEGUT_CFF942E0_0C4E_47E8_B179_03BAE3849E02.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_CFF942E0_0C4E_47E8_B179_03BAE3849E02",
+   "text_datei": "voll/2026-12-18/BEGUT_CFF942E0_0C4E_47E8_B179_03BAE3849E02.txt",
+   "zeichen": 78139,
+   "text": "RIS Dokument Bundesgesetz, mit dem das Künstliche Intelligenz Durchführungsgesetz erlassen wird und das KommAustria-Gesetz, das Telekommunikationsgesetz 2021 und das Finanzmarktaufsichtsbehördengesetz geändert werden\nDer Nationalrat hat beschlossen:\nInhaltsverzeichnis\nArtikel 1\nBundesgesetz über die innerstaatliche Durchführung der Verordnung (EU) Nr. 2024/1689 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz (Künstliche Intelligenz Durchführungsgesetz – KIDG)\nArtikel 2\nÄnderung des KommAustria-Gesetzes\nArtikel 3\nÄnderung des Telekommunikationsgesetzes 2021\nArtikel 4\nÄnderung des Finanzmarktaufsichtsbehördengesetzes\nArtikel 1\nBundesgesetz über die innerstaatliche Durchführung der Verordnung (EU) Nr. 2024/1689 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz (Künstliche Intelligenz Durchführungsgesetz – KIDG)\nInhaltsverzeichnis\nBundesgesetz über die innerstaatliche Durchführung der Verordnung (EU) Nr. 2024/1689 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz (Künstliche Intelligenz Durchführungsgesetz – KIDG)\n1. Abschnitt\nAllgemeine Bestimmungen\n§ 1.\nVerfassungsbestimmung\n§ 2.\nGegenstand\n2. Abschnitt\nNotifizierung und Marktüberwachung\n§ 3.\nNotifizierende Behörde\n§ 4.\nNotifizierungsverfahren\n§ 5.\nEinheitliches Bewertungsverfahren\n§ 6.\nMarktüberwachungsbehörden\n§ 7.\nAbgrenzung von Zuständigkeiten der Marktüberwachungsbehörden\n§ 8.\nMarktüberwachungsbefugnisse und nichtmonetäre Maßnahmen\n§ 9.\nAufwandersatz für die Kon [...]"
+  },
+  {
+   "id": "JFR_20261201_26E02184_01",
+   "app": "Vfgh",
+   "Geschaeftszahl": "E2184/2026",
+   "Entscheidungsdatum": "2026-12-01",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verfassungsgerichtshof (VfGH)",
+   "Entscheidungsart": "Beschluss",
+   "Normen": [
+    "B-VG Art144 Abs1",
+    "AVG §18",
+    "VfGG §7 Abs2"
+   ],
+   "Schlagworte": "Erkenntnis Begriff, Rechtsschutz",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vfgh/JFR_20261201_26E02184_01/JFR_20261201_26E02184_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vfgh&Dokumentnummer=JFR_20261201_26E02184_01",
+   "text_datei": "voll/2026-12-18/JFR_20261201_26E02184_01.txt",
+   "zeichen": 759,
+   "text": "RIS Dokument Gericht\nVerfassungsgerichtshof\nEntscheidungsdatum\n01.12.2026\nGeschäftszahl\nE2184/2026\nLeitsatz\nZurückweisung einer Beschwerde gegen ein Erkenntnis ohne Amtssignatur, Unterschrift der Richterin oder Beglaubigung mangels Vorliegens eines tauglichen Beschwerdegegenstands\nRechtssatz\nDie vorliegende Beschwerde richtet sich gegen ein Erkenntnis, das ohne Amtssignatur, Unterschrift der Richterin oder Beglaubigung ausgefertigt wurde. Der Ausfertigung einer Erledigung, die weder eine Amtssignatur noch die Unterschrift des Genehmigenden oder eine Beglaubigung enthält, mangelt die Qualität als behördlicher Akt. Die Beschwerde ist daher mangels tauglichen Beschwerdegegenstand zurückzuweisen.\nEuropean Case Law Identifier\nECLI:AT:VFGH:2026:E2184.2026"
+  },
+  {
+   "id": "JFR_20261201_26E02421_01",
+   "app": "Vfgh",
+   "Geschaeftszahl": "E2421/2026",
+   "Entscheidungsdatum": "2026-12-01",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verfassungsgerichtshof (VfGH)",
+   "Entscheidungsart": "Beschluss",
+   "Normen": [
+    "B-VG Art129",
+    "B-VG Art144 Abs1",
+    "B-VG Art141 Abs1 litj",
+    "VfGG §7 Abs2"
+   ],
+   "Schlagworte": "VfGH / Zuständigkeit, Polizeibehörden",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vfgh/JFR_20261201_26E02421_01/JFR_20261201_26E02421_01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vfgh&Dokumentnummer=JFR_20261201_26E02421_01",
+   "text_datei": "voll/2026-12-18/JFR_20261201_26E02421_01.txt",
+   "zeichen": 786,
+   "text": "RIS Dokument Gericht\nVerfassungsgerichtshof\nEntscheidungsdatum\n01.12.2026\nGeschäftszahl\nE2421/2026\nLeitsatz\nZurückweisung einer Beschwerde mangels Zuständigkeit des VfGH zur Prüfung von Bescheiden einer Landespolizeidirektion\nRechtssatz\nDie vorliegende (selbstverfasste) Beschwerde richtet sich gegen einen Bescheid der Landespolizeidirektion Wien und damit gegen den Bescheid einer Verwaltungsbehörde. Weder Art144 B‑VG – dieser bezieht sich nur auf Erkenntnisse und Beschlüsse der Verwaltungsgerichte – noch eine andere Rechtsvorschrift räumt dem VfGH die Zuständigkeit ein, Bescheide von Verwaltungsbehörden auf Grund einer an ihn gerichteten Beschwerde zu überprüfen. Auch ein Fall des Art141 Abs1 litj B‑VG liegt nicht vor.\nEuropean Case Law Identifier\nECLI:AT:VFGH:2026:E2421.2026"
+  },
+  {
+   "id": "JWR_2025060009_20261117J01",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ro 2025/06/0009",
+   "Entscheidungsdatum": "2026-11-17",
+   "Veroeffentlicht": "2026-12-15",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AVG §56",
+    "BauO Krnt 1996 §23 Abs7"
+   ],
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2025060009_20261117J01/JWR_2025060009_20261117J01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2025060009_20261117J01",
+   "text_datei": "voll/2026-12-18/JWR_2025060009_20261117J01.txt",
+   "zeichen": 744,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n17.11.2026\nGeschäftszahl\nRo 2025/06/0009\nRechtssatz\nBei der mit dem gegenständlichen Antrag begehrten Zustellung von Bescheiden handelt es sich um einen Realakt (vgl. etwa VwGH 22.2.1996, 93/15/0195). Wird einem Zustellantrag nicht durch den Realakt der Zustellung entsprochen, bedarf es eines bescheidmäßigen Abspruchs über die Versagung des Realaktes (vgl. dazu etwa betreffend die Ausstellung eines Reisepasses VwGH 20.3.2025, Ro 2022/01/0010, betreffend die Vervollständigung einer RAPEX-Meldung VwGH 29.6.2023, Ro 2021/01/0014, oder betreffend eine Rückzahlung nach der BAO VwGH 25.6.2020, Ro 2019/15/0001, mwN).\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RO2025060009.J01"
+  },
+  {
+   "id": "JWR_2025060009_20261117J04",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ro 2025/06/0009",
+   "Entscheidungsdatum": "2026-11-17",
+   "Veroeffentlicht": "2026-12-15",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AVG §56",
+    "BauO Krnt 1996 §23 Abs7",
+    "B-VG Art20 Abs1",
+    "VwGG §42 Abs2 Z1",
+    "VwGVG 2014 §28 Abs5"
+   ],
+   "Schlagworte": "Anspruch auf bescheidmäßige Erledigung und auf Zustellung,  Recht der Behörde zur Bescheiderlassung Feststellungsbescheide",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2025060009_20261117J04/JWR_2025060009_20261117J04.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2025060009_20261117J04",
+   "text_datei": "voll/2026-12-18/JWR_2025060009_20261117J04.txt",
+   "zeichen": 1421,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n17.11.2026\nGeschäftszahl\nRo 2025/06/0009\nRechtssatz\nDie Rechtsprechung des VwGH zum Verhältnis zwischen den zur Auskunft verpflichteten Verwaltungsbehörden und den Verwaltungsgerichten (vgl. zum Ganzen VwGH 13.9.2016, Ra 2015/03/0038, VwGH 24.5.2018, Ro 2017/07/0026, und VwGH 5.10.2021, Ra 2020/03/0120, jeweils mwN) ist auf die im Revisionsfall begehrte Zustellung eines Bescheides zu übertragen, zumal dieser als Realakt ebenfalls kein Bescheidcharakter zukommt und die Zustellung selbst somit nicht Gegenstand des in der Sache zu treffenden Spruchs des Erkenntnisses eines VwG sein kann. Das VwG war somit aufgrund einer Beschwerde gegen den Bescheid, mit welchem die begehrte Zustellung versagt worden war, allein zu der spruchmäßigen Feststellung zuständig, dass die mit dem Zustellbegehren befasste Behörde die Zustellung zu Recht oder zu Unrecht verweigert hat. Gelangt das VwG zu der Auffassung, dass die Behörde die Zustellung eines beantragten Bescheides mit dem bei ihm angefochtenen Bescheid zu Unrecht versagt hat, so kann es lediglich diesen (feststellenden) Ausspruch treffen. Dem VwG ist es verwehrt, der Behörde den Auftrag zu erteilen, die betreffenden Bescheide zuzustellen, zumal ihm keine Weisungsbefugnis gegenüber einer von ihm kontrollierten Verwaltungsbehörde zukommt.\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RO2025060009.J02"
+  },
+  {
+   "id": "JWR_2025060009_20261117J06",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ro 2025/06/0009",
+   "Entscheidungsdatum": "2026-11-17",
+   "Veroeffentlicht": "2026-12-15",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AVG §8",
+    "BauO Krnt 1996 §23 Abs7",
+    "VwRallg"
+   ],
+   "Schlagworte": "Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Baurecht Nachbar übergangener",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2025060009_20261117J06/JWR_2025060009_20261117J06.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2025060009_20261117J06",
+   "text_datei": "voll/2026-12-18/JWR_2025060009_20261117J06.txt",
+   "zeichen": 1027,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n17.11.2026\nGeschäftszahl\nRo 2025/06/0009\nRechtssatz\nKommt die Behörde ihrer aus der erfolgten Zuerkennung der Parteistellung resultierenden Verpflichtung zur Zustellung des betreffenden Bescheides (vgl. dazu VwGH 15.5.2025, Ro 2025/06/0002, mwN) nicht nach, besteht für jene Person, der die Parteistellung in einem mit diesem Bescheid abgeschlossenen Verfahren zuerkannt wurde, die Möglichkeit, einen Antrag auf Zustellung dieses Bescheides zu stellen. Ein Anspruch auf Zustellung des beantragten Bescheides setzt voraus, dass dem Antragsteller zum Zeitpunkt der Entscheidung über seinen Antrag nach wie vor Parteistellung im Bezug habenden Bauverfahren zukommt. Das VwG hat seiner Entscheidung über einen solchen Antrag somit die im Zeitpunkt der Erlassung seines Erkenntnisses (oder Beschlusses) geltende Sach- und Rechtslage zugrunde zu legen (vgl. VwGH 13.12.2022, Ra 2022/06/0115 bis 0117, mwN).\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RO2025060009.J06"
+  },
+  {
+   "id": "JWR_2025060208_20261113L01",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2025/06/0208",
+   "Entscheidungsdatum": "2026-11-13",
+   "Veroeffentlicht": "2026-12-15",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Beschluss",
+   "Normen": [
+    "AVG §8",
+    "BauPolG Slbg 1997 §9 Abs1 Z2a",
+    "BauPolG Slbg 1997 §9 Abs1 Z6",
+    "BauRallg"
+   ],
+   "Schlagworte": "Baubewilligung BauRallg6 Baurecht Nachbar Nachbarrecht Nachbar Anrainer Grundnachbar subjektiv-öffentliche Rechte, Vorschriften, die keine subjektiv-öffentliche Rechte begründen BauRallg5/1/9",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2025060208_20261113L01/JWR_2025060208_20261113L01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2025060208_20261113L01",
+   "text_datei": "voll/2026-12-18/JWR_2025060208_20261113L01.txt",
+   "zeichen": 461,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n13.11.2026\nGeschäftszahl\nRa 2025/06/0208\nHinweis auf Stammrechtssatz\nGRS wie 2008/06/0102 E 23. Juni 2010 VwSlg 17923 A/2010 RS 3\nStammrechtssatz\nDem Nachbarn kommt kein Recht darauf zu, dass vor Erteilung einer Baubewilligung eine Bauplatzerklärung vorliegt (Hinweis E vom 18. Mai 2010, 2008/06/0226, unter Hinweis auf Vorjudikatur).\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2025060208.L01"
+  },
+  {
+   "id": "JWR_2024070146_20261112L01",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2024/07/0146",
+   "Entscheidungsdatum": "2026-11-12",
+   "Veroeffentlicht": "2026-12-15",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AVG §8",
+    "AWG 2002 §2 Abs6 Z5",
+    "AWG 2002 §50",
+    "VwRallg"
+   ],
+   "Schlagworte": "Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Parteibegriff Parteistellung strittige Rechtsnachfolger Zustellung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2024070146_20261112L01/JWR_2024070146_20261112L01.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2024070146_20261112L01",
+   "text_datei": "voll/2026-12-18/JWR_2024070146_20261112L01.txt",
+   "zeichen": 536,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n12.11.2026\nGeschäftszahl\nRa 2024/07/0146\nBeachte\nMiterledigung (miterledigt bzw zur gemeinsamen Entscheidung verbunden):\nRa 2024/07/0147\nRa 2024/07/0148\nHinweis auf Stammrechtssatz\nGRS wie 2004/07/0055 E 23. September 2004 VwSlg 16463 A/2004 RS 1\nStammrechtssatz\nDen Nachbarn ist nach dem Wortlaut des § 50 AWG 2002 im vereinfachten Verfahren keine Parteistellung eingeräumt; sie haben nur ein Anhörungsrecht.\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2024070146.L01"
+  },
+  {
+   "id": "JWR_2024070146_20261112L02",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2024/07/0146",
+   "Entscheidungsdatum": "2026-11-12",
+   "Veroeffentlicht": "2026-12-15",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AVG §8",
+    "AWG 2002 §2 Abs6 Z5",
+    "AWG 2002 §50"
+   ],
+   "Schlagworte": "Parteibegriff Parteistellung strittige Rechtsnachfolger Zustellung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2024070146_20261112L02/JWR_2024070146_20261112L02.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2024070146_20261112L02",
+   "text_datei": "voll/2026-12-18/JWR_2024070146_20261112L02.txt",
+   "zeichen": 651,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n12.11.2026\nGeschäftszahl\nRa 2024/07/0146\nBeachte\nMiterledigung (miterledigt bzw zur gemeinsamen Entscheidung verbunden):\nRa 2024/07/0147\nRa 2024/07/0148\nHinweis auf Stammrechtssatz\nGRS wie Ra 2016/05/0082 B 26. Juni 2018 RS 2\nStammrechtssatz\nNachbarn kommt im vereinfachten Verfahren gemäß § 50 AWG 2002 hinsichtlich der Frage, ob überhaupt die Voraussetzungen des vereinfachten Verfahrens gegeben sind, eine insoweit eingeschränkte Parteistellung zu (vgl. VwGH 23.2.2012, 2008/07/0012, und VwGH 31.3.2016, Ra 2015/07/0163).\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2024070146.L02"
+  },
+  {
+   "id": "JWR_2024070146_20261112L05",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2024/07/0146",
+   "Entscheidungsdatum": "2026-11-12",
+   "Veroeffentlicht": "2026-12-15",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AVG §8",
+    "AWG 2002 §2 Abs6 Z5",
+    "AWG 2002 §37 Abs1",
+    "VwRallg"
+   ],
+   "Schlagworte": "Individuelle Normen und Parteienrechte Rechtswirkungen von Bescheiden Rechtskraft VwRallg9/3 Parteibegriff Parteistellung strittige Rechtsnachfolger Zustellung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2024070146_20261112L05/JWR_2024070146_20261112L05.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2024070146_20261112L05",
+   "text_datei": "voll/2026-12-18/JWR_2024070146_20261112L05.txt",
+   "zeichen": 601,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n12.11.2026\nGeschäftszahl\nRa 2024/07/0146\nBeachte\nMiterledigung (miterledigt bzw zur gemeinsamen Entscheidung verbunden):\nRa 2024/07/0147\nRa 2024/07/0148\nRechtssatz\nWurde kein UVP-Feststellungsverfahren durchgeführt, welches Nachbarn nicht beantragen können, kommt ihnen im Genehmigungsverfahren nach dem AWG 2002 auch Parteistellung insofern zu, als sie die UVP-Pflicht des Vorhabens (nämlich im Hinblick auf die Zuständigkeit der Genehmigungsbehörde) geltend machen können.\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2024070146.L04"
+  },
+  {
+   "id": "JWR_2024070146_20261112L06",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2024/07/0146",
+   "Entscheidungsdatum": "2026-11-12",
+   "Veroeffentlicht": "2026-12-15",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AVG §8",
+    "AWG 2002 §37 Abs1",
+    "AWG 2002 §42 Abs1 Z13",
+    "AWG 2002 §42 Abs3",
+    "AWG 2002 §55 Abs1",
+    "UVPG 2000 §19 Abs7",
+    "VwRallg"
+   ],
+   "Schlagworte": "Individuelle Normen und Parteienrechte Rechtsanspruch Antragsrecht Anfechtungsrecht VwRallg9/2 Parteibegriff Parteistellung strittige Rechtsnachfolger Zustellung",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2024070146_20261112L06/JWR_2024070146_20261112L06.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2024070146_20261112L06",
+   "text_datei": "voll/2026-12-18/JWR_2024070146_20261112L06.txt",
+   "zeichen": 2064,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n12.11.2026\nGeschäftszahl\nRa 2024/07/0146\nBeachte\nMiterledigung (miterledigt bzw zur gemeinsamen Entscheidung verbunden):\nRa 2024/07/0147\nRa 2024/07/0148\nRechtssatz\nFür anerkannte Umweltorganisationen nach § 19 Abs. 7 UVP-G 2000 ist hinsichtlich der Voraussetzungen für die Durchführung des vereinfachten Verfahrens die Ausgangslage vergleichbar zu jenen der Nachbarn: Im vereinfachten Verfahren kommen ihnen keine Partei- oder Beschwerderechte zu, im (regulären) Genehmigungsverfahren nach § 37 Abs. 1 AWG 2002 hingegen im Fall von IPPC-Behandlungsanlagen und Seveso-Betrieben eine Parteistellung nach § 42 Abs. 1 Z 13 AWG 2002 und im Übrigen ein Beschwerderecht nach § 42 Abs. 3 AWG 2002. Um eine unsachliche Ungleichbehandlung (nämlich jener Umweltorganisationen, die im Rahmen eines ordentlichen Genehmigungsverfahrens Partei- bzw. Beschwerderechte besitzen, einerseits und jener, die diese Rechte nur deswegen nicht besitzen, weil die Behörde zu Unrecht die Voraussetzungen eines vereinfachten Verfahrens angenommen oder behauptet hat, andererseits) zu vermeiden, ist ihnen ebenso in der Frage, ob überhaupt die Voraussetzungen des vereinfachten Verfahrens gegeben sind, eine insoweit eingeschränkte Parteistellung bzw. Beschwerdelegitimation einzuräumen (VfSlg. 16.103/2001). Auch diese Parteistellung der Umweltorganisationen erstreckt sich dabei auf die Frage des Fehlens bzw. Erlöschens der ursprünglichen Genehmigung nach § 55 A [...]"
+  },
+  {
+   "id": "JWR_2026070085_20261112L03",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2026/07/0085",
+   "Entscheidungsdatum": "2026-11-12",
+   "Veroeffentlicht": "2026-12-15",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "RAO 1868 §16 Abs4 idF 2020/I/019",
+    "StPO 1975 §285 Abs2",
+    "StPO 1975 §285 Abs4",
+    "VwRallg"
+   ],
+   "Schlagworte": "Rechtsgrundsätze Fristen VwRallg6/5",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2026070085_20261112L03/JWR_2026070085_20261112L03.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2026070085_20261112L03",
+   "text_datei": "voll/2026-12-18/JWR_2026070085_20261112L03.txt",
+   "zeichen": 1254,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n12.11.2026\nGeschäftszahl\nRa 2026/07/0085\nRechtssatz\nAus der Entscheidung des VfGH vom 5. März 2026, G 149/2025 ergibt sich nicht die \"Bindung\" an die Bemessung des Ausmaßes der Mehrbelastung durch die Dauer der vom Strafgericht bewilligten Verlängerung der Rechtsmittelfrist. In dieser Entscheidung hat der VfGH lediglich festgehalten, dass § 16 Abs. 4 RAO nicht dahin auszulegen ist, dass bei einer Fristverlängerung zur Ausführung eines Rechtsmittels unter Heranziehung von § 285 Abs. 2 StPO, die die Schwelle des § 16 Abs. 4 zweiter Satz RAO überschreitet, keine angemessene Vergütung zusteht, wenn keine weiteren, über die Erstellung des Rechtsmittels hinausgehenden Leistungen im jeweiligen Verhandlungsjahr erbracht würden. Vielmehr kann nach Ansicht des VfGH im Fall einer nach § 285 Abs. 2 und 4 zweiter Satz StPO gerichtlich bewilligten Verlängerung der Frist zur Ausführung eines Rechtsmittels der damit verbundene Schriftsatzaufwand auch dann zu einer angemessenen Vergütung führen, wenn im maßgeblichen Verhandlungsjahr keine weiteren Leistungen erbracht werden, sofern die Fristverlängerung fünf Wochen übersteigt.\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2026070085.L03"
+  },
+  {
+   "id": "JWR_2026070085_20261112L05",
+   "app": "Vwgh",
+   "Geschaeftszahl": "Ra 2026/07/0085",
+   "Entscheidungsdatum": "2026-11-12",
+   "Veroeffentlicht": "2026-12-15",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Rechtssatz",
+   "Gericht": "Verwaltungsgerichtshof (VwGH)",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "StPO 1975 §285 Abs1",
+    "StPO 1975 §285 Abs2",
+    "VwRallg"
+   ],
+   "Schlagworte": "Rechtsgrundsätze Fristen VwRallg6/5",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Vwgh/JWR_2026070085_20261112L05/JWR_2026070085_20261112L05.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWR_2026070085_20261112L05",
+   "text_datei": "voll/2026-12-18/JWR_2026070085_20261112L05.txt",
+   "zeichen": 571,
+   "text": "RIS Dokument Gericht\nVerwaltungsgerichtshof\nEntscheidungsdatum\n12.11.2026\nGeschäftszahl\nRa 2026/07/0085\nRechtssatz\nNach § 285 Abs. 2 StPO hat eine Verlängerung der Rechtsmittelfrist nur im Falle eines \"extremen Umfangs\" des Verfahrens unter Bedachtnahme unter anderem auf eine \"ganz außergewöhnliche Dauer\" der Hauptverhandlung zu erfolgen. Deshalb muss davon ausgegangen werden, dass auch (bloß) überdurchschnittliche Fälle noch durch die vierwöchige Rechtsmittelfrist des § 285 Abs. 1 StPO abgedeckt sind.\nEuropean Case Law Identifier\nECLI:AT:VWGH:2026:RA2026070085.L05"
+  },
+  {
+   "id": "LVWGT_NI_20261201_LVwG_S_2121_001_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "LVwG-S-2121/001-2026",
+   "Entscheidungsdatum": "2026-12-01",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Niederösterreich",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "AMG 1983 §84 Abs1 Z24",
+    "AMBO 2009 §3 Abs8",
+    "VStG 1991 §19"
+   ],
+   "Schlagworte": "Gesundheitsrecht; Arzneimittel; Verwaltungsstrafe; Großhandel; fortgesetztes Delikt; Strafbemessung; ",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_NI_20261201_LVwG_S_2121_001_2026_00/LVWGT_NI_20261201_LVwG_S_2121_001_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_NI_20261201_LVwG_S_2121_001_2026_00",
+   "text_datei": "voll/2026-12-18/LVWGT_NI_20261201_LVwG_S_2121_001_2026_00.txt",
+   "zeichen": 49985,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Niederösterreich\nEntscheidungsdatum\n01.12.2026\nGeschäftszahl\nLVwG-S-2121/001-2026\nText\nIM NAMEN DER REPUBLIK\nDas Landesverwaltungsgericht Niederösterreich erkennt durch seinen Einzelrichter Hofrat Dr. Schwarzmann nach Durchführung einer öffentlichen mündlichen Verhandlung über die Beschwerde von A, ***, ***, vertreten durch B, Rechtsanwalt in ***, ***, gegen das Straferkenntnis der Bezirkshauptmannschaft Wiener Neustadt vom 8.9.2026, ***, betreffend Bestrafung nach dem Arzneimittelgesetz (mitbeteiligte Partei: Bundesamt für Sicherheit im Gesundheitswesen, ***, ***), zu Recht:\nI. Der Beschwerde wird insofern stattgegeben, als die in 13 Spruchpunkten geahndeten Taten zu einem einzigen fortgesetzten Delikt (einer einzigen Verwaltungsübertretung gemäß § 62 Abs. 1, § 84 Abs. 1 Z. 24 AMG i.V.m. §§ 3 Abs. 8 AMBO 2009) wie folgt zusammengefasst werden und hiefür gemäß § 84 Abs. 1 Z. 24 AMG eine Gesamtgeldstrafe von 15.000 Euro (Ersatzfreiheitsstrafe: 200 Stunden) neu festgesetzt wird:\n„Sie sind als Inhaber und somit als der gemäß § 9 Abs. 1 VStG zur Vertretung nach außen Berufene des Arzneimittel-Großhandels „C e.U.“ mit Sitz in ***, ***, dafür verantwortlich, dass die Vorratsbestände an Arzneimitteln\n1. lt. Rechnung Nr. *** vom 18.12.2023 am 9.12.2023 aus der öffentlichen Apotheke \"D e.U.\" am Standort ***, ***, mit einem Gesamtrechnungsvolumen von € 35.308,96,\n2. lt. Rechnung Nr. *** vom 19.12.2023 am 15.12.2023 aus der öffentlichen Apot [...]"
+  },
+  {
+   "id": "LVWGT_KA_20261126_KLVwG_856_15_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "KLVwG-856/15/2026",
+   "Entscheidungsdatum": "2026-11-26",
+   "Geaendert": "2026-12-17",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Kärnten",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "LMSVG 2006 §3 Z2",
+    "LMSVG 2006 §3 Z9",
+    "LMSVG 2006 §3 Z10",
+    "LMSVG 2006 §3 Z39 Abs1",
+    "TWV 2001 §3 Abs1",
+    "TWV 2001 §5",
+    "VStG §45 Abs1 Z1"
+   ],
+   "Schlagworte": "Gesundheitsrecht, Lebensmittelsicherheit, Wasserversorgungsanlage, bauliche Mängel",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_KA_20261126_KLVwG_856_15_2026_00/LVWGT_KA_20261126_KLVwG_856_15_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_KA_20261126_KLVwG_856_15_2026_00",
+   "text_datei": "voll/2026-12-18/LVWGT_KA_20261126_KLVwG_856_15_2026_00.txt",
+   "zeichen": 29201,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Kärnten\nEntscheidungsdatum\n26.11.2026\nGeschäftszahl\nKLVwG-856/15/2026\nText\nDas Landesverwaltungsgericht Kärnten erkennt durch seine Richterin xxx über die Beschwerde des Ing. xxx, xxx, xxx, vertreten durch Rechtsanwalt Dr. xxx, xxx, xxx, gegen das Straferkenntnis der Bezirkshauptmannschaft xxx vom 23.01.2024, Zahl: xxx, auf Basis des Erkenntnis des Verwaltungsgerichtshofs vom 11.03.2026, Ra 2024/10/0100-8, zu Recht:\nI. Der Beschwerde wird gemäß § 45 Abs. 1 Z 1 VStG\ns t a t t g e g e b e n ,\ndas Straferkenntnis der Bezirkshauptmannschaft xxx vom 23.01.2024, Zahl: xxx, aufgehoben und das Verwaltungsstrafverfahren\ne i n g e s t e l l t .\nII.\nEine ordentliche Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4B-VG ist\nu n z u l ä s s i g .\nE n t s c h e i d u n g s g r ü n d e\nI. Feststellungen und Beweiswürdigung:\nMit Erkenntnis des Landesverwaltungsgerichts Kärnten vom 06.06.2024, Zahl: KLVwG-390/7/2024, wurde die Beschwerde des Beschwerdeführers gegen das Straferkenntnis der belangten Behörde vom 23.01.2024 als unbegründet abgewiesen.\nMit diesem Straferkenntnis wurde dem Beschwerdeführer zur Last gelegt, er habe als „verantwortlicher Betreiber“ der Wasserversorgungsanlage xxx eine Verwaltungsübertretung gemäß § 90 Abs. 3 Z 2 iVm\n§ 98 Abs. 1 Lebensmittelsicherheits- und Verbraucherschutzgesetz (LMSVG) iVm\n§ 5 Z 1 lit. a Trinkwasserverordnung (TWV) zu verantworten, da am 20.06.2023 gravierende bauliche Mängel bei der Wasserve [...]"
+  }
+ ]
+}

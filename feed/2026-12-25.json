@@ -1,0 +1,79 @@
+{
+ "erzeugt": "2026-12-25T05:30:01+01:00",
+ "fenster": "EinerWoche",
+ "quellen": {
+  "Bundesrecht/BgblAuth": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/Begut": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Bundesrecht/RegV": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Justiz": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vfgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Vwgh": {
+   "neu": 0,
+   "abgeschnitten": false
+  },
+  "Judikatur/Lvwg": {
+   "neu": 2,
+   "abgeschnitten": false
+  }
+ },
+ "fehler": [],
+ "dokumente": [
+  {
+   "id": "LVWGT_WI_20260910_VGW_001_049_14971_2026_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "VGW-001/049/14971/2026",
+   "Entscheidungsdatum": "2026-09-10",
+   "Geaendert": "2026-12-24",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Wien",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "JSchG Wr §5 Abs1",
+    "JSchG Wr §10 Abs1 Z1",
+    "JSchG Wr §12",
+    "VStG §39"
+   ],
+   "Schlagworte": "Beschlagnahme, Hydrogel-Waffe, Verfall, Verwaltungsübertretung, Waffenimitat",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_WI_20260910_VGW_001_049_14971_2026_00/LVWGT_WI_20260910_VGW_001_049_14971_2026_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20260910_VGW_001_049_14971_2026_00",
+   "text_datei": "voll/2026-12-25/LVWGT_WI_20260910_VGW_001_049_14971_2026_00.txt",
+   "zeichen": 8947,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Wien\nEntscheidungsdatum\n10.09.2026\nGeschäftszahl\nVGW-001/049/14971/2026\nText\nIM NAMEN DER REPUBLIK\nDas Verwaltungsgericht Wien hat durch seinen Richter Mag. Dr. HOLZER über die Beschwerde des Herrn A. B. gegen den Bescheid des Magistrates der Stadt Wien, Magistratisches Bezirksamt für den ... Bezirk, vom 21.07.2026, Zl. ..., betreffend eine Verwaltungsübertretung nach dem Wiener Jugendschutzgesetz (WrJSchG),\nzu Recht e r k a n n t:\nI. Gemäß § 50 Abs. 1 VwGVG wird die Beschwerde als unbegründet abgewiesen und der angefochtene Bescheid über die Beschlagnahme bestätigt.\nII. Gegen dieses Erkenntnis ist gemäß § 25a VwGG eine ordentliche Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG unzulässig.\nE n t s c h e i d u n g s g r ü n d e\nI.\nSachverhalt und Verfahrensgang:\nAm 11.02.2026 um 16:55 Uhr, wurde der Beschwerdeführer an der Örtlichkeit Schuhmeierplatz 7, 1160 Wien, von zwei Exekutivbeamten dabei betreten, wie dieser seinen beiden minderjährigen Kindern (5 und 7 Jahre alt), jeweils eine Hydrogel-Waffe zum spielen gab. Beide Waffen wurden noch an Ort und Stelle wegen Gefahr in Verzug vorläufig beschlagnahmt.\nMit 21.07.2026 erließ die belangte Behörde wegen des Verdachts einer Übertretung nach § 5 Abs. 1 iVm. § 10 Abs. 1 und 2 Wr. Jugendschutzgesetz 2002 einen Beschlagnahmebescheid. Dieser wurde dem Beschwerdeführer am 22.07.2026 zugestellt und von diesem mit Eingabe vom 24.07.2026 hiergegen Beschwerde erhoben.\nII.\nBe [...]"
+  },
+  {
+   "id": "LVWGT_WI_20250407_VGW_031_053_4176_2024_00",
+   "app": "Lvwg",
+   "Geschaeftszahl": "VGW-031/053/4176/2024",
+   "Entscheidungsdatum": "2025-04-07",
+   "Geaendert": "2026-12-24",
+   "Dokumenttyp": "Text",
+   "Gericht": "Landesverwaltungsgericht Wien",
+   "Entscheidungsart": "Erkenntnis",
+   "Normen": [
+    "SPG 1991 §81 Abs1",
+    "MRK Art11"
+   ],
+   "Schlagworte": "Fahrbahn, Fanmarsch, Störung, Personennahverkehr, Ärgernis, Versammlungsfreiheit, Kundgebung, öffentliche Meinungsbildung, Verkehrsbehinderung, Vorsatz<br/><br/>",
+   "inhalt_url": "https://ogd.ris.bka.gv.at/Dokumente/Lvwg/LVWGT_WI_20250407_VGW_031_053_4176_2024_00/LVWGT_WI_20250407_VGW_031_053_4176_2024_00.html",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20250407_VGW_031_053_4176_2024_00",
+   "text_datei": "voll/2026-12-25/LVWGT_WI_20250407_VGW_031_053_4176_2024_00.txt",
+   "zeichen": 29881,
+   "text": "RIS Dokument Gericht\nLandesverwaltungsgericht Wien\nEntscheidungsdatum\n07.04.2025\nGeschäftszahl\nVGW-031/053/4176/2024\nText\nIM NAMEN DER REPUBLIK\nDas Verwaltungsgericht Wien hat durch seinen Richter Mag. KASPER-NEUMANN über die Beschwerde des Herrn A. B., nunmehr vertreten durch Rechtsanwalt GmbH, Rechtsanwaltskanzlei in Wien, gegen das Straferkenntnis der Landespolizeidirektion Wien, Polizeikommissariat Ottakring, vom 22.01.2024, Zl. …, betreffend eine Verwaltungsübertretung nach dem Sicherheitspolizeigesetz (SPG), nach Durchführung einer öffentlichen mündlichen Verhandlung am 27.01.2025\nzu Recht erkannt und mündlich verkündet:\nI. Gemäß § 50 Abs. 1 VwGVG wird der Beschwerde insoweit Folge gegeben, als die verhängte Geldstrafe von 500,00 Euro auf 300,00 Euro und die für den Fall der Uneinbringlichkeit festgesetzte Ersatzfreiheitsstrafe von 14 Tagen auf 9 Tage herabgesetzt werden.\nDementsprechend wird der Beitrag zu den Kosten des Verfahrens vor der Verwaltungsbehörde auf 30,00 Euro, das sind 10 % der verhängten Geldstrafe, herabgesetzt.\nII. Der Beschwerdeführer hat daher gemäß § 52 Abs. 8 VwGVG keinen Beitrag zu den Kosten des Beschwerdeverfahrens zu leisten.\nIII. Gegen dieses Erkenntnis ist gemäß § 25a Abs. 1 VwGG eine ordentliche Revision an den Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG unzulässig.\nE n t s c h e i d u n g s g r ü n d e\nDie Landespolizeidirektion Wien, Polizeikommissariat Ottakring, richtete an den Beschwerdeführer das bekämpfte Straferkenntnis vom 22.0 [...]"
+  }
+ ]
+}

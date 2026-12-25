@@ -1,0 +1,156 @@
+RIS Dokument Bundesgesetz, mit dem das Elektrizitätswirtschaftsgesetz geändert wird
+Der Nationalrat hat beschlossen:
+Das Bundesgesetz zur Regelung der Elektrizitätswirtschaft (Elektrizitätswirtschaftsgesetz – ElWG), BGBl. I Nr. 91/2025, wird wie folgt geändert:
+1. Im Inhaltsverzeichnis lautet der Eintrag zum 3. Hauptstück des 2. Teils:
+„3. Hauptstück
+Marktkommunikation, Datenverwaltung und Standardisierung“
+2. Im Inhaltsverzeichnis wird nach dem Eintrag zu § 112 folgender Eintrag eingefügt:
+„§ 112a.
+Gemeinsamer Digitalisierungsplan der Netzbetreiber“
+3. Im Inhaltsverzeichnis lautet der Eintrag zu § 119:
+„§ 119.
+Genehmigung des Netzentwicklungsplans für das Verteilernetz“
+4. Im Inhaltsverzeichnis wird nach dem Eintrag zu § 138 folgender Eintrag eingefügt:
+„§ 138a.
+Prozesskostenrechnung sowie Kosten- und Leistungsvergleich“
+5. In § 6 Abs. 1 wird nach Z 102 folgende Z 102a eingefügt:
+„102a.
+„Marktkommunikation“ den digitalen Datenaustausch über interoperable Schnittstellen und die darüber abgewickelten Prozesse, soweit sie dem Netzanschluss, dem Netzbetrieb oder der Teilnahme am Elektrizitätsmarkt dienen;“
+6. In § 6 Abs. 1 Z 116 wird der Ausdruck „114“ durch den Ausdruck „115“ ersetzt.
+7. In § 6 Abs. 1 Z 134 wird der Ausdruck „115“ durch den Ausdruck „116“ und der Ausdruck „152“ durch den Ausdruck „153“ ersetzt.
+8. Die Überschrift des 3. Hauptstücks des 2. Teils lautet:
+„Marktkommunikation, Datenverwaltung und Standardisierung“
+9. Dem § 17 wird folgender Abs. 8 angefügt:
+„(8) Die Regulierungsbehörde hat mit Verordnung ein Verfahren zur gemeinsamen Erarbeitung und Weiterentwicklung einheitlicher Standards für Marktkommunikation und Datenverwaltung festzulegen. Dabei sind insbesondere Initiativrechte, die angemessene und diskriminierungsfreie Beteiligung der Betroffenen, organisatorische Verantwortlichkeiten sowie Regeln für die Erarbeitung, Abstimmung, Veröffentlichung und Weiterentwicklung vorzusehen. Das Verfahren hat unter Wahrung der unionsrechtlichen Vorgaben auch die Zusammenarbeit der Netzbetreiber bei der Erarbeitung nationaler Bedingungen oder Methoden zu umfassen. “
+10. In § 20 Abs. 3 zweiter Satz wird das Wort „gestellte“ durch das Wort „gestellten“ ersetzt.
+11. In § 37 Abs. 2 wird der Ausdruck „Netzbetreiber“ durch den Ausdruck „Lieferanten“ ersetzt.
+12. In § 41 Abs. 2 wird der Ausdruck „§ 33 Abs. 2“ durch den Ausdruck „§ 33 Abs. 1“ ersetzt.
+13. In § 58 Abs. 3 entfällt die Wortfolge „und ein kundenfreundliches Web-Portal“ .
+14. In § 62 Abs. 4 wird der Ausdruck „§ 8 Abs. 5“ durch den Ausdruck „§ 87 Abs. 5“ ersetzt.
+15. In § 65 Abs. 3 wird das Wort „Einrichtung“ durch das Wort „Errichtung“ ersetzt.
+16. In § 70 Abs. 9 wird der Ausdruck „Abs. 6“ durch den Ausdruck „Abs. 8“ ersetzt.
+17. In § 88 erhält der bisherige Text die Absatzbezeichnung „(1)“ ; folgende Abs. 2 und 3 werden angefügt:
+„(2) Hersteller von Batterien für die Wohnumgebung und von Industriebatterien haben Eigentümern und Nutzern sowie in deren Namen handelnden Dritten kostenlos und nichtdiskriminierend Echtzeitzugang zu grundlegenden Batteriemanagementsysteminformationen zu gewähren.
+(3) Fahrzeughersteller haben in Echtzeit fahrzeuginterne Daten in Bezug auf den Alterungszustand der Batterie, den Ladezustand der Batterie, die Leistungseinstellung der Batterie, die Kapazität der Batterie sowie gegebenenfalls zusätzlich den Standort von Elektrofahrzeugen für Eigentümer und Nutzer sowie für Dritte, die im Namen der Eigentümer und Nutzer handeln, zu nichtdiskriminierenden Bedingungen kostenlos bereitzustellen.“
+18. In § 92 Abs. 2 wird am Ende der Z 15 ein Strichpunkt angefügt; folgende Z 16 wird angefügt:
+„16.
+die Bedingungen für die Vereinbarung und Nutzung von gemeinsamer Kapazität durch mehrere Netzbenutzer mit getrennten Netzzugängen.“
+19. Dem § 93 Abs. 1 wird folgender Satz angefügt:
+„Die Regulierungsbehörde hat in dieser Verordnung auch einheitliche Voraussetzungen und Bedingungen für dauerhaft flexible Netzzugänge gemäß § 103 Abs. 1 zweiter Satz festzulegen, insbesondere zur diskriminierungsfreien Verteilung von Leistungsbeschränkungen auf die betroffenen Netzbenutzer, zu deren jährlichem Höchstausmaß sowie zur Transparenz hinsichtlich der abgerufenen Leistungsbeschränkungen.“
+20. § 99 Abs. 1 lautet:
+„(1) Die Netzbetreiber haben zulässige, verfügbare und gebuchte Netzanschlusskapazitäten sowie die Anzahl und die aggregierte Leistung der offenen Anschlussbegehren für Stromerzeugungs-, Verbrauchs- und Energiespeicheranlagen je Umspannwerk (Netzebene 4) und so rasch wie möglich, längstens binnen drei Jahren ab Inkrafttreten dieses Bundesgesetzes, je Transformatorstation (Netzebene 6) auf der gemeinsamen Internetplattform gemäß § 117 zu veröffentlichen und quartalsweise zu aktualisieren. Die Netzanschlusskapazitäten für Stromerzeugungsanlagen sind getrennt nach Erzeugungstechnologie auszuweisen. Die Angaben zu den Netzanschlusskapazitäten sind hierbei mit den jeweiligen Netzausbaumaßnahmen, dem laufend zu aktualisierenden Status dieser Maßnahmen und den voraussichtlichen Fertigstellungsterminen zu verknüpfen. Auf die tatsächliche Verfügbarkeit der veröffentlichten Netzanschlusskapazitäten besteht kein Rechtsanspruch. Die Netzbetreiber haben der Regulierungsbehörde die erstmalige Veröffentlichung anzuzeigen.“
+21. In § 99 wird nach Abs. 1 folgender Abs. 1a eingefügt:
+„(1a) Netzbetreiber haben Netzanschlusskapazitäten auch über die gemeinsame Internetplattform gemäß § 117 an die Netzanschlusswerber nach Maßgabe der Abs. 5 bis 9 zu vergeben. Die Netzbetreiber haben dabei einheitliche Daten- und Verfahrensanforderungen anzuwenden und wiederkehrende gleichartige Netzanschlussbegehren nach einheitlichen Standards und soweit technisch möglich automatisiert zu erledigen. Netzbetreiber haben dabei den aktuellen Verfahrensstand der Netzanschlussbegehren auf der gemeinsamen Internetplattform gemäß § 117 laufend zu aktualisieren und für die Netzanschlusswerber einsehbar zu halten. Die Vergabe der Netzanschlusskapazitäten über die gemeinsame Internetplattform gemäß § 117 erfolgt auf den jeweiligen Netzebenen spätestens ab:
+1.
+Netzebene 1 bis 3
+3. April 2028;
+2.
+Netzebene 4 und 5
+2. April 2029;
+3.
+Netzebene 6 und 7
+1. April 2030.“
+22. § 99 Abs. 3 lautet:
+„(3) Die Regulierungsbehörde hat eine Verordnung zu erlassen, in der die Methode für die Berechnung und ein einheitliches Format für die Darstellung der verfügbaren und gebuchten Netzanschlusskapazitäten einschließlich Kriterien für die Abgrenzung und Einstufung von Netzteilen nach der Kapazitätsverfügbarkeit festgesetzt wird. In dieser Verordnung sind auch einheitliche technische Kriterien für die Beurteilung einzelner Netzanschlussbegehren festzulegen. Die Berechnung der verfügbaren Netzanschlusskapazitäten hat diese Kriterien zu berücksichtigen. Die Verordnung hat sicherzustellen, dass Netzkapazitäten bestmöglich genützt werden. Die Berechnung hat die zeitliche Korrelation von Leistungsspitzen (Gleichzeitigkeiten und Nichtgleichzeitigkeiten) abzubilden, wobei die dimensionierungsrelevante netzwirksame Leistung maßgeblich ist. Vertraglich oder technisch gesicherte Flexibilitäten sind zu berücksichtigen.“
+23. Dem § 99 werden folgende Abs. 5 bis 9 angefügt:
+„(5) Die Regulierungsbehörde hat in der Verordnung gemäß § 93 Abs. 1 für die Reihung, Priorisierung und Reservierung von Netzanschlussbegehren auf den Netzebenen 3 bis 5 im Verteilernetz nach Maßgabe der Abs. 6 bis 8 Regeln festzulegen. Für das Übertragungsnetz auf den Netzebenen 1 bis 3 haben die Übertragungsnetzbetreiber entsprechende Regeln gemeinsam als einheitlichen Bestandteil ihrer Allgemeinen Netzbedingungen zur Genehmigung gemäß § 94 vorzulegen. Für Netzanschlussbegehren auf den Netzebenen 6 und 7 gilt Abs. 4. Abweichend davon kann die Regulierungsbehörde in der Verordnung gemäß § 93 Abs. 1 auch für die Reihung, Priorisierung und Reservierung von Netzanschlussbegehren auf den Netzebenen 6 und 7 nach Maßgabe der Abs. 6 bis 8 Regeln festlegen.
+(6) Die Netzanschlussbegehren gemäß Abs. 5 sind nach transparenten und diskriminierungsfreien Kriterien, insbesondere nach dem Reifegrad der Vorhaben, zu reihen. Diese Reihung kann zeitlich gruppiert erfolgen. Die Kriterien der Reihung können nach Projektphasen und Kategorien von Netzbenutzern differenziert werden. Netzanschlussbegehren können bei Ausbleiben eines angemessenen Projektfortschritts innerhalb eines von der Regulierungsbehörde festzulegenden Zeitraums ihre Reihungsposition verlieren oder aus der Reihung ausscheiden. Nähere Bestimmungen dazu sind in der Verordnung gemäß § 93 Abs. 1 festzulegen.
+(7) Netzanschlussbegehren können nach Maßgabe ihres Beitrags zu folgenden öffentlichen Interessen vorgereiht werden, wobei die Reihenfolge ihrer Anführung keine Rangordnung begründet:
+1.
+der Sicherheit und Zuverlässigkeit der Elektrizitätsversorgung;
+2.
+der Erreichung gesetzlicher Ausbauziele für Erzeugungsanlagen, Energiespeicheranlagen und Verbrauchsanlagen;
+3.
+der Errichtung von Erzeugungsanlagen in Beschleunigungsgebieten für erneuerbare Energie gemäß § 5 Z 4 EABG;
+4.
+der Deckung der Bedarfe von Betreibern unterlagerter Verteilernetze;
+5.
+einem systemdienlichen Betrieb von Anlagen und eine effiziente Kapazitätsnutzung;
+6.
+der Sicherstellung des Betriebs kritischer Infrastruktur gemäß § 3 Z 5 des Resilienz kritischer Einrichtungen-Gesetzes (RKEG), BGBl. I Nr. 60/2025.
+(8) Bei Konkurrenz um dieselben Netzkapazitäten können auf den Netzebenen 1 bis 5 wettbewerbliche Verfahren vorgesehen werden, in die alle innerhalb eines festgelegten Zeitraums eingelangten konkurrierenden Begehren einzubeziehen sind. Dieses wettbewerbliche Verfahren ist über die gemeinsame Internetplattform gemäß § 117 abzuwickeln. Anschlüsse ohne Kapazitätskonkurrenz dürfen durch wettbewerbliche Verfahren nicht verzögert werden.
+(9) Für die zum Zeitpunkt des Inkrafttretens der Abs. 5 bis 8 noch nicht gereihten Netzanschlussbegehren ist nach den Abs. 5 bis 8 vorzugehen.“
+24. In § 101 Abs. 4 Z 2 wird der Ausdruck „60%“ durch den Ausdruck „70%“ ersetzt.
+25. Im Schlussteil von § 101 Abs. 4 wird der Ausdruck „60%“ durch den Ausdruck „70%“ ersetzt.
+26. In § 104 Abs. 1 wird nach der Wortfolge „Netzbenutzern und Energiespeicheranlagen“ die Wortfolge „sowie Netzbetreibern“ eingefügt.
+27. § 104 Abs. 4 lautet:
+„(4) Verteilernetzbetreiber, die von Begrenzungen und Beschränkungen gemäß Abs. 1 betroffen sind, können diese ohne Abgeltung von wirtschaftlichen Nachteilen und Kosten an die in ihrem Netzgebiet angeschlossenen Netzbenutzer und Netzbetreiber ausschließlich nach Maßgabe des § 101 Abs. 1 und 2, des § 103, Tarifen mit unterbrechbarer bzw. regelbarer Leistung gemäß § 128 Abs. 4, sowie etwaigen sonstigen tariflichen Flexibilitätsinstrumenten der Verordnung gemäß § 135 Abs. 1 weiterreichen. Darüberhinausgehende wirtschaftliche Nachteile und Kosten unterliegen dem Engpassmanagement gemäß § 140.“
+28. Nach § 112 wird folgender § 112a samt Überschrift eingefügt:
+„Gemeinsamer Digitalisierungsplan der Netzbetreiber
+§ 112a.
+(1) Die Verteilernetzbetreiber haben gemeinsam mit dem Übertragungsnetzbetreiber einen Digitalisierungsplan mit fünfjährigem Planungshorizont zu erstellen und diesen alle zwei Jahre zu aktualisieren. Die Übertragungsnetzbetreiber koordinieren die Erstellung und Aktualisierung des Plans und haben diesen der Regulierungsbehörde zur Genehmigung vorzulegen. Bei fehlender Einigung über die Inhalte des Plans sind die strittigen Punkte und die begründeten Stellungnahmen der beteiligten Netzbetreiber dem Antrag auf Genehmigung beizulegen.
+(2) Der Plan hat die wesentlichen Digitalisierungsmaßnahmen darzustellen. Für diese Maßnahmen sind Prioritäten, Verantwortlichkeiten, Umsetzungsfristen, voraussichtliche Kosten und Nutzen sowie Kennzahlen zur Fortschrittskontrolle anzugeben. Der Plan ist auf eine effiziente Nutzung vorhandener Netzkapazitäten, Interoperabilität und Cybersicherheit auszurichten und mit den Netzentwicklungsplänen gemäß den §§ 118 und 123 abzustimmen.
+(3) Die Regulierungsbehörde hat den Plan mit Bescheid zu genehmigen, sofern die Erforderlichkeit, Angemessenheit und Wirtschaftlichkeit der Maßnahmen sowie die Kohärenz mit den Netzentwicklungsplänen nachgewiesen sind. Sie kann Änderungen verlangen und legt auch bei fehlender Einigung der Netzbetreiber die verbindlich umzusetzenden Maßnahmen, Verantwortlichkeiten und Umsetzungsfristen fest. Anträge auf Änderung des genehmigten Plans sind auch vor der nächsten Aktualisierung zulässig; die Abs. 1 bis 3 sind anzuwenden.
+(4) Die Regulierungsbehörde kann durch Verordnung nähere Bestimmungen über Verfahren, Vorlagefristen und Datenformat festlegen. Dabei sind eine nach Größe und Betroffenheit angemessene Mitwirkung der Netzbetreiber sowie die Konsultation anderer sachlich betroffener Marktteilnehmer und Organisationen vorzusehen. Der genehmigte Plan ist unter Wahrung von Geschäfts- und Betriebsgeheimnissen sowie der Netzsicherheit auf der gemeinsamen Internetplattform gemäß § 117 zu veröffentlichen.“
+29. In § 115 Z 7 wird nach der Wortfolge „bei der Regulierungsbehörde“ die Wortfolge „zur Genehmigung einzureichen“ eingefügt.
+30. In § 115 wird der Punkt am Ende der Z 26 durch einen Strichpunkt ersetzt; folgende Z 27 bis 30 werden angefügt:
+„27.
+bei geplanten Grabungsarbeiten betroffene Gebietskörperschaften und bekannte, im betreffenden Gebiet tätige Infrastrukturbetreiber frühzeitig über Koordinierungsmöglichkeiten zu informieren und Möglichkeiten gemeinsamer Grabungsarbeiten sowie einer zeitlichen Abstimmung unter Berücksichtigung verfügbarer Informationen und eingehender Koordinierungsanfragen zu prüfen. Hierbei sind geeignete zentrale elektronische Informations- und Koordinierungssysteme vorrangig zu nutzen, soweit diese zur Verfügung stehen;
+28.
+die tatsächlichen Belastungen und technische Parameter des Netzteiles in Echtzeit zu erfassen, wenn die nach der Verordnung gemäß § 99 Abs. 3 ermittelten verfügbaren Netzanschlusskapazitäten für eingereichte Netzanschlussbegehren nicht ausreichen sowie
+29.
+einen gemeinsamen Leistungskatalog mit einheitlichen technischen Anforderungen zu erstellen und anzuwenden sowie eine gemeinsame Beschaffungsstelle einzurichten oder zu beauftragen. Diese führt auf Grundlage des Leistungskatalogs gemeinsame Beschaffungen durch und stellt die Leistungen über eine elektronische Plattform zum Abruf bereit
+30.
+zur Digitalisierung des Verteilernetzbetriebs unter Einhaltung von Sicherheitsstandards einerseits Daten über den Anteil erneuerbarer Elektrizität und, sobald dies möglich ist, die Treibhausgasemissionen der durch ihr Netz gelieferten Elektrizität im Bilanzgruppenabrechnungsintervall, sowie andererseits Prognosen dieser Werte, soweit diese verfügbar sind, digital und leicht zugänglich auf der gemeinsamen Internetplattform (§ 117) bereitzustellen.“
+31. In § 117 Abs. 1 entfällt der Ausdruck „gemäß Abs. 3 Z 8“ .
+32. § 117 Abs. 3 Z 2 lautet:
+„2.
+zulässige, verfügbare und gebuchte Netzanschlusskapazitäten sowie die Anzahl und die aggregierte Leistung der offenen Anschlussbegehren für Stromerzeugungs-, Verbrauchs und Energiespeicheranlagen gemäß § 99, wobei die Angaben zu den Netzanschlusskapazitäten mit den jeweiligen Ausbaumaßnahmen, dem laufend zu aktualisierenden Projektstatus dieser Maßnahmen und den voraussichtlichen Fertigstellungsterminen zu verknüpfen sind;“
+33. In § 117 Abs. 3 wird der Punkt am Ende der Z 7 durch einen Strichpunkt ersetzt; folgende Z 8 und 9 werden angefügt:
+„8.
+den Bericht zu den Wirkungen der Netzentwicklung und der Effizienzmaßnahmen gemäß § 169 Abs. 4a;
+9.
+die gemäß § 17 Abs. 8 erarbeiteten einheitlichen Standards.“
+34. § 117 Abs. 6 lautet:
+„(6) Die Regulierungsbehörde legt Inhalt, Methodik und Form der Vergleichskennzahlen gemäß Abs. 3 Z 7 unter angemessener Berücksichtigung unterschiedlicher struktureller und geografischer Rahmenbedingungen der Verteilernetzbetreiber fest und veröffentlicht diese auf der gemeinsamen Internetplattform. Die Festlegung der Regulierungsbehörde hat jedenfalls Vergleichskennzahlen zu den Kosten und der Kosteneffizienz der Netzbetreiber gemäß § 138 Abs. 2 Z 2, zur Versorgungssicherheit, zur Digitalisierung und Datenverfügbarkeit bei den Netzbetreibern, zur Servicequalität, zur durchschnittlichen Anschlussdauer je Netzebene und je Netzbetreiber, zur Umsetzung wesentlicher Netzausbaumaßnahmen, zur tatsächlich geschaffenen zusätzlichen Anschlusskapazität sowie zur Umsetzung der Netzentwicklungspläne zu umfassen. Verteilernetzbetreiber haben hiefür erforderliche Daten unentgeltlich, elektronisch und in standardisierter Form zu übermitteln.“
+35. In § 118 Abs. 1 wird die Wortfolge „die Prognosen“ durch die Wortfolge „gemeinsame Szenarien sowie Prognosen“ ersetzt.
+36. § 118 Abs. 3 Z 1 lautet:
+„1.
+zur Ausgangssituation, zu Planungsgrundsätzen und -methoden, zur laufenden und geplanten Netzentwicklung sowie zu den regionalen Ausbauzielen für Erzeugungsanlagen, Energiespeicheranlagen und Verbrauchsanlagen,“
+37. In § 118 Abs. 3 wird am Ende der Z 12 das Wort „sowie“ angefügt; folgende Z 13 wird angefügt:
+„13.
+zur Umsetzung wesentlicher Netzausbauvorhaben, insbesondere zu den tatsächlich geschaffenen Kapazitäten, den prognostizierten und den tatsächlich angefallenen Kosten, der Entwicklung der Anschlussprozesse sowie den durch Kooperationen und Zusammenschlüsse erzielten Einsparungen “
+38. Die Überschrift zu § 119 lautet:
+„Genehmigung des Netzentwicklungsplans für das Verteilernetz“
+39. § 119 Abs. 1 bis 3 lautet:
+„(1) Die Regulierungsbehörde hat den Netzentwicklungsplan mit Bescheid zu genehmigen. Voraussetzung für die Genehmigung ist der Nachweis der bereits vorhandenen oder konkret absehbaren technischen Notwendigkeit, der Angemessenheit sowie die Kohärenz gemäß Abs. 5 Z 1. Die Verteilernetzbetreiber haben den jeweiligen Netzentwicklungsplan für das Verteilernetz bis zum 30. September eines jeden geraden Kalenderjahres der Regulierungsbehörde zur Genehmigung einzureichen und nach erfolgter Genehmigung auf der gemeinsamen Internetplattform gemäß § 117 zu veröffentlichen. Vor der Einreichung des Netzentwicklungsplans zur Genehmigung haben die Verteilernetzbetreiber alle relevanten Marktteilnehmer, insbesondere die Übertragungsnetzbetreiber, sowie die betroffenen Bundesländer über die gemeinsame Internetplattform zu konsultieren und das Ergebnis der Konsultation dort zu veröffentlichen. Das Ergebnis des Konsultationsverfahrens, unter besonderer Berücksichtigung der Stellungnahmen der Übertragungsnetzbetreiber, ist der Regulierungsbehörde vorzulegen. Die Genehmigung der Regulierungsbehörde hat bis zum 31. März zu erfolgen.
+(2) Die Regulierungsbehörde hat eine Verordnung zu erlassen, in der detailliertere, nach Netzebenen differenzierte Vorgaben zu den Angaben gemäß § 118 Abs. 3, ein einheitliches digitalisiertes, maschinenlesbares und automatisiert prüfbares Format für die Einreichung und Darstellung des Netzentwicklungsplans für das Verteilernetz sowie die Methode zur Bestimmung des Mehrkostenfaktors für die Errichtung und den Betrieb von Erdkabeln festgesetzt werden.
+(3) Die Regulierungsbehörde kann von den Verteilernetzbetreibern zu jedem Zeitpunkt die Änderung eines bereits vorgelegten und noch nicht genehmigten Netzentwicklungsplans verlangen. Anträge auf Änderung des zuletzt genehmigten Netzentwicklungsplans sind zulässig, sofern wesentliche Änderungen der Planungsgrundlagen eine neue Beurteilung notwendig machen.“
+40. § 122 Abs. 1 Z 16 lautet:
+„16.
+zur Digitalisierung des Übertragungsnetzbetriebs unter Einhaltung von Sicherheitsstandards einerseits Daten über den Anteil erneuerbarer Elektrizität und, sobald dies möglich ist, die Treibhausgasemissionen der durch ihr Netz gelieferten Elektrizität im Bilanzgruppenabrechnungsintervall, sowie andererseits Prognosen dieser Werte, soweit diese verfügbar sind, digital und leicht zugänglich auf der gemeinsamen Internetplattform (§ 117) bereitzustellen;“
+41. In § 122 Abs. 1 wird am Ende der Z 23 das Wort „sowie“ angefügt; folgende Z 24 wird angefügt:
+„24.
+die tatsächlichen Belastungen und technischen Parameter des Netzteiles in Echtzeit zu erfassen, wenn die nach der Verordnung gemäß § 99 Abs. 3 ermittelten verfügbaren Netzanschlusskapazitäten für eingereichte Netzanschlussbegehren nicht ausreichen.“
+42. In § 123 Abs. 3 wird das Wort „und“ am Ende der Z 4 durch einen Strichpunkt ersetzt und am Ende der Z 5 das Wort „und“ angefügt; folgende Z 6 wird angefügt:
+„6.
+die Umsetzung wesentlicher Netzausbauvorhaben, insbesondere die tatsächlich geschaffenen Kapazitäten, die prognostizierten und die tatsächlich angefallenen Kosten, die Entwicklung der Anschlussprozesse sowie die durch Kooperationen und Zusammenschlüsse erzielten Einsparungen.“
+43. In § 124 Abs. 1 wird nach der Wortfolge „der Nachweis der“ die Wortfolge „bereits vorhandenen und konkret absehbaren“ eingefügt.
+44. § 128 Abs. 4 wird der Ausdruck „Abschlag gemäß Abs. 4“ durch den Ausdruck „Abschlag gemäß Abs. 3“ ersetzt.
+45. Dem § 134 wird folgender Abs. 4 angefügt:
+„(4) Die Regulierungsbehörde hat auf Antrag eines Netzbetreibers über die Anerkennungsfähigkeit von Kosten gemäß § 138 Abs. 2 Z 6 auch schon vor deren tatsächlichen Entstehung zu entscheiden, sofern sämtliche Informationen für die Beurteilung der Kosten schon vor deren tatsächlichen Entstehung vorliegen.“
+46. Dem § 138 Abs. 1 wird folgender Satz angefügt:
+„Die Regulierungsbehörde hat bei der Festlegung der Regulierungssystematik darauf zu achten, dass die wirtschaftlichen Anreize zur Wahl zwischen investitionskostenintensiven und betriebskostenintensiven Maßnahmen, sofern beide Maßnahmen gleichwertige Ergebnisse erreichen, neutral sind.“
+47. § 138 Abs. 2 Z 1 lautet:
+„1.
+über die zu berücksichtigenden Gesamtkosten (TOTEX), insbesondere Investitions- und Betriebskosten, über Finanzierungskosten für die angemessene Verzinsung von Eigen- und Fremdkapital und über nicht beeinflussbare Kosten,“
+48. In § 138 Abs. 2 Z 2 wird nach dem Ausdruck „Prozesskosten“ der Ausdruck „gemäß § 138a“ eingefügt.
+49. In § 138 Abs. 2 wird am Ende der Z 4 das Wort „sowie“ durch einen Beistrich ersetzt und am Ende der Z 5 das Wort „sowie“ angefügt; folgende Z 6 wird angefügt:
+„6.
+zur Anerkennung einer erhöhten Kapitalbasis im Falle von Zusammenschlüssen von Netzbetreibern, sofern aus diesem Zusammenschluss erzielte Synergieeffekte unmittelbar zu einer Reduktion der Gesamtkosten führen.“
+50. In § 138 Abs. 3 entfällt Z 3; Z 4 und 5 erhalten die Bezeichnungen „3.“ und „4.“ .
+51. Nach § 138 wird folgender § 138a samt Überschrift eingefügt:
+„Prozesskostenrechnung sowie Kosten- und Leistungsvergleich
+§ 138a.
+(1) Die Verteilernetzbetreiber sind verpflichtet, eine Prozesskostenrechnung für die in der Verordnung gemäß Abs. 2 festgelegten Prozesse durchzuführen und diese der Regulierungsbehörde bis zu dem in der Verordnung festgelegten Zeitpunkt zu übermitteln. Die Verteilernetzbetreiber haben sämtliche Kosten des Verteilernetzbetriebs, die keinem dieser Prozesse zuzuordnen sind, gesondert als Restkosten auszuweisen und mit der Prozesskostenrechnung zu übermitteln.
+(2) Die Regulierungsbehörde hat durch Verordnung einheitliche Kriterien für die Durchführung von Prozesskostenrechnungen durch die Verteilernetzbetreiber zum Zwecke der Erhöhung der Transparenz und Vergleichbarkeit sowie die stufenweise Einbeziehung der Prozesse festzulegen.
+(3) Die Regulierungsbehörde hat die von den Verteilernetzbetreibern übermittelten Prozesskostenrechnungen auf Übereinstimmung mit den Anforderungen der Verordnung gemäß Abs. 2, insbesondere auf ihre Vollständigkeit, Plausibilität und Vergleichbarkeit zu überprüfen und anhand von geeigneten Benchmarking-Kennzahlen einen Kosten- und Leistungsvergleich durchzuführen. Dabei sind auch die Restkosten gesondert zu vergleichen. Geeignete Vergleichskennzahlen aus dem Kosten- und Leistungsvergleich sind gemäß § 117 Abs. 6 auf der gemeinsamen Internetplattform zu veröffentlichen.
+(4) Die Regulierungsbehörde hat bei unvollständigen, fehlerhaften oder nicht den Anforderungen der Verordnung gemäß Abs. 2 entsprechenden Daten den Verteilernetzbetreibern die Verbesserung aufzutragen. Der Verteilernetzbetreiber hat dem Verbesserungsauftrag binnen der von der Regulierungsbehörde gesetzten Frist nachzukommen.“
+52. In § 169 Abs. 1 wird der Punkt am Ende der Z 16 durch einen Strichpunkt ersetzt; folgende Z 17 wird angefügt:
+„17.
+die Umsetzung wesentlicher Netzausbauvorhaben, insbesondere die tatsächlich geschaffenen Kapazitäten, die prognostizierten und die tatsächlich angefallenen Kosten, die Entwicklung der Anschlussprozesse sowie die durch Kooperationen und Zusammenschlüsse erzielten Einsparungen gemäß § 118 Abs. 3 Z 13.“
+53. In § 169 wird nach Abs. 4 folgender Abs. 4a eingefügt:
+„(4a) Die Regulierungsbehörde hat im Rahmen der Überwachungstätigkeit gemäß Abs. 1 Z 17 ab dem 1. September 2029 alle 2 Jahre einen Bericht, einschließlich Empfehlungen für Verbesserungen, über die Wirkungen der Netzentwicklung und der Effizienzmaßnahmen sowie eine zusammenfassende Darstellung der Ergebnisse des Kosten- und Leistungsvergleichs gemäß § 138a auf der gemeinsamen Internetplattform gemäß § 117 zu veröffentlichen.“
+54. § 182 Abs. 2 wird der Ausdruck „Abs. 3“ durch den Ausdruck „Abs. 1“ ersetzt.
+55. In § 188 wird nach Abs. 10 folgender Abs. 11 angefügt:
+„(11) Das Inhaltsverzeichnis, § 6 Abs. 1 Z 102a, 116 und 134, die Überschrift des 3. Hauptstücks des 1. Teils, § 17 Abs. 8, § 20 Abs. 3, § 37 Abs. 2, § 41 Abs. 2, § 58 Abs. 3, § 62 Abs. 4, § 65 Abs. 3, § 70 Abs. 9, § 88, § 92 Abs. 2 Z 15 und 16, § 93 Abs. 1, § 99 Abs. 1, 1a, 3 und 5 bis 9, § 101 Abs, 4 Z 2 und Abs. 4 Schlussteil, § 104 Abs. 1 und 4, § 112a samt Überschrift, § 115 Z 7 und 26 bis 30, § 117 Abs. 1, Abs. 3 Z 2 und 7 bis 9 sowie Abs. 6, § 118 Abs. 1 und Abs. 3 Z 1, 12 und 13, die Überschrift zu § 119, § 119 Abs. 1, 2 und 3, § 122 Abs. 1 Z 16, 23 und 24, § 123 Abs. 3 Z 4, 5 und 6, § 124 Abs. 1, § 128 Abs. 4, § 134 Abs. 4, § 138 Abs. 1, Abs. 2 Z 1, 2, 4, 5 und 6,Abs. 3 Z 4 sowie Abs. 5, § 138a samt Überschrift, § 169 Abs. 1 Z 16 und 17 sowie Abs. 4a sowie § 182 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. xxx/202x treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 138 Abs. 3 Z 3 außer Kraft.“

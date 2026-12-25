@@ -1,0 +1,1345 @@
+RIS Dokument BUNDESGESETZBLATT
+FÜR DIE REPUBLIK ÖSTERREICH
+Jahrgang 2026
+Ausgegeben am 22. Dezember 2026
+Teil II
+381. Verordnung:
+Systemnutzungsentgelte-Tarife-Verordnung 2027
+381. Verordnung der Regulierungskommission der E-Control über die Entgelte für die Systemnutzung (Systemnutzungsentgelte-Tarife-Verordnung 2027 – SNE-T-V 2027)
+Aufgrund des § 135 Abs. 2 des Elektrizitätswirtschaftsgesetzes (ElWG), BGBl. I Nr. 91/2025, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 98/2026, wird verordnet:
+Regelungsgegenstand
+§ 1.
+Diese Verordnung regelt, basierend auf den Vorschriften der Systemnutzungsentgelte-Grundsatzverordnung (SNE-G-V), BGBl. II Nr. 299/2026, und unter Berücksichtigung einer Kostenwälzung auf Basis der gemäß § 134 Abs. 1 ElWG festgestellten Mengengerüste und Kosten, die Höhe der Systemnutzungsentgelte gemäß § 127 Abs. 2 Z 1 bis 5 ElWG für Entnehmer und Einspeiser von Strom und für die Bilanzgruppenverantwortlichen für alle Netzbereiche sowie Netzebenen, an die die Anlagen angeschlossen sind. Weiters werden Ausgleichszahlungen zwischen den Netzbetreibern eines Netzbereiches bestimmt und Festlegungen zum Verfahren der Kostenwälzung für das Höchstspannungsnetz und für die Netzebenen gemäß § 106 Abs. 1 Z 3 bis 7 ElWG sowie zur Brutto- und Nettobetrachtung normiert.
+Begriffsbestimmungen
+§ 2.
+(1) Im Sinne dieser Verordnung bezeichnet der Ausdruck
+1.
+„Arbeitspreis (AP)“ die auf die elektrische Arbeitseinheit (kWh) angelegten Preisansätze;
+2.
+„Blindstromzählung“ die Messung von elektrischer Blindarbeit ohne Erfassung von Leistungswerten;
+3.
+„fixe Leistungszone“ jenes bei der flexiblen Entnahme vereinbarte Ausmaß der Netznutzung, welches vom Netzbetreiber nicht vertraglich eingeschränkt werden kann;
+4.
+„Leistungspreis (LP)“ die auf die Verrechnungsleistung der Netznutzung bezogenen monatlichen Preisansätze pro Leistungseinheit kW. Die Werte basieren auf den höchsten viertelstündlichen Verbräuchen pro Monat und sind, sofern sie berechnet werden, auf zwei Kommastellen zu runden.
+5.
+„Sommer-Nieder-Arbeitspreis (SNAP)“ die Preisansätze für das Netznutzungsentgelt für Entnahmemengen je elektrischer Arbeitseinheit (kWh) täglich im Zeitraum von 1. April bis 30. September, 10 Uhr bis 16 Uhr, sofern die Mengen in dieser Zeitspanne elektronisch gemessen und vom Netzbetreiber ausgelesen wurden;
+6.
+„unterbrechbar“ den Preisansatz für Entnehmer, bei denen der Netzbetreiber berechtigt und technisch dazu in der Lage ist, die Nutzung des Netzes jederzeit oder zu vertraglich vorherbestimmten Zeiten zu unterbrechen;
+7.
+„Winter-Nieder-Arbeitspreis (WiNAP)“ die Preisansätze für das Netznutzungsentgelt für die elektrische Arbeitseinheit (kWh) täglich im Zeitraum von 1. Oktober bis 30. März, jeweils von 23 Uhr bis 5 Uhr des folgenden Tages, sofern die Mengen in dieser Zeitspanne elektronisch gemessen und vom Netzbetreiber ausgelesen wurden.
+(2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 6 ElWG und § 2 SNE-G-V.
+(3) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
+Kostenwälzung
+§ 3.
+(1) Für die Bestimmung der Netznutzungsentgelte der Übertragungsnetze werden die vom Netznutzungsentgelt abgedeckten Kostenanteile, nach Abzug der Kosten der Netzebene 3, im Verhältnis der Gesamtabgabe nach elektrischer Arbeit (kWh) nach dem Brutto-Wälzverfahren berücksichtigt:
+1.
+für den Bereich Österreich (inklusive Tirol)
+42 vH;
+2.
+für den Bereich Vorarlberg
+55 vH.
+Die verbleibenden Kostenanteile der jeweiligen Bereiche werden auf die direkt angeschlossenen Entnehmer nach den elektrischen Leistungen und nach der elektrischen Arbeit zugeteilt.
+(2) Bei der Wälzung der Netzkosten der Verteilernetzbereiche in den jeweiligen durch § 106 Z 3 bis 7 ElWG umschriebenen Netzebenen auf die Endverbraucher sind die Netzkosten je Netzebene zuzüglich dem aus der übergelagerten Netzebene abgewälzten Kostenanteil auf die direkt aus der Netzebene des Netzbereichs versorgten Entnehmer sowie auf die dieser Netzebene untergelagerten Entnehmer aufzuteilen. Die Kostenwälzung erfolgt auf Basis der abgegebenen Mengen auf den einzelnen Netzebenen. Zusätzlich ist auf eine stabile Entwicklung Bedacht zu nehmen und sind bei geringen bzw. nicht vorhandenen Mengen auf einzelnen Ebenen die Entwicklungen des gesamten Netzbereichs zu berücksichtigen und Vergleiche mit anderen Netzbereichen vorzunehmen.
+Allgemeine Vorgaben für die Entgeltbemessung
+§ 4.
+(1) Für die Festsetzung der Netzentgelte gelten, sofern nicht gesondert anderes geregelt ist, folgende Vorgaben:
+1.
+steht der Umspanner von Mittel- zu Niederspannung im Eigentum des Netzbenutzers, gilt das Netznutzungsentgelt der Netzebene 5;
+2.
+stehen alle Anlagen bis zur kundenseitigen Klemme des Mittelspannungsleitungsschaltfeldes in der Umspannanlage im Eigentum des Netzbenutzers, gilt das Netznutzungsentgelt der Netzebene 4;
+3.
+steht der Umspanner von Hoch- zu Mittelspannung im Eigentum des Netzbenutzers, gilt das Netznutzungsentgelt der Netzebene 3.
+(2) Eine Zusammenfassung von Zählpunkten für die Berechnung der Netzentgelte hat ausschließlich dann zu erfolgen, wenn es gemäß § 109 Abs. 3 ElWG geboten ist.
+Netznutzungsentgelt für Entnehmer
+§ 5.
+(1) Das Netznutzungsentgelt für Entnehmer beträgt, soweit in Abs. 2 oder in den § 6 bis § 10 nichts Abweichendes festgelegt wird, in Cent pro Hauptzählpunkt:
+1. Netznutzungsentgelt im Übertragungsnetz:
+a)
+Bereich Österreich Netzebene 1:
+Bruttokomponente:
+Cent
+0,1870
+/ kWh
+Nettokomponente Arbeit:
+Cent
+0,1900
+/ kWh
+Nettokomponente Leistung:
+Cent
+63,3
+/ kW
+b)
+Bereich Österreich Netzebene 2:
+Nettokomponente Arbeit:
+Cent
+0,3160
+/ kWh
+Nettokomponente Leistung:
+Cent
+70,0
+/ kW
+c)
+Bereich Tirol:
+Nettokomponente Arbeit:
+Cent
+0,1900
+/ kWh
+Nettokomponente Leistung:
+Cent
+63,3
+/ kW
+d)
+Bereich Vorarlberg:
+Bruttokomponente:
+Cent
+0,0000
+/ kWh
+Nettokomponente Arbeit:
+Cent
+0,0000
+/ kWh
+Nettokomponente Leistung:
+Cent
+0,0
+/ kW
+2. Netznutzungsentgelt für die Netzebene 3:
+LP (Cent/kW)
+AP (Cent/kWh)
+a)
+Bereich Burgenland:
+356
+0,84
+b)
+Bereich Kärnten:
+496
+0,98
+c)
+Bereich Niederösterreich:
+351
+0,66
+d)
+Bereich Oberösterreich:
+199
+0,46
+e)
+Bereich Salzburg:
+341
+0,59
+f)
+Bereich Steiermark:
+273
+0,60
+g)
+Bereich Tirol:
+352
+0,69
+h)
+Bereich Vorarlberg:
+145
+0,43
+i)
+Bereich Wien:
+307
+0,47
+3. Netznutzungsentgelt für die Netzebene 4:
+LP (Cent/kW)
+AP (Cent/kWh)
+a)
+Bereich Burgenland:
+616
+1,75
+b)
+Bereich Kärnten:
+580
+1,05
+c)
+Bereich Klagenfurt:
+349
+1,18
+d)
+Bereich Niederösterreich:
+414
+0,90
+e)
+Bereich Oberösterreich:
+308
+0,94
+f)
+Bereich Linz:
+380
+1,03
+g)
+Bereich Salzburg:
+369
+0,96
+h)
+Bereich Steiermark:
+337
+1,13
+i)
+Bereich Tirol:
+473
+1,01
+j)
+Bereich Innsbruck:
+388
+1,70
+k)
+Bereich Vorarlberg:
+196
+0,81
+l)
+Bereich Wien:
+345
+0,69
+4. Netznutzungsentgelt für die Netzebene 5:
+LP (Cent/kW)
+AP (Cent/kWh)
+a)
+Bereich Burgenland:
+aa) gemessene Leistung
+836
+2,97
+bb) unterbrechbar
+2,97
+b)
+Bereich Kärnten:
+680
+2,28
+c)
+Bereich Klagenfurt:
+aa) gemessene Leistung
+624
+1,89
+bb) unterbrechbar
+1,89
+d)
+Bereich Niederösterreich:
+aa) gemessene Leistung
+541
+1,34
+bb) unterbrechbar
+1,34
+e)
+Bereich Oberösterreich:
+457
+1,23
+f)
+Bereich Linz:
+505
+1,46
+g)
+Bereich Salzburg:
+522
+1,64
+h)
+Bereich Steiermark:
+458
+1,78
+i)
+Bereich Graz:
+371
+1,46
+j)
+Bereich Tirol:
+510
+1,59
+k)
+Bereich Innsbruck:
+389
+2,46
+l)
+Bereich Vorarlberg:
+289
+1,43
+m)
+Bereich Wien:
+441
+1,25
+n)
+Bereich Kleinwalsertal:
+615
+7,93
+5. Netznutzungsentgelt für die Netzebene 6:
+LP (Cent/kW)
+AP (Cent/kWh)
+a)
+Bereich Burgenland:
+aa) gemessene Leistung
+732
+3,78
+bb) unterbrechbar
+3,78
+b)
+Bereich Kärnten:
+655
+2,53
+c)
+Bereich Klagenfurt:
+aa) gemessene Leistung
+605
+2,69
+bb) unterbrechbar
+2,69
+d)
+Bereich Niederösterreich:
+aa) gemessene Leistung
+526
+2,18
+bb) unterbrechbar
+2,18
+e)
+Bereich Oberösterreich:
+516
+2,23
+f)
+Bereich Linz:
+537
+2,76
+g)
+Bereich Salzburg:
+517
+2,67
+h)
+Bereich Steiermark:
+aa) gemessene Leistung
+498
+2,60
+bb) unterbrechbar
+2,60
+i)
+Bereich Graz:
+332
+1,95
+j)
+Bereich Tirol:
+541
+2,81
+k)
+Bereich Innsbruck:
+468
+3,00
+l)
+Bereich Vorarlberg:
+419
+2,08
+m)
+Bereich Wien:
+475
+1,85
+n)
+Bereich Kleinwalsertal:
+aa) gemessene Leistung
+1 153
+8,65
+bb) unterbrechbar
+8,65
+6.
+Netznutzungsentgelt für die Netzebene 7:
+LP / Pauschalpreis
+AP (Cent/kWh)
+SNAP / WiNAP
+(Cent/kWh)
+a)
+Bereich Burgenland:
+aa) gemessene Leistung
+637 Cent/kW
+5,82
+4,66
+bb) nicht gemessene Leist.
+690 Cent/Monat
+8,43
+6,74
+cc) unterbrechbar
+6,10
+4,88
+b)
+Bereich Kärnten:
+aa) gemessene Leistung
+975 Cent/kW
+5,95
+4,76
+bb) nicht gemessene Leist.
+690 Cent/Monat
+10,52
+8,42
+cc) unterbrechbar
+6,39
+5,11
+c)
+Bereich Klagenfurt:
+aa) gemessene Leistung
+736 Cent/kW
+4,05
+3,24
+bb) nicht gemessene Leist.
+690 Cent/Monat
+6,26
+5,01
+cc) unterbrechbar
+4,79
+3,83
+d)
+Bereich Niederösterreich:
+aa) gemessene Leistung
+418 Cent/kW
+5,96
+4,77
+bb) nicht gemessene Leist.
+690 Cent/Monat
+7,52
+6,02
+cc) unterbrechbar
+6,80
+5,44
+e)
+Bereich Oberösterreich:
+aa) gemessene Leistung
+445 Cent/kW
+4,75
+3,80
+bb) nicht gemessene Leist.
+690 Cent/Monat
+6,42
+5,14
+cc) unterbrechbar
+4,85
+3,88
+f)
+Bereich Linz:
+aa) gemessene Leistung
+572 Cent/kW
+3,44
+2,75
+bb) nicht gemessene Leist.
+690 Cent/Monat
+5,96
+4,77
+cc) unterbrechbar
+5,70
+4,56
+g)
+Bereich Salzburg:
+aa) gemessene Leistung
+582 Cent/kW
+3,81
+3,05
+bb) nicht gemessene Leist.
+690 Cent/Monat
+6,40
+5,12
+cc) unterbrechbar
+4,49
+3,59
+h)
+Bereich Steiermark:
+aa) gemessene Leistung
+544 Cent/kW
+6,44
+5,15
+bb) nicht gemessene Leist.
+690 Cent/Monat
+8,29
+6,63
+cc) unterbrechbar
+6,42
+5,14
+i)
+Bereich Graz:
+aa) gemessene Leistung
+400 Cent/kW
+4,32
+3,46
+bb) nicht gemessene Leist.
+690 Cent/Monat
+5,36
+4,29
+cc) unterbrechbar
+4,10
+3,28
+j)
+Bereich Tirol:
+aa) gemessene Leistung
+579 Cent/kW
+3,59
+2,87
+bb) nicht gemessene Leist.
+690 Cent/Monat
+6,66
+5,33
+cc) unterbrechbar
+5,82
+4,66
+k)
+Bereich Innsbruck:
+aa) gemessene Leistung
+723 Cent/kW
+5,90
+4,72
+bb) nicht gemessene Leist.
+690 Cent/Monat
+8,31
+6,65
+cc) unterbrechbar
+5,45
+4,36
+l)
+Bereich Vorarlberg:
+aa) gemessene Leistung
+481 Cent/kW
+2,57
+2,06
+bb) nicht gemessene Leist.
+690 Cent/Monat
+4,21
+3,37
+cc) unterbrechbar
+3,95
+3,16
+m)
+Bereich Wien:
+aa) gemessene Leistung
+661 Cent/kW
+4,03
+3,22
+bb) nicht gemessene Leist.
+690 Cent/Monat
+6,58
+5,26
+cc) unterbrechbar
+4,88
+3,90
+n)
+Bereich Kleinwalsertal:
+aa) gemessene Leistung
+1 431 Cent/kW
+10,72
+8,58
+bb) nicht gemessene Leist.
+690 Cent/Monat
+16,67
+13,34
+cc) unterbrechbar
+9,60
+7,68
+(2) Basierend auf § 6 Abs. 3a Z 2 und 7 sowie § 7 Abs. 4a Z 2 und 7 SNE-G-V, jeweils in der Fassung der Verordnung BGBl. II Nr. 381/2026, beträgt, abweichend von Abs. 1, das Netznutzungsentgelt für folgende Entnehmer auf Netzebene 7 ab den genannten Zeitpunkten, soweit in § 6 bis § 10 nichts Abweichendes festgelegt wird, in Cent pro Hauptzählpunkt:
+Netznutzungsentgelt für die Netzebene 7:
+LP (Cent/kW)
+AP (Cent/kWh)
+SNAP / WiNAP
+(Cent/kWh)
+a)
+Bereich Kärnten (ab 1. Juli 2027):
+aa) gemessene Leistung (<=10kW)
+351
+7,79
+6,23
+bb) gemessene Leistung (>10kW)
+527
+7,79
+6,23
+cc) unterbrechbar
+6,39
+5,11
+b)
+Bereich Klagenfurt (ab 1. Juli 2027):
+aa) gemessene Leistung (<=10kW)
+250
+5,68
+4,54
+bb) gemessene Leistung (>10kW)
+375
+5,68
+4,54
+cc) unterbrechbar
+4,79
+3,83
+c)
+Bereich Salzburg (ab 1. Oktober 2027):
+aa) gemessene Leistung (<=10kW)
+210
+5,18
+4,14
+bb) gemessene Leistung (>10kW)
+315
+5,18
+4,14
+cc) unterbrechbar
+4,49
+3,59
+Netznutzungsentgelt für Flexibilitätsleistung
+§ 6.
+Das Netznutzungsentgelt für Erbringer von Regelreserve oder anderer marktgestützt beschaffter Flexibilitätsleistungen wird für Arbeit und zusätzliche Leistung gemäß § 11 SNE-G-V, die durch die Erbringung einer Flexibilitätsleistung verursacht werden, für alle Netzbereiche und Netzebenen in Cent wie folgt bestimmt:
+1.
+Zusätzlich bezogene Arbeit:
+0,085 /kWh
+2.
+Zusätzliche Leistung:
+8,33 /kW.
+Netznutzungsentgelt für saisonale Speicher
+§ 7.
+Das Netznutzungsentgelt für saisonale Speicher gemäß § 2 Abs. 1 Z 13 SNE-G-V wird für alle Netzbereiche und Netzebenen in Cent wie folgt bestimmt:
+1.
+Arbeit:
+0,190 /kWh
+2.
+Leistung:
+40 /kW.
+Netznutzungsentgelt für Elektrolyse mit bilanzieller Wiedereinspeisung
+§ 8.
+Das Netznutzungsentgelt für Elektrolyse mit bilanzieller Wiedereinspeisung gemäß § 2 Abs. 1 Z 3 SNE-G-V wird für alle Netzbereiche und Netzebenen in Cent wie folgt bestimmt:
+1.
+Arbeit:
+0,190 /kWh
+2.
+Leistung:
+40 /kW.
+Netznutzungsentgelt für gemeinsame Energienutzung im Nahebereich
+§ 9.
+Der Arbeitspreis für das Netznutzungsentgelt gemäß § 5 wird für die gemeinsame Energienutzung sowie Eigenversorgungsanlagen im Nahebereich gemäß § 70 Abs. 6 in Verbindung mit § 128 Abs. 5 ElWG wie folgt reduziert:
+1.
+im Lokalbereich für die Netzebenen 6 und 7 um 49%,
+2.
+im Regionalbereich
+a)
+für die Netzebenen 6 und 7 um 22%,
+b)
+für die Netzebenen 4 und 5 um 58%,
+3.
+im Standortbereich gemäß § 70 Abs. 6 Z 1 und 2 ElWG um 100%.
+Die reduzierten Arbeitspreise sind in Cent/kWh anzugeben und auf zwei Kommastellen kaufmännisch zu runden.
+Netznutzungsentgelt für flexible Entnahme
+§ 10.
+(1) Bei Vereinbarungen zwischen Netzbetreibern und Netzbenutzern über flexible Entnahme wird folgendes gegenüber § 5 Abs. 1 verringertes Netznutzungsentgelt in Cent/kW bzw. für erneuerbare Hybridanlagen zusätzlich in Cent/kWh bestimmt:
+a) verringerter Leistungspreis für flexible Entnahme
+in Cent/kW
+NE 1
+NE 2
+NE 3
+NE 4
+NE 5
+NE 6
+NE 7
+1.
+Burgenland:
+89,00
+154,00
+209,00
+183,00
+159,25
+2.
+Kärnten:
+124,00
+145,00
+170,00
+163,75
+243,75
+3.
+Klagenfurt:
+87,25
+156,00
+150,75
+184,00
+4.
+Niederösterreich:
+87,75
+103,50
+135,25
+131,50
+104,50
+5.
+Oberösterreich:
+49,75
+77,00
+114,25
+129,00
+111,25
+6.
+Linz:
+95,00
+126,25
+134,25
+143,00
+7.
+Salzburg:
+85,25
+92,25
+130,50
+129,25
+145,50
+8.
+Steiermark:
+68,25
+84,25
+114,50
+124,50
+136,00
+9.
+Graz:
+92,75
+83,00
+100,00
+10.
+Tirol:
+88,00
+118,25
+127,50
+135,25
+144,75
+11.
+Innsbruck:
+97,00
+97,25
+117,00
+180,75
+12.
+Vorarlberg:
+36,25
+49,00
+72,25
+104,75
+120,25
+13.
+Wien:
+76,75
+86,25
+110,25
+118,75
+165,25
+14.
+Kleinwalsertal:
+153,75
+288,25
+357,75
+15.
+Österreichischer Bereich:
+15,83
+17,50
+b) verringerter Arbeitspreis für erneuerbare Hybridanlagen
+in Cent/kWh
+NE 1
+NE 2
+NE 3
+NE 4
+NE 5
+NE 6
+NE 7
+1.
+Burgenland:
+0,21
+0,44
+0,74
+0,95
+1,46
+2.
+Kärnten:
+0,25
+0,26
+0,57
+0,63
+1,49
+3.
+Klagenfurt:
+0,30
+0,47
+0,67
+1,01
+4.
+Niederösterreich:
+0,17
+0,23
+0,34
+0,55
+1,49
+5.
+Oberösterreich:
+0,12
+0,24
+0,31
+0,56
+1,19
+6.
+Linz:
+0,26
+0,37
+0,69
+0,86
+7.
+Salzburg:
+0,15
+0,24
+0,41
+0,67
+0,95
+8.
+Steiermark:
+0,15
+0,28
+0,45
+0,65
+1,61
+9.
+Graz:
+0,37
+0,49
+1,08
+10.
+Tirol:
+0,17
+0,25
+0,40
+0,70
+0,90
+11.
+Innsbruck:
+0,43
+0,62
+0,75
+1,48
+12.
+Vorarlberg:
+0,11
+0,20
+0,36
+0,52
+0,64
+13.
+Wien:
+0,12
+0,17
+0,31
+0,46
+1,01
+14.
+Kleinwalsertal:
+1,98
+2,16
+2,68
+15.
+Österreichischer Bereich:
+0,05
+0,08
+(2) Bei Vereinbarungen zwischen Netzbetreibern und Netzbenutzern über flexible Entnahme wird folgendes gegenüber § 5 Abs. 2 verringertes Netznutzungsentgelt in Cent/kW bzw. für erneuerbare Hybridanlagen zusätzlich in Cent/kWh bestimmt:
+a)
+verringerter Leistungspreis für flexible Entnahme
+Cent/kW
+1.
+Kärnten:
+87,75
+2.
+Klagenfurt:
+62,50
+3.
+Salzburg:
+52,50
+b)
+verringerter Arbeitspreis für erneuerbare Hybridanlagen
+Cent/kWh
+1.
+Kärnten:
+1,95
+2.
+Klagenfurt:
+1,43
+3.
+Salzburg:
+1,30
+(3) Wenn die bezogene Leistung im eingeschränkten Zeitraum die fixe Leistungszone überschreitet, kommt für diese Leistungsüberschreitung der zehnfache Leistungspreis gemäß § 5 zusätzlich zur Verrechnung.
+Netzverlustentgelt
+§ 11.
+Für das je Hauptzählpunkt zu entrichtende Netzverlustentgelt werden folgende Entgelte bestimmt:
+a)
+Für Einspeiser (unabhängig von Netzebene und Netzbereich)
+0,295 Cent/kWh;
+b)
+Für Entnehmer je Netzebene (NE) und Netzbereich in Cent/kWh:
+Netzbereich
+NE 1
+NE 2
+NE 3
+NE 4
+NE 5
+NE 6
+NE 7
+1.
+Österreich:
+0,104
+0,161
+-
+-
+-
+-
+-
+2.
+Burgenland:
+-
+-
+0,000
+0,000
+0,000
+0,000
+0,000
+3.
+Kärnten:
+-
+-
+0,226
+0,254
+0,301
+0,556
+0,667
+4.
+Klagenfurt:
+-
+-
+-
+0,185
+0,309
+0,483
+0,629
+5.
+Niederösterreich:
+-
+-
+0,083
+0,097
+0,148
+0,229
+0,269
+6.
+Oberösterreich:
+-
+-
+0,102
+0,125
+0,208
+0,480
+0,559
+7.
+Linz:
+-
+-
+-
+0,042
+0,079
+0,204
+0,306
+8.
+Salzburg:
+-
+-
+0,146
+0,191
+0,251
+0,471
+0,494
+9.
+Steiermark:
+-
+-
+0,146
+0,154
+0,157
+0,256
+0,346
+10.
+Graz:
+-
+-
+-
+-
+0,267
+0,355
+0,707
+11.
+Tirol:
+0,104
+0,104
+0,086
+0,186
+0,283
+0,495
+0,514
+12.
+Innsbruck:
+-
+-
+-
+0,102
+0,134
+0,283
+0,612
+13.
+Vorarlberg:
+0,000
+0,000
+0,074
+0,099
+0,152
+0,278
+0,487
+14.
+Wien:
+-
+-
+0,092
+0,120
+0,147
+0,258
+0,588
+15.
+Kleinwalsertal:
+-
+-
+-
+-
+0,131
+0,260
+0,350
+Netzanschlussentgelt
+§ 12.
+(1) Als Kostensätze für den aufwandsorientierten Anteil sind folgende Beträge zu entrichten:
+Euro/Abzweig bzw. Anschluss
+NE 4
+300 000
+NE 6
+5 500
+NE 7 - Kleinstanschluss
+1 000
+NE 7 – Anschluss bis 50 kW
+2 000
+NE 7 – Anschluss über 50 kW
+4 000
+(2) Als pauschaler Anteil des Netzanschlussentgelts sind folgende Beträge in Euro pro kW in allen Netzbereichen zu entrichten:
+Euro
+Netzebene 1
+17
+Netzebene 2
+17
+Netzebene 3
+22
+Netzebene 4
+50
+Netzebene 5
+84
+Netzebene 6
+126
+Netzebene 7
+195
+(3) Für Netzanschlüsse gemäß § 18 Abs. 7 SNE-G-V von Stromerzeugungsanlagen, welche Anschlusskapazitäten für einen systemdienlichen Betrieb im Sinne der Methode über die Berechnung der Netzanschlusskapazitäten gemäß § 99 Abs. 3 ElWG nutzen, sowie für Netzanschlüsse, für die ein dauerhaft flexibler Netzzugang in Einspeiserichtung vereinbart wird, sind die Beträge des Abs. 2 auf 75% zu reduzieren.
+Regelleistungsentgelt
+§ 13.
+Für das von Einspeisern, einschließlich Kraftwerksparks, zu entrichtende Regelleistungsentgelt werden folgende Entgelte in Cent/kWh bestimmt:
+1.
+Bereich Österreich:
+0,1710;
+2.
+Bereich Tirol:
+0,1710;
+3.
+Bereich Vorarlberg:
+0,1710.
+Entgelte für sonstige Leistungen
+§ 14.
+(1) Netzbetreiber sind berechtigt, für die Erbringung sonstiger Leistungen, die nicht durch die Entgelte gemäß § 127 Abs. 2 Z 1 bis Z 4 ElWG abgegolten und vom Netzbenutzer unmittelbar verursacht sind, folgende Entgelte in Euro zu verrechnen:
+1.
+Entgelte für Mahnungen:
+a)
+erste Mahnung
+0,00;
+b)
+jede weitere Mahnung
+2,00;
+c)
+letzte Mahnung gemäß § 34 Abs. 1 ElWG
+6,00.
+2.
+Abschaltung und Wiedereinschaltung:
+a)
+Abschaltung und Wiederherstellung des Netzzugangs gemäß § 34 Abs. 1 ElWG vor Ort
+30,00;
+b)
+Abschaltung oder Wiedereinschaltung vor Ort aus Gründen einer sonstigen Vertragsverletzung oder auf Wunsch des Kunden
+36,00;
+c)
+Abschaltung oder Wiedereinschaltung aus der Ferne
+0,00;
+d)
+Einschaltung bei Vertragsbeginn bzw. Abschaltung bei Vertragsende
+0,00.
+3.
+Ablesung von Messeinrichtungen und Zwischenabrechnung auf Wunsch des Netzbenutzers
+a)
+Ablesung vor Ort mit Zwischenabrechnung
+15,00;
+b)
+nur Ablesung vor Ort ohne Zwischenabrechnung
+10,00;
+c)
+nur Zwischenabrechnung ohne Ablesung vor Ort
+5,00.
+4.
+Montage oder Demontage ab der zweiten zusätzlichen Messeinrichtung eines aktiven Kunden
+50,00;
+5.
+Überprüfung oder Austausch von Messeinrichtungen im Eigentum des Netzbetreibers auf Wunsch des Netzbenutzers:
+a)
+Überprüfung von Messeinrichtungen vor Ort
+40,00;
+b)
+Überprüfung von Messeinrichtungen hinsichtlich der Verkehrsfehlergrenze gemäß Maß- und Eichgesetz nach Ausbau der Messeinrichtung
+70,00;
+c)
+Austausch von Messeinrichtungen für Drehstromzählung und andere Niederspannungszählungen (exklusive Wandler und Lastprofilzähler)
+20,00;
+d)
+Austausch von Messeinrichtungen für Lastprofilzählung sowie Wandler
+150,00.
+Die Verrechnung dieser Leistung ist bei defekten Messeinrichtungen unzulässig.
+6.
+Einbau einer Fernsteuerung bzw fernwirktechnischen Schnittstelle für Wirkleistungsvorgaben gemäß Pkt. 5.6 TOR-Verteilernetzanschluss Hoch- und Mittelspannung bzw. gemäß Pkt. 6.2.1. TOR-Stromerzeugungsanlagen für Typ B, C und D und Art. 14 bis Art. 16 der Verordnung (EU) 2016/631 zur Festlegung eines Netzkodex mit Netzanschlussbestimmungen für Stromerzeuger, ABl. L 112 vom 27.04.2016 S. 1, soweit keine Freistellung gemäß Art. 60 Abs. 1 in Verbindung mit Art. 62 Abs. 9 der Verordnung (EU) 2016/631 vorliegt:
+a)
+Netzanschluss auf der NE 1, 2 oder 3
+20 000;
+b)
+Netzanschluss auf der NE 4 oder 5
+15 000;
+c)
+Netzanschluss auf der NE 6 oder 7
+10 000.
+Sofern die Kosten für den Einbau vom Netzbenutzer selbst getragen werden, ist die Höhe dieses Entgelts entsprechend zu vermindern.
+7.
+Abrechnungspunkte gemäß § 110 ElWG:
+a)
+Einrichtung eines zusätzlichen Abrechnungspunktes: anlassbezogene Verrechnung, höchstens jedoch
+20,00;
+b)
+laufender Betrieb (inkl. Ablesung und Verrechnung)
+4,00;
+8.
+die Vereinbarung eines nicht standardisierten Messkonzepts gemäß § 111 Abs. 4 ElWG.
+20,00.
+Wird die Leistung gemäß Z 3, 4 und 5 auf Wunsch des Kunden im Zeitraum von Montag bis Freitag, 19.00 Uhr bis 7.00 Uhr, sowie an Samstagen, Sonntagen und gesetzlichen Feiertagen erbracht, ist das Zweifache des jeweiligen Entgelts zu verrechnen.
+(2) Die Entgelte gemäß Abs. 1 sind jeweils im Anlassfall zu verrechnen. Das Entgelt gemäß Abs. 1 Z 7 lit. b ist monatlich zu verrechnen.
+Sonstige Entgelte für den Betrieb der Netzebene 3 zwischen Netzbetreibern
+§ 15.
+(1) Für die Netznutzung der Netzebene 3 der Austrian Power Grid AG sind folgende Jahresbeträge (in tausend Euro – TEUR) in zwölf gleichen Teilbeträgen monatlich zu leisten, wobei alle Rechnungen am 15. des dem Leistungserbringungsmonat folgenden Monats fällig sind:
+1.
+WIENER NETZE GmbH zahlt an Austrian Power Grid AG
+3 252,16;
+2.
+Energienetze Steiermark GmbH zahlt an Austrian Power Grid AG
+1 292,85;
+3.
+Netz Oberösterreich GmbH zahlt an Austrian Power Grid AG
+14 417,35;
+4.
+KNG-Kärnten Netz GmbH zahlt an Austrian Power Grid AG
+9 325,45;
+5.
+Salzburg Netz GmbH zahlt an Austrian Power Grid AG
+1 169,40;
+6.
+TINETZ-Tiroler Netze GmbH zahlt an Austrian Power Grid AG
+1 656,13.
+(2) Für die Netznutzung der Netzebene 3 der Tiroler Übertragungsnetz GmbH sind folgende Jahresbeträge (in tausend Euro – TEUR) in zwölf gleichen Teilbeträgen monatlich zu leisten, wobei alle Rechnungen am 15. des dem Leistungserbringungsmonat folgenden Monats fällig sind:
+1.
+TINETZ-Tiroler Netze GmbH zahlt an Tiroler Übertragungsnetz GmbH
+597,78.
+(3) Für die Netznutzung der Netzebene 3 in den Netzbereichen Oberösterreich und Linz ist ein Jahresbetrag von TEUR 5 337,73 in zwölf gleichen Teilbeträgen monatlich von der Linz Netz GmbH an die Netz Oberösterreich GmbH zu leisten.
+(4) Für die Netznutzung der Netzebene 3 in den Netzbereichen Oberösterreich und Salzburg ist ein Jahresbetrag von TEUR 114,77 in zwölf gleichen Teilbeträgen monatlich von der Netz Oberösterreich GmbH an die Salzburg Netz GmbH zu leisten.
+Ausgleichszahlungen
+§ 16.
+Die Ausgleichszahlungen werden als Nettozahlungen in TEUR, die Jahresbeträge darstellen, festgelegt und sind in pro festgelegtem Zeitraum jeweils gleichen Teilbeträgen monatlich wie folgt zu leisten. Da das unterschiedliche Inkrafttreten des geänderten Verrechnungssysteme auf der NE 7 noch nicht bekannt ist, werden die Ausgleichszahlungswerte für jeweils das gesamte Kalenderjahr dargestellt. Eine entsprechende Aliquotierung nach Inkrafttreten ist in weiterer Folge je nach Festlegung erforderlich:
+1.
+Netzbereich Niederösterreich:
+Zahler
+in TEUR
+Netz Niederösterreich GmbH
+wüsterstrom E-Werk GmbH
+Stadtwerke Amstetten GmbH
+Empfänger
+Stadtbetriebe Mariazell GmbH
+147,51
+38,39
+52,69
+Anton Kittel Mühle Plaika GmbH
+82,44
+21,45
+29,45
+E-Werk Schwaighofer GmbH
+170,21
+44,30
+60,80
+Elektrizitätswerke Eisenhuber GmbH & Co KG
+305,06
+79,39
+108,97
+Heinrich Polsterer & Mitgesellschafter GesnbR
+12,60
+3,28
+4,50
+Forstverwaltung Seehof GmbH
+28,98
+7,54
+10,35
+2.
+Netzbereich Steiermark:
+Zahler
+in TEUR
+Energienetze Steiermark GmbH
+E-Werk Gösting Stromversorgungs GmbH
+STGD Kindberg E-Werk Nebenbetriebe
+Empfänger
+Feistritzwerke-STEWEAG-GmbH
+5 394,80
+212,02
+63,15
+Stadtwerke Kapfenberg GmbH
+1 317,01
+51,76
+15,42
+Stadtwerke Mürzzuschlag Gesellschaft m.b.H.
+625,30
+24,57
+7,32
+Stadtwerke Voitsberg GmbH
+198,35
+7,80
+2,32
+Stadtwerke Judenburg Aktiengesellschaft
+505,73
+19,88
+5,92
+Stadtwerke Bruck an der Mur GmbH
+56,83
+2,23
+0,67
+Stadtwerke Hartberg Energieversorgungs GmbH
+79,60
+3,13
+0,93
+Stadtwerke Köflach GmbH
+1 495,56
+58,78
+17,51
+3.
+Netzbereich Tirol:
+Zahler
+in TEUR
+Stadtwerke Schwaz GmbH
+TINETZ-Tiroler Netze GmbH
+Stadtwerke Wörgl GmbH
+Empfänger
+Elektrizitätswerke Reutte AG
+41,04
+711,78
+166,98
+Stadtwerke Kufstein GmbH
+32,89
+570,38
+133,81
+Anton Kittel Mühle Plaika GmbH
+12,11
+210,05
+49,28
+HALLAG Kommunal GmbH
+6,34
+110,00
+25,81
+Stadtwerke Kitzbühel e.U.
+55,94
+970,06
+227,57
+Kraftwerk Haim K.G.
+54,42
+943,75
+221,40
+Elektrizitätswerk Schattwald e.U.
+21,19
+367,45
+86,20
+4.
+Netzbereich Vorarlberg:
+Zahler
+in TEUR
+Vorarlberger Energienetze GmbH
+Stadtwerke Feldkirch
+Empfänger
+Montafonerbahn Aktiengesellschaft
+1 776,29
+376,79
+Elektrizitätswerke Frastanz Gesellschaft m.b.H.
+717,81
+152,26
+5.
+Netzbereich Oberösterreich:
+a) Zahler:
+TEUR
+aa)
+eww AG
+2 244,50
+bb)
+Netz Oberösterreich GmbH
+3 966,77
+b) Empfänger:
+TEUR
+aa)
+Siegfried Gernot Mayr
+26,93
+bb)
+E-Werk Redlmühle Bernhard Drack
+77,47
+cc)
+E-Werk Dietrichschlag eGen
+58,71
+dd)
+K. u. F. Drack Gesellschaft m.b.H. & Co. KG
+388,77
+ee)
+E-Werk Altenfelden GmbH
+25,12
+ff)
+Energieversorgungs GmbH
+82,61
+gg)
+Kraftwerk Glatzing-Rüstorf eGen
+1 031,98
+hh)
+Revertera’sches Elektrizitätswerk
+229,25
+ii)
+EVU Gerald Mathe e.U.
+149,39
+jj)
+Energie Ried GmbH
+3 814,21
+kk)
+Schwarz, Wagendorffer & Co, Elektrizitätswerk GmbH
+326,84
+6.
+Netzbereich Linz:
+a) Zahler:
+TEUR
+aa)
+LINZ NETZ GmbH
+2 102,52
+b) Empfänger:
+TEUR
+aa)
+Ebner Strom GmbH
+1 393,80
+bb)
+E-Werk Sarmingstein Ing. H. Engelmann & Co KG
+49,75
+cc)
+Elektrizitätswerk Clam Carl-Philip Clam-Martinic e.U.
+164,47
+dd)
+Elektrizitätswerk Perg GmbH
+494,51
+Inkrafttreten
+§ 17.
+(1) Diese Verordnung tritt, sofern Abs. 2 nichts anderes bestimmt, mit 1. Jänner 2027 in Kraft. Gleichzeitig tritt die Systemnutzungsentgelte-Verordnung 2018, BGBl. II Nr. 398/2017, zuletzt geändert durch die Verordnung BGBl. II Nr. 305/2025, außer Kraft.
+(2) Die Netzentgelte des § 5 zum WiNAP treten mit 1. Oktober 2027 in Kraft.
+Primus

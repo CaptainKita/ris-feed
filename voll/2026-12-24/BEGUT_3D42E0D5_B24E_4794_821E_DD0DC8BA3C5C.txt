@@ -1,0 +1,135 @@
+RIS Dokument Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der die Gesundheitstelematikverordnung 2013 geändert wird (Gesundheitstelematikverordnungsnovelle 2027)
+Auf Grund des § 28 des Gesundheitstelematikgesetzes 2012, BGBl. I Nr. 111/2012, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 67/2026, sowie des § 2 Abs. 6 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 156/2023, wird im Einvernehmen mit dem Bundesminister für Finanzen verordnet:
+Die Gesundheitstelematikverordnung 2013 (GTelV 2013), BGBl. II Nr. 506/2013, zuletzt geändert durch die Gesundheitstelematik-Anpassungsverordnung 2025, BGBl. II Nr. 11/1025, wird wie folgt geändert:
+1. § 1 Abs. 1 Z 1 lautet:
+„1.
+die Definition der zu verwendenden Rollen für
+a)
+Gesundheitsdiensteanbieter (§ 2 Abs. 1 Z 1),
+b)
+die den Gesundheitsdiensteanbietern im Sinne des Art. 29 DSGVO unterstellten Personen, die
+aa)
+in den in § 9 Abs. 2 Z 1 GTelG 2012 genannten Berufsregistern geführt werden (§ 2 Abs. 1 Z 2) und
+bb)
+die diese in medizinischen und administrativen Angelegenheiten unterstützen (§ 2 Abs. 1 Z 3) und
+c)
+die Organisationen, die gegenüber Gesundheitsdiensteanbietern gesetzlich vorgesehene Träger-, Steuerungs- oder Verwaltungsaufgaben wahrnehmen (§ 2 Abs. 1 Z 4),“
+2. Die Überschrift zum 2. Abschnitt lautet:
+„Rollen“
+3. Die Überschrift zu § 2 entfällt.
+4. § 2 lautet:
+„ § 2.
+(1) Bei der elektronischen Verarbeitung von Gesundheitsdaten und genetischen Daten (Art. 4 Z 15 und 13 DSGVO) haben
+1.
+Gesundheitsdiensteanbieter im Sinne des § 2 Z 2 GTelG 2012 ausschließlich die in der Anlage 1 ,
+2.
+die den Gesundheitsdiensteanbietern im Sinne des Art. 29 DSGVO unterstellten Personen, die in den in § 9 Abs. 2 Z 1 GTelG 2012 genannten Berufsregistern geführt werden, ausschließlich die in Teil 1 der Anlage 1 ,
+3.
+die den Gesundheitsdiensteanbietern im Sinne des Art. 29 DSGVO unterstellten Personen, die diese in medizinischen und administrativen Angelegenheiten unterstützen, ausschließlich die in Anlage 2 und
+4.
+die Organisationen, die gegenüber Gesundheitsdiensteanbietern gesetzlich vorgesehene Träger-, Steuerungs- oder Verwaltungsaufgaben wahrnehmen, ausschließlich die in Anlage 3
+definierten Rollen zu verwenden.
+(2) Werden die in Abs. 1 Genannten in mehreren Rollen tätig, ist die jeweils auf den konkreten Verarbeitungsvorgang zutreffende Rolle zu verwenden.
+(3) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin kann im Internet eine nähere Beschreibung der in der Anlage 1 genannten Rollen veröffentlichen, in der insbesondere einzelne Rollen erläutert oder Abgrenzungen der Rollen vorgenommen werden.“
+5. In § 3 wird jeweils das Wort „ Anlage “ durch das Wort „ Anlage 1 “ ersetzt.
+6. In § 3 Abs. 3 Z 4 wird die Wortfolge „Antragstellerin/vom Antragsteller“ durch die Wortfolge „antragstellenden Person“ ersetzt.
+7. In § 3 Abs. 3 Z 11 wird der Ausdruck „§ 10 Abs. 1“ durch den Ausdruck „§ 10 Abs. 1 Z 1 oder Z 2“ ersetzt.
+8. In § 5 Abs. 3 wird im Einleitungsteil der Ausdruck „§ 9 Abs. 3 Z 2 lit. a“ durch den Ausdruck „§ 9 Abs. 3 Z 2 lit. a sublit. aa“ und in Z 2 wird der Ausdruck „§ 10 Abs. 1 Z 6“ durch den Ausdruck „§ 10 Abs. 1 Z 2 in Verbindung mit Z 1 lit. b“ ersetzt.
+9. In § 5 Abs. 4 wird die Wortfolge „Bundesminister für Gesundheit“ durch die Wortfolge „für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin“ und der Ausdruck „§ 10 Abs. 1 Z 6“ durch den Ausdruck „§ 10 Abs. 3 Z 1 lit. b“ ersetzt.
+10. § 6 bis § 8 samt jeweiliger Überschrift lauten:
+„Eintragung durch Übermittlung aus Registern
+§ 6.
+(1) Die Registrierungsstellen, die die in § 9 Abs. 3 Z 1 GTelG 2012 genannten Verzeichnisse führen, haben dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin
+1.
+die in § 10 Abs. 1 Z 1 GTelG 2012 genannten Daten von allem im jeweiligen Register eingetragenen Gesundheitsdiensteanbietern sowie
+2.
+die in § 10 Abs. 1 Z 3 GTelG 2012 genannten Daten von allen einem Gesundheitsdiensteanbieter im Sinne des Art. 29 DSGVO unterstellten Personen, die in dem jeweiligen Register geführt werden,
+zu übermitteln. Die Übermittlung hat von Montag bis Freitag zu erfolgen.
+(2) Die Pflicht zur Übermittlung gemäß Abs. 1 umfasst alle, die zum Übermittlungszeitpunkt zur Wahrnehmung einer in Teil 1 der Anlage 1 genannten Rolle berechtigt sind.
+Eintragung durch Meldung
+§ 7.
+(1) Die in § 9 Abs. 3 Z 2 GTelG 2012 genannten Registrierungsstellen haben dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin
+1.
+die in § 10 Abs. 1 Z 2 GTelG 2012 genannten Daten der ihrem jeweiligen Wirkungsbereich zugeordneten Gesundheitsdiensteanbieter sowie
+2.
+die in § 10 Abs. 1 Z 4 GTelG 2012 genannten Daten von den den Gesundheitsdiensteanbietern im Sinne des Art. 29 DSGVO unterstellten Personen, die diese in medizinischen und administrativen Angelegenheiten unterstützen
+zu übermitteln. Die Übermittlung hat zumindest einmal monatlich, bei Wegfall der Berechtigung zur Wahrnehmung der Rolle jedoch unverzüglich, zu erfolgen.
+(2) Die Pflicht zur Übermittlung gemäß Abs. 1 umfasst alle, die zum Übermittlungszeitpunkt zur Wahrnehmung einer in Teil 2 der Anlage 1 oder in Anlage 2 genannten Rolle berechtigt sind.
+Eintragung durch Übermittlung an den für das Gesundheitswesen zuständigen Bundesminister oder die zuständige Bundesministerin
+§ 8.
+(1) Dem für das Gesundheitswesen zuständige Bundesminister oder der zuständigen Bundesministerin sind von
+1.
+den Gesundheitsdiensteanbietern, für die gemäß § 9 Abs. 3 Z 3 GTelG 2012 der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin die zuständige Registrierungsstelle ist, sowie
+2.
+den Organisationen, die gegenüber Gesundheitsdiensteanbietern gesetzlich vorgesehene Träger-, Steuerungs- oder Verwaltungsaufgaben wahrnehmen,
+die für die Eintragung erforderlichen Daten gemäß § 10 Abs. 1 GTelG 2012 zu übermitteln. Jede Änderung dieser Daten, insbesondere der Wegfall der Berechtigung zur Wahrnehmung der Rolle, ist dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin unverzüglich zu übermitteln.
+(2) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat vor der erstmaligen Eintragung in den eHealth-Verzeichnisdienst die ihm oder ihr gemäß Abs. 1 übermittelten Daten auf Vorliegen aller Voraussetzungen für die Eintragungen zu prüfen. Liegen die Voraussetzungen vor, ist die Eintragung in den eHealth-Verzeichnisdienst vorzunehmen. Liegen die Voraussetzungen für die Eintragung nicht vor, ist über die nicht vorgenommene Eintragung ein Bescheid zu erlassen.
+(3) Beabsichtigt der Gesundheitsdiensteanbieter mit der Eintragung in den eHealth-Verzeichnisdienst auch die Eintragung in den Gesundheitsdiensteanbieterindex (§ 19 GTelG 2012), so hat er bei der Übermittlung der Daten gemäß Abs. 1 anzugeben, dass es sich bei ihm um einen ELGA-Gesundheitsdiensteanbieter (§ 2 Z 10 GTelG 2012) handelt und ist dies ausführlich zu begründen. Die Eintragung in den Gesundheitsdiensteanbieterindex setzt die Eintragung in den eHealth-Verzeichnisdienst voraus.“
+11. Der bisherige 5. Abschnitt erhält die Bezeichnung „6. Abschnitt“ , § 11 erhält die Bezeichnung „§ 14“ und § 12 erhält die Bezeichnung „§ 15“ .
+12. Nach § 10 wird folgender neuer 5. Abschnitt eingefügt:
+„5. Abschnitt
+Plattform Gerichtete ad-hoc-Kommunikation
+Betreiberfestlegung
+§ 11.
+Der Bundesrechenzentrum GmbH obliegt der Betrieb und die Wartung des Verzeichnisdienstes für die gerichtete ad-hoc-Kommunikation (§ 10a GTelG 2012), wobei Art, Umfang und Dauer sowie der für die damit verbundenen Leistungen zu entrichtete Kostenersatz mittels vertraglicher Grundlage zu konkretisieren sind. Die Bundesrechenzentrum GmbH kann auch mit den Aufgaben der Verrechnungsstelle betraut werden, sofern für die Nutzung des Verzeichnisdienstes Entgelte eingehoben werden.
+Zulassungsverfahren für PGK-Hubs
+§ 12.
+(1) Betreiberinnen und Betreiber von PGK-Hubs haben vor Aufnahme des Betriebes eine Zulassung durch den für das Gesundheitswesen zuständigen Bundesminister oder die zuständige Bundesministerin zu beantragen.
+(2) Die Zulassung ist zu gewähren
+1.
+sofern durch den Antrag glaubhaft gemacht wird, dass der PGK-Hub dem Stand der Technik entsprechende Vorkehrungen für die technische und organisatorische Sicherheit des PGK-Hubs hinsichtlich
+a)
+der kryptographischen Schlüssel und technischen Identitäten,
+b)
+der Berechtigungsverwaltung, einer sicheren Konfiguration,
+c)
+dem Schutz vor Schwachstellen und Angriffen,
+d)
+der Überwachung sicherheitsrelevanter Ereignisse und der Vorfallbehandlung,
+e)
+der Datensparsamkeit sowie
+f)
+der Sicherstellung einer angemessenen Verfügbarkeit
+getroffen hat und
+2.
+dem Antrag ein Gutachten einer Ziviltechnikerin oder eine Ziviltechnikers beigelegt ist, welches die in Z 1 genannten technischen und organisatorischen Kriterien entsprechend eines dem Stand der Technik entsprechenden Sicherheitsniveaus bewertet.
+(3) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin ist ermächtigt, bei der Bewertung der im Antrag angeführten Sicherheitskriterien eine unabhängige sachverständige Stelle beizuziehen. Die Zulassung oder Ablehnung erfolgt mittels Bescheids des für das Gesundheitswesen zuständigen Bundesministers oder der zuständigen Bundesministerin.
+Untersagung der Fortsetzung des Betriebs und Mitwirkungspflicht
+§ 13.
+(1) Die Fortsetzung des Betriebs eines PGK-Hubs kann durch den für das Gesundheitswesen zuständigen Bundesminister oder die zuständige Bundesministerin untersagt werden, wenn die Zulassungsvoraussetzungen nicht mehr vorliegen.
+(2) Die Betreiberinnen und Betreiber von PGK-Hubs sind verpflichtet, den für das Gesundheitswesen zuständigen Bundesminister oder die zuständige Bundesministerin über Änderungen in den Zulassungsvoraussetzungen zu informieren und Unterlagen auf Nachfrage zu übermitteln. Widrigenfalls hat der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin die Untersagung der Fortsetzung zur prüfen.“
+13. Dem § 15 (neu) wird folgender Abs. 6 angefügt:
+„(6) § 1 Abs. 1 Z 1, die Überschrift zum 2. Abschnitt, § 2 und § 3, der 5. Abschnitt samt Überschrift, die Bezeichnung des neuen 6. Abschnitts, § 13 und § 15 sowie die Anlagen 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. xxx/202x treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt die Überschrift zu § 2 außer Kraft.“
+14. Die bisherige Anlage erhält die Bezeichnung
+„Anlage 1: Rollen für Gesundheitsdiensteanbieter und Angehörige der Gesundheitsberufe“.
+15. Teil 1 der Anlage 1 lautet:
+„Teil 1: Rollen für natürliche Personen“
+16. In der Anlage 1 (neu) werden in Teil 1 nach Z 19 folgende Z 20 und Z 21 eingefügt:
+„20.
+Totenbeschauer/Totenbeschauerin
+21.
+Trainingstherapeut/Trainingstherapeutin“
+17. Teil 2 der Anlage 1 lautet:
+„Teil 2: Rollen für Gesundheitsdiensteanbieter, die keine natürlichen Personen sind“
+18. In Anlage 1 Teil 2 entfällt die Z 23.
+19. Der Anlage 1 (neu) werden folgende Anlagen 2 und 3 angefügt:
+„Anlage 2: Rollen für Angehörige der medizinischen Assistenzberufe
+1.
+Ordinationsassistenz
+2.
+Laborassistenz
+3.
+Röntgenassistenz
+4.
+Operationsassistenz
+5.
+Medizinische Fachassistenz
+6.
+Zahnärztliche Assistenz
+Anlage 3: Rollen für Organisationen
+1.
+Gesundheitsmanagement
+2.
+Versorgungssteuerung
+3.
+Gesundheitsverwaltung“

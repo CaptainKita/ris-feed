@@ -1,0 +1,12 @@
+RIS Dokument Gericht
+Verwaltungsgerichtshof
+Entscheidungsdatum
+18.11.2026
+Geschäftszahl
+Ra 2025/04/0160
+Hinweis auf Stammrechtssatz
+GRS wie Ra 2016/11/0160 E 23. November 2017 RS 3 (hier "Verwaltungsgericht" statt "Verwaltungsorgan")
+Stammrechtssatz
+Die Beiziehung eines Sachverständigen ist regelmäßig dann "notwendig" iSd § 52 Abs. 1 AVG, wenn zur Ermittlung des maßgebenden Sachverhalts besonderes Fachwissen erforderlich ist, über das das Verwaltungsorgan selbst nicht verfügt; der Sachverständige ist derart also "Hilfsorgan" des erkennenden Verwaltungsorgans.
+European Case Law Identifier
+ECLI:AT:VWGH:2026:RA2025040160.L04

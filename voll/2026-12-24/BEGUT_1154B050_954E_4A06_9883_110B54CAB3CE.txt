@@ -1,0 +1,132 @@
+RIS Dokument Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der die ELGA-Verordnung 2015, die eHealth-Verordnung 2025 und die ELGA- und eHealth-Supporteinrichtungsverordnung geändert werden (eHealth-Verwendungs- und eImpfpass-Erweiterungsverordnung - EVIE-V)
+Auf Grund des § 28a und des § 28b Abs. 2 des Gesundheitstelematikgesetzes 2012, BGBl. I Nr. 111/2012, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. […] , wird verordnet:
+Inhaltsverzeichnis
+Artikel 1
+Änderung der ELGA-Verordnung 2015
+Artikel 2
+Änderung der eHealth-Verordnung 2025
+Artikel 3
+Änderung der ELGA- und eHealth-Supporteinrichtungsverordnung
+Artikel 1
+Änderung der ELGA-Verordnung 2015
+Die ELGA-Verordnung 2015 (ELGA-VO 2015), BGBl. II Nr. 106/2015, zuletzt geändert durch die […] , BGBl. II Nr. [… ] , wird wie folgt geändert:
+1. In § 2 Z 9 wird der Ausdruck „§ 10 Abs. 1 Z 6“ durch den Ausdruck „§ 10 Abs. 3 Z 1 lit. b“ ersetzt.
+2. Der Einleitungsteil von § 3 Abs. 2 Z 1 lautet:
+„1.
+Für Krankenanstalten gemäß § 1 KAKuG, ausgenommen selbstständige Ambulatorien gemäß § 2 Abs. 1 Z 5 KAKuG, gelten folgende Speicherverpflichtungen:“
+3. § 3 Abs. 2 Z 2 lautet:
+„2.
+Für selbstständige Ambulatorien gemäß § 2 Abs. 1 Z 5 KAKuG, deren Leistungsspektrum Aufgaben der ärztlichen Berufe im Sinne des § 2 Z 10 GTelG 2012 umfasst, gelten folgende Speicherverpflichtungen:
+a)
+Speicherung von Laborbefunden (§ 13 Abs. 3 Z 2 GTelG 2012);
+b)
+Speicherung von Befunden der bildgebenden Diagnostik (§ 13 Abs. 3 Z 3 GTelG 2012),
+c)
+Speicherung von Medikationsdaten bei der Verordnung (§ 13 Abs. 3 Z 4 GTelG 2012),
+d)
+Speicherung von Pathologiebefunden (§ 13 Abs. 3 Z 7 in Verbindung mit § 28a Abs. 1 Z 2 lit. a sublit. aa GTelG 2012) und
+e)
+Speicherung von sonstigen fachärztlichen Befunden im Rahmen ambulanter Behandlungen (§ 13 Abs. 3 Z 7 in Verbindung mit § 28a Abs. 1 Z 2 lit. a sublit. bb GTelG 2012).“
+4. In § 5 Abs. 1 Z 2 und 3 wird jeweils nach dem Wort „Krankenanstalten“ die Wortfolge „sowie die in § 3 Abs. 2 Z 2 genannten selbstständigen Ambulatorien“ eingefügt.
+5. § 5 Abs. 3 Z 2 lautet:
+„(3) Die Verpflichtungstermine nach Abs. 2 erstrecken sich nicht auf Vertragsärztinnen und Vertragsärzte mit Ausnahme von Gruppenpraxen, deren Einzelvertrag aufgrund der im anzuwendenden Gesamtvertrag festgelegten Altersgrenze innerhalb von vier Jahren ab dem gemäß Abs. 2 anzuwendenden Verpflichtungszeitpunkt jedenfalls endet.“
+6. In § 6 Abs. 1 Z 1 wird nach dem Wort „Krankenanstalten“ die Wortfolge „sowie die in § 3 Abs. 2 Z 2 genannten selbstständigen Ambulatorien“ eingefügt.
+7. In § 6 Abs. 1 Z 2 wird nach dem Wort „Krankenanstalten“ die Wortfolge „sowie die in § 3 Abs. 2 Z 2 genannten selbstständigen Ambulatorien“ eingefügt und die Wortfolge „im von ambulanten,“ durch die Wortfolge „auch im Rahmen von“ ersetzt.
+8. § 6 Abs. 3 lautet:
+„(3) Die Verpflichtungstermine nach Abs. 2 erstrecken sich nicht auf Vertragsärztinnen und Vertragsärzte mit Ausnahme von Gruppenpraxen, deren Einzelvertrag aufgrund der im anzuwendenden Gesamtvertrag festgelegten Altersgrenze innerhalb von vier Jahren ab dem gemäß Abs. 2 anzuwendenden Verpflichtungszeitpunkt jedenfalls endet.“
+9. In § 7 Abs. 2 Z 1 wird die Wortfolge „deren Verordnung (Rezept)“ durch die Wortfolge „der Verordnung (Rezept)“ ersetzt.
+10. § 7 Abs. 3 entfällt.
+11. § 9 Abs. 4 entfällt.
+12. In § 18 Abs. 4 entfällt in Z 1 und 2 jeweils der Klammerausdruck und im Schlussteil die Wortfolge „zur Verfügung zu stellen und kann diese Muster jeweils auch“ .
+13. § 18 Abs. 5 lautet:
+„(5) Werden die gemäß Abs. 4 zur Verfügung gestellten Muster aktualisiert, hat der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin die gesetzlichen Interessenvertretungen der ELGA-Gesundheitsdiensteanbieter darüber zu informieren. Die ELGA-Gesundheitsdiensteanbieter, die die Muster-Aushänge verwenden, haben den aktualisierten ELGA-Aushang spätestens drei Monate nach der Aktualisierung zu verwenden.“
+14. § 31 Abs. 2 lautet:
+„(2) Die Meldung gemäß Abs. 1 hat zu enthalten:
+1.
+Name sowie akademische Grade oder Bezeichnung
+2.
+die Bezeichnung des Rechtsträgers,
+3.
+Identifikatoren einschließlich der eindeutigen elektronischen Kennzeichen gemäß § 8 E-GovG,
+4.
+Angaben zur beruflichen, postalischen und elektronischen Erreichbarkeit,
+5.
+Angaben zur geografischen Lokalisierung sowie
+6.
+den Namen und die Kontaktdaten der von dem Betreiber berechtigten Personen, die die Ausstellung von Zertifikaten gemäß § 26 Abs. 2 im Namen des Betreibers beantragen dürfen.“
+15. In § 32 wird nach Abs. 1h folgender Abs. 1i eingefügt:
+„(1i) § 2 Z 9, § 3 Abs. 2, § 5 Abs. 1 Z 2 und 3 und Abs. 3, § 6 Abs. 1 und Abs. 3, § 7 Abs. 2 Z 1, § 18 Abs. 4 und Abs. 5 und § 31 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. xxx/202x treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 7 Abs. 3, § 9 Abs. 4 sowie die Anlagen außer Kraft.“
+16. Die Anlagen 1 bis 5 entfallen.
+Artikel 2
+Änderung der eHealth-Verordnung 2025
+Die eHealth-Verordnung 2025, BGBl. II Nr. 11/2025, zuletzt geändert durch die eHealth-Verordnungsnovelle 2025, BGBl. II Nr. 276/2025, wird wie folgt geändert:
+1. Im Inhaltsverzeichnis lautet der Eintrag zu § 12:
+„§ 12.
+Sonstige spezifische Zugriffsberechtigungen“
+2. Im Inhaltsverzeichnis wird nach dem Eintrag zu § 20 folgender Eintrag eingefügt:
+„§ 20a.
+Umfang der spezifischen Zugriffsberechtigung der Angehörigen des zahnärztlichen Berufes“
+3. Im Inhaltsverzeichnis lautet der Eintrag zu § 22:
+„§ 22.
+Die Rolle des für das Gesundheitswesen zuständigen Bundesministers oder der
+zuständigen Bundesministerin“
+4. Im Inhaltsverzeichnis wird nach dem Eintrag zu § 29 folgender Eintrag eingefügt:
+„§ 29a.
+Die Rolle der Angehörigen des zahnärztlichen Berufes“
+5. Im Inhaltsverzeichnis wird nach dem Eintrag zu § 33 folgender Eintrag angefügt:
+„§ 34.
+Übergangsbestimmungen“
+6. In § 9 Abs. 1 lautet:
+„(1) Die spezifischen Zugriffsberechtigungen zur Gesundheitsvorsorge umfassen Zugriffe zur
+1.
+Speicherung der Angaben im zentralen Impfregister (Abs. 2),
+2.
+Nachtragung von Impfungen (Abs. 3),
+3.
+Vidierung von selbsteingetragenen Impfungen (Abs. 4),
+4.
+Impfberatung (Abs. 5) und
+5.
+Durchführung der Impfanamnese (Abs. 6).“
+7. In § 9 Abs. 6 wird im Einleitungsteil das Wort „Impf-Anamnese“ durch das Wort „Impfanamnese“ ersetzt, in Z 1 wird nach der Wendung „diplomierte Gesundheits- und Krankenpfleger/innen,“ die Wendung „die nicht im Rahmen der Gesundheitsberatung 1450 tätig sind,“ eingefügt, in Z 2 wird das Wort „und“ durch einen Beistrich ersetzt, in Z 4 wird der Punkt durch das Wort „und“ ersetzt und es wird folgende Z 4 angefügt:
+„4.
+Angehörige des zahnärztlichen Berufes gemäß Zahnärztegesetz (ZÄG), BGBl. I Nr. 126/2005.“
+8. § 15 Abs. 1 Z 1 lautet:
+„1.
+für eImpf-Gesundheitsdiensteanbieter gemäß § 2 Z 18 lit. a GTelG 2012
+a)
+einen schreibenden Zugriff für den Zwecke gemäß § 9 Abs. 1 Z 1,
+b)
+einen lesenden Zugriff für den Zweck gemäß § 9 Abs. 1 Z 4 und 5 und
+c)
+einen schreibenden und lesenden Zugriff für den Zweck gemäß § 9 Abs. 1 Z 2 und 3 sowie“
+9. In § 16 Abs. 1 Z 2 wird der Ausdruck „Z 4“ durch den Ausdruck „Z 5“ ersetzt.
+10. In § 17 Abs. 1 entfällt der Ausdruck „Z 1 und Z 2“ .
+11. In § 18 Abs. 2 entfällt der Ausdruck „Z 1“ .
+12. In § 20 wird der Ausdruck „Z 4“ durch den Ausdruck „Z 5“ ersetzt.
+13. Nach § 20 wird folgender § 20a samt Überschrift eingefügt:
+„Umfang der spezifischen Zugriffsberechtigung der Angehörigen des zahnärztlichen Berufes
+§ 20a.
+Die spezifische Zugriffsberechtigung gemäß § 9 umfasst einen lesenden Zugriff für den Zweck gemäß § 9 Abs. 1 Z 5 für die Angehörigen des zahnärztlichen Berufes.“
+14. In § 21 Abs. 1 wird der Ausdruck „§ 29“ durch den Ausdruck „§ 29a“ ersetzt.
+15. In § 22 Abs. 2 Z 6 wird der Ausdruck „§ 19 Abs. 3“ durch den Ausdruck „§ 21 Abs. 3“ ersetzt.
+16. In § 24 Abs. 1 Z 2 wird das Wort „Impf-Anamnese“ durch das Wort „Impfanamnese“ ersetzt.
+17. In § 24 Abs. 1 erhält die Z 4 die Ziffernbezeichnung „3“ .
+18. In § 25 Abs. 1 Z 2 wird das Wort „Impf-Anamnese“ durch das Wort „Impfanamnese“ ersetzt.
+19. In § 29 Abs. 1 wird das Wort „Impf-Anamnese“ durch das Wort „Impfanamnese“ ersetzt.
+20. Nach § 29 wird folgender § 29a samt Überschrift eingefügt:
+„Die Rolle der Angehörigen des zahnärztlichen Berufes
+§ 29a.
+(1) Der oder die jeweilige Angehörige des zahnärztlichen Berufes hat die jeweils von ihm oder ihr zu Zwecken der Impfanamnese vorgenommenen Zugriffe auf die zusammenfassende Darstellung der im zentralen Impfregister gespeicherten Daten gemäß § 24d Abs. 2 Z 1 GTelG 2012 zu verantworten.
+(2) Den Angehörigen des zahnärztlichen Berufes obliegt die Pflicht zur Information der betroffenen Personen gemäß Art. 14 DSGVO über die von ihnen vorgenommenen Verarbeitungstätigkeiten in geeigneter Weise.“
+21. Dem § 33 wird folgender Abs. 3 angefügt:
+„(3) Die Einträge im Inhaltsverzeichnis zu § 12, § 22 und § 34, § 9 Abs. 1, § 9 Abs. 6 (Einleitungsteil) und Z 1, § 15 Abs. 1 Z 1, § 16 Abs. 1 Z 2, § 17 Abs. 1, § 18 Abs. 2, § 20, § 22 Abs. 1 Z 6, § 24 Abs. 1 Z 2 und Z 3, § 25 Abs. 1 Z 2, § 29 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. xxx/202x treten mit dem auf den Tag der Kundmachung folgenden Tag; die Einträge im Inhaltsverzeichnis zu § 20a und § 29a, § 9 Abs. 6 Z 2 bis Z 4, § 20a samt Überschrift, § 21 Abs. 1 und § 29a samt Überschrift treten mit 15. Oktober 2027 in Kraft.“
+Artikel 3
+Änderung der ELGA- und eHealth-Supporteinrichtungsverordnung
+Die ELGA- und eHealth-Supporteinrichtungsverordnung, BGBl. II Nr. 11/2025, wird wie folgt geändert:
+1. In § 1 wird das Wort „Bereichen“ durch das Wort „Supportstellen“ ersetzt.
+2. In § 2 Z 2 wird im Einleitungsteil das Wort „Bereiche“ durch das Wort „Supportstellen“ ersetzt.
+3. In § 3 Abs. 3 wird das Wort „Bereiche“ durch das Wort „Supportstellen“ ersetzt.
+4. In § 8 Abs. 7 entfällt die Wort- und Zeichenfolge „gemäß § 7 Abs. 2 Z 4" .
+5. In § 15 wird dem Text die Absatzbezeichnung „(1)“ vorangestellt und es wird folgender Abs. 2 angefügt:
+„(2) § 1, § 2 Z 2 und § 3 Abs. 3 sowie § 8 Abs. 7 in der Fassung der Verordnung BGBl. II Nr. xxx/202x treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.“
